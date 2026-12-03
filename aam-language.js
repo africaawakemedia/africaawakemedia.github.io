@@ -33,6 +33,7 @@
   hidden.style.display = "none";
   document.body.appendChild(hidden);
   document.querySelectorAll("[data-i18n],[data-aam-i18n]").forEach(el=>el.classList.add("notranslate"));
+  document.querySelectorAll(".brand").forEach(el=>el.classList.add("notranslate"));
   document.querySelectorAll(".brand strong").forEach(el=>{el.textContent="AFRICA AWAKE";});
   document.querySelectorAll("footer small,.topline span").forEach(el=>{el.textContent=el.textContent.replace(/MR-ROCKY MEDIA/g,"AFRICA AWAKE MEDIA");});
   document.title=document.title.replace(/MR-ROCKY MEDIA|ROCKY AI ASSISTANT/g,"AFRICA AWAKE MEDIA");
