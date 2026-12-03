@@ -22,9 +22,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/png" href="/favicon.png">
-  <meta name="description" content="MR-ROCKY MEDIA — Hausa novels, news, sports, film news and world history in Hausa and English.">
+  <meta name="description" content="AFRICA AWAKE MEDIA — African news, culture, biographies, education and world history in four languages.">
   <meta name="theme-color" content="#090909">
-  <title>MR-ROCKY MEDIA | Labarai, Littattafai da Tarihi</title>
+  <title>AFRICA AWAKE MEDIA | News, Culture and History</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
@@ -36,10 +36,10 @@
   <header class="header">
     <a class="brand" href="#home" aria-label="Africa Awake Media home">
       <span class="brand-mark">✊🏿</span>
-      <span><strong>MR-ROCKY</strong><small>MEDIA</small></span>
+      <span><strong>AFRICA AWAKE</strong><small>MEDIA</small></span>
     </a>
     <nav class="nav" id="nav">
-      <a href="#categories">Sassa / Sections</a><a href="#about" data-i18n="navAbout">About</a>
+      <a href="#categories" data-aam-i18n="navSections">Sections</a><a href="#about" data-i18n="navAbout">About</a>
       <a href="#focus" data-i18n="navFocus">Our mission</a>
       <a href="#stories" data-i18n="navStories">Stories</a>
       <a href="#languages" data-i18n="navLanguages">Languages</a>
@@ -72,15 +72,15 @@
 
     
     <section class="category-hub section" id="categories">
-      <div class="section-label">SASSA BIYARU / OUR FIVE SECTIONS</div>
-      <h2>Abubuwan da za ka samu / Explore our sections</h2>
-      <p class="category-intro">Littattafai, labarai, wasanni da tarihi — duk a wuri guda. Books, news, sports and history — all in one place.</p>
+      <div class="section-label" data-aam-i18n="sectionsLabel">OUR FIVE SECTIONS</div>
+      <h2 data-aam-i18n="sectionsTitle">Explore our sections</h2>
+      <p class="category-intro" data-aam-i18n="sectionsIntro">Books, news, sports, film and world history — all in one place.</p>
       <div class="category-grid">
-        <a class="category-tile" href="categories/hausa-novel.html"><span>01 · ADABI</span><b>HAUSA NOVEL</b><small>Littattafan Hausa, soyayya da labaran rayuwa</small></a>
-        <a class="category-tile" href="categories/news.html"><span>02 · LABARAI</span><b>NEWS</b><small>Najeriya, Afirka da duniya</small></a>
-        <a class="category-tile" href="categories/sports.html"><span>03 · WASANNI</span><b>SPORTS</b><small>Ƙwallon ƙafa da sauran wasanni</small></a>
-        <a class="category-tile" href="categories/film-news.html"><span>04 · NISHAƊI</span><b>FILM NEWS</b><small>Kannywood, Nollywood da fina-finai</small></a>
-        <a class="category-tile" href="categories/world-history.html"><span>05 · TARIHI</span><b>HISTORY OF THE WORLD</b><small>Tarihin duniya da tsoffin dauloli</small></a>
+        <a class="category-tile category-novel" href="categories/hausa-novel.html"><span data-aam-i18n="cat1No">01 · LITERATURE</span><b data-aam-i18n="cat1Title">HAUSA NOVELS</b><small data-aam-i18n="cat1Text">Hausa books, romance and stories of life.</small></a>
+        <a class="category-tile category-news" href="categories/news.html"><span data-aam-i18n="cat2No">02 · CURRENT AFFAIRS</span><b data-aam-i18n="cat2Title">NEWS</b><small data-aam-i18n="cat2Text">Nigeria, Africa and the wider world.</small></a>
+        <a class="category-tile category-sports" href="categories/sports.html"><span data-aam-i18n="cat3No">03 · COMPETITION</span><b data-aam-i18n="cat3Title">SPORTS</b><small data-aam-i18n="cat3Text">Football and other sporting events.</small></a>
+        <a class="category-tile category-film" href="categories/film-news.html"><span data-aam-i18n="cat4No">04 · ENTERTAINMENT</span><b data-aam-i18n="cat4Title">FILM & ENTERTAINMENT</b><small data-aam-i18n="cat4Text">Kannywood, Nollywood and global cinema.</small></a>
+        <a class="category-tile category-history" href="categories/world-history.html"><span data-aam-i18n="cat5No">05 · HERITAGE</span><b data-aam-i18n="cat5Title">WORLD HISTORY</b><small data-aam-i18n="cat5Text">World history, civilizations and empires.</small></a>
       </div>
     </section>
     <section class="intro section" id="about">
@@ -168,7 +168,7 @@
   </main>
 
   <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">✊🏿</span><span><strong>MR-ROCKY</strong><small>MEDIA</small></span></a><p data-i18n="footerLine">Wake up Africa. Know your history. Build your future.</p><small>© <span id="year"></span> MR-ROCKY MEDIA. <span data-i18n="rights">All rights reserved.</span></small></footer>
-  <script src="script.js"></script>
+  <script src="script.js"></script>\n  <script src="aam-enhancements.js"></script>
   <script src="chatbot.js" defer></script>
 </body>
 </html>
