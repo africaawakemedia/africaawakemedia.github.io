@@ -1,0 +1,73 @@
+(function(){
+  if(window.__AAM_LANGUAGE_READY) return;
+  window.__AAM_LANGUAGE_READY = true;
+  const supported = ["ha","en","fr","ar"];
+  const names = {ha:"Hausa",en:"English",fr:"Français",ar:"العربية"};
+  const saved = (()=>{try{return localStorage.getItem("aam-language")}catch(e){return null}})();
+  const existing = document.getElementById("language");
+  const current = supported.includes(saved) ? saved : (existing && supported.includes(existing.value) ? existing.value : "ha");
+  const wrap = document.createElement("div");
+  wrap.id = "aam-global-language";
+  wrap.className = "notranslate";
+  wrap.setAttribute("translate","no");
+  const label = document.createElement("label");
+  label.htmlFor = "aam-language-select";
+  label.textContent = "LANGUAGE";
+  const select = existing || document.createElement("select");
+  select.id = "aam-language-select";
+  select.setAttribute("aria-label","Choose website language");
+  if(!existing){
+    supported.forEach(code=>{const option=document.createElement("option");option.value=code;option.textContent=names[code];select.appendChild(option);});
+  }else{
+    [...select.options].forEach(o=>{if(!supported.includes(o.value))select.removeChild(o)});
+  }
+  wrap.append(label,select);
+  document.body.appendChild(wrap);
+  const hidden = document.createElement("div");
+  hidden.id = "google_translate_element";
+  hidden.style.display = "none";
+  document.body.appendChild(hidden);
+  document.querySelectorAll("[data-i18n],[data-aam-i18n]").forEach(el=>el.classList.add("notranslate"));
+  if(location.pathname.includes("/rocky-ai/")) document.querySelector(".app-shell")?.classList.add("notranslate");
+
+  function cookie(value){
+    document.cookie = "googtrans="+value+";path=/;max-age=31536000;SameSite=Lax";
+    document.cookie = "googtrans="+value+";path=/;domain="+location.hostname+";max-age=31536000;SameSite=Lax";
+  }
+  function setLanguage(lang){
+    if(!supported.includes(lang)) return;
+    try{localStorage.setItem("aam-language",lang)}catch(e){}
+    select.value = lang;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.body.dir = lang === "ar" ? "rtl" : "ltr";
+    cookie("/ha/"+lang);
+    document.dispatchEvent(new CustomEvent("aam-language-changed",{detail:{language:lang}}));
+    const native = document.getElementById("language");
+    if(native && native !== select && native.value !== lang){
+      native.value = lang;
+      native.dispatchEvent(new Event("change",{bubbles:true}));
+    }
+    const combo = document.querySelector(".goog-te-combo");
+    if(combo && combo.value !== lang){combo.value = lang;combo.dispatchEvent(new Event("change"));}
+  }
+  select.addEventListener("change",()=>setLanguage(select.value));
+  if(existing && existing !== select) existing.addEventListener("change",()=>setLanguage(existing.value));
+  setLanguage(current);
+
+  window.googleTranslateElementInit = function(){
+    if(!window.google || !google.translate) return;
+    new google.translate.TranslateElement({
+      pageLanguage:"ha",
+      includedLanguages:"ha,en,fr,ar",
+      autoDisplay:false,
+      multilanguagePage:true
+    },"google_translate_element");
+    setTimeout(()=>setLanguage(current),700);
+  };
+  const googleScript = document.createElement("script");
+  googleScript.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+  googleScript.async = true;
+  googleScript.onerror = ()=>{wrap.title="Automatic translation is temporarily unavailable";};
+  document.head.appendChild(googleScript);
+})();
