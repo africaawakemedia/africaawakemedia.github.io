@@ -18,3 +18,11 @@
 #aam-chat-send:disabled{opacity:.5;cursor:wait}
 #aam-chat-note{text-align:center;padding:0 10px 9px;color:#898174;background:#171717;font-size:9px}
 @media(max-width:480px){#aam-chat-launcher{right:14px;bottom:14px}#aam-chat-panel{right:8px;bottom:72px;width:calc(100vw - 16px);height:min(570px,calc(100vh - 90px))}}
+
+#aam-chat-launcher,#aam-chat-panel{font-family:"DM Sans",Arial,sans-serif}
+#aam-chat-launcher{max-width:calc(100vw - 24px)}
+#aam-chat-panel[dir="rtl"] #aam-chat-head,#aam-chat-panel[dir="rtl"] #aam-chat-form{direction:rtl}
+#aam-chat-panel[dir="rtl"] .aam-user{align-self:flex-start}
+#aam-chat-panel[dir="rtl"] .aam-bot{align-self:flex-end}
+#aam-chat-panel[dir="rtl"] .aam-chat-msg.aam-user{border-bottom-right-radius:12px;border-bottom-left-radius:3px}
+#aam-chat-panel[dir="rtl"] .aam-chat-msg.aam-bot{border-bottom-left-radius:12px;border-bottom-right-radius:3px}
