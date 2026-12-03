@@ -4,3 +4,6 @@ body[dir="rtl"] .quick-grid,body[dir="rtl"] .messages{direction:rtl}
 body[dir="rtl"] .composer{direction:rtl}
 body[dir="rtl"] .bubble{border-radius:15px 4px 15px 15px}
 body[dir="rtl"] .user .bubble{border-radius:4px 15px 15px 15px}
+
+.bubble.error{border:1px solid #a65d52;color:#ffd0c7}
+.composer button:disabled{opacity:.55;cursor:wait}
