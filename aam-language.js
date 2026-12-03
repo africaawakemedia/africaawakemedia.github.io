@@ -3,6 +3,7 @@
   window.__AAM_LANGUAGE_READY = true;
   const supported = ["ha","en","fr","ar"];
   const names = {ha:"Hausa",en:"English",fr:"Français",ar:"العربية"};
+  const labels = {ha:"HARSHE",en:"LANGUAGE",fr:"LANGUE",ar:"اللغة"};
   const saved = (()=>{try{return localStorage.getItem("aam-language")}catch(e){return null}})();
   const existing = document.getElementById("language");
   const current = supported.includes(saved) ? saved : (existing && supported.includes(existing.value) ? existing.value : "ha");
@@ -46,6 +47,8 @@
     activeLang = lang;
     try{localStorage.setItem("aam-language",lang)}catch(e){}
     select.value = lang;
+    label.textContent = labels[lang];
+    select.setAttribute("aria-label",({ha:"Zaɓi harshen shafi",en:"Choose website language",fr:"Choisir la langue du site",ar:"اختر لغة الموقع"})[lang]);
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     document.body.dir = lang === "ar" ? "rtl" : "ltr";
