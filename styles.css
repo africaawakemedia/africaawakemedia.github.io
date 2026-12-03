@@ -16,3 +16,25 @@
 .category-page .back-link{display:inline-block;margin-top:25px;color:#997126;font-weight:800}
 @media(max-width:1000px){.category-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.category-grid{grid-template-columns:1fr}.category-tile{min-height:165px}.category-page{padding:55px 7%}}
+
+/* AFRICA AWAKE MEDIA — refined five-section navigation */
+.category-hub{background:linear-gradient(145deg,#111 0%,#17130d 100%);position:relative}
+.category-hub>.section-label{color:#e2b653}
+.category-hub h2{max-width:760px;color:#fff}
+.category-intro{font-size:14px;max-width:720px}
+.category-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.category-tile{min-height:238px;padding:24px 20px;border-radius:8px;overflow:hidden;position:relative;isolation:isolate;box-shadow:0 12px 30px #0004}
+.category-tile:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.8;background:radial-gradient(circle at 100% 0%,#d9a63d30,transparent 55%)}
+.category-tile:after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:3px;background:#d6a743;transform:scaleX(.25);transform-origin:left;transition:transform .25s}
+.category-tile:hover:after{transform:scaleX(1)}
+.category-tile b{font-size:clamp(17px,1.5vw,23px);line-height:1.2}
+.category-tile small{font-size:12px}
+.category-news{background:linear-gradient(145deg,#263c32,#101712 75%)}
+.category-sports{background:linear-gradient(145deg,#342a13,#17130b 75%)}
+.category-film{background:linear-gradient(145deg,#3c2333,#170e17 75%)}
+.category-history{background:linear-gradient(145deg,#293448,#111720 75%)}
+.category-novel{background:linear-gradient(145deg,#46331b,#1c150d 75%)}
+body[dir="rtl"] .category-tile:after{left:auto;right:20px;transform-origin:right}
+@media(max-width:1100px){.category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.category-tile{min-height:190px;padding:18px 14px}.category-tile b{font-size:18px}.category-tile small{font-size:11px}}
+@media(max-width:420px){.category-grid{grid-template-columns:1fr}.category-tile{min-height:150px}}
