@@ -71,7 +71,7 @@ export default {
 
       const result = await env.AI.run(MODEL, {
         messages: [
-          { role: "system", content: SYSTEM_PROMPT + "\\n\\n" + languageRule },
+          { role: "system", content: SYSTEM_PROMPT + "\n\n" + languageRule },
           ...messages
         ],
         max_tokens: 650,
