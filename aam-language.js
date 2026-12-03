@@ -6,6 +6,7 @@
   const saved = (()=>{try{return localStorage.getItem("aam-language")}catch(e){return null}})();
   const existing = document.getElementById("language");
   const current = supported.includes(saved) ? saved : (existing && supported.includes(existing.value) ? existing.value : "ha");
+  let activeLang = current;
   const wrap = document.createElement("div");
   wrap.id = "aam-global-language";
   wrap.className = "notranslate";
@@ -17,7 +18,7 @@
   label.htmlFor = "aam-language-select";
   label.textContent = "LANGUAGE";
   const select = existing || document.createElement("select");
-  select.id = "aam-language-select";
+  if(!existing) select.id = "aam-language-select";
   select.setAttribute("aria-label","Choose website language");
   if(!existing){
     supported.forEach(code=>{const option=document.createElement("option");option.value=code;option.textContent=names[code];select.appendChild(option);});
@@ -31,6 +32,9 @@
   hidden.style.display = "none";
   document.body.appendChild(hidden);
   document.querySelectorAll("[data-i18n],[data-aam-i18n]").forEach(el=>el.classList.add("notranslate"));
+  document.querySelectorAll(".brand strong").forEach(el=>{el.textContent="AFRICA AWAKE";});
+  document.querySelectorAll("footer small,.topline span").forEach(el=>{el.textContent=el.textContent.replace(/MR-ROCKY MEDIA/g,"AFRICA AWAKE MEDIA");});
+  document.title=document.title.replace(/MR-ROCKY MEDIA|ROCKY AI ASSISTANT/g,"AFRICA AWAKE MEDIA");
   if(location.pathname.includes("/rocky-ai/")) document.querySelector(".app-shell")?.classList.add("notranslate");
 
   function cookie(value){
@@ -39,6 +43,7 @@
   }
   function setLanguage(lang){
     if(!supported.includes(lang)) return;
+    activeLang = lang;
     try{localStorage.setItem("aam-language",lang)}catch(e){}
     select.value = lang;
     document.documentElement.lang = lang;
@@ -66,7 +71,7 @@
       autoDisplay:false,
       multilanguagePage:true
     },"google_translate_element");
-    setTimeout(()=>setLanguage(current),700);
+    setTimeout(()=>setLanguage(activeLang),700);
   };
   const googleScript = document.createElement("script");
   googleScript.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
