@@ -10,6 +10,9 @@
   wrap.id = "aam-global-language";
   wrap.className = "notranslate";
   wrap.setAttribute("translate","no");
+  const style=document.createElement("style");
+  style.textContent="#aam-global-language{position:fixed;top:92px;right:12px;z-index:10001;display:flex;align-items:center;gap:7px;padding:6px 8px;border:1px solid #8d6b32;border-radius:10px;background:#111e;color:#f4d58f;box-shadow:0 5px 18px #0005;font:700 9px Arial,sans-serif;backdrop-filter:blur(8px)}#aam-global-language label{letter-spacing:.08em}#aam-global-language select{max-width:112px;background:#171717;color:#f7d991;border:1px solid #69522d;border-radius:6px;padding:7px;font:700 11px Arial,sans-serif}#google_translate_element{display:none!important}.goog-te-banner-frame{display:none!important}body{top:0!important}.skiptranslate iframe{visibility:hidden!important}@media(max-width:600px){#aam-global-language{top:78px;right:8px;padding:5px 6px}#aam-global-language label{display:none}#aam-global-language select{max-width:104px;padding:7px}}";
+  document.head.appendChild(style);
   const label = document.createElement("label");
   label.htmlFor = "aam-language-select";
   label.textContent = "LANGUAGE";
