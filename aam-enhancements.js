@@ -1,0 +1,21 @@
+/* Africa Awake Media: multilingual category hub and brand polish */
+(function(){
+  const copy={
+    en:{navSections:"Sections",sectionsLabel:"OUR FIVE SECTIONS",sectionsTitle:"Explore our sections",sectionsIntro:"Books, news, sports, film and world history — all in one place.",cat1No:"01 · LITERATURE",cat1Title:"HAUSA NOVELS",cat1Text:"Hausa books, romance and stories of life.",cat2No:"02 · CURRENT AFFAIRS",cat2Title:"NEWS",cat2Text:"Nigeria, Africa and the wider world.",cat3No:"03 · COMPETITION",cat3Title:"SPORTS",cat3Text:"Football and other sporting events.",cat4No:"04 · ENTERTAINMENT",cat4Title:"FILM & ENTERTAINMENT",cat4Text:"Kannywood, Nollywood and global cinema.",cat5No:"05 · HERITAGE",cat5Title:"WORLD HISTORY",cat5Text:"World history, civilizations and empires."},
+    ha:{navSections:"Sassa",sectionsLabel:"SASSA BIYARU",sectionsTitle:"Binciki sassan shafinmu",sectionsIntro:"Littattafai, labarai, wasanni, fina-finai da tarihin duniya — a wuri guda.",cat1No:"01 · ADABI",cat1Title:"LITTATTAFAN HAUSA",cat1Text:"Littattafan Hausa, soyayya da labaran rayuwa.",cat2No:"02 · LABARAI",cat2Title:"LABARAI",cat2Text:"Najeriya, Afirka da sauran duniya.",cat3No:"03 · GASA",cat3Title:"WASANNI",cat3Text:"Ƙwallon ƙafa da sauran wasanni.",cat4No:"04 · NISHAƊI",cat4Title:"FIM DA NISHAƊI",cat4Text:"Kannywood, Nollywood da fina-finan duniya.",cat5No:"05 · GADO",cat5Title:"TARIHIN DUNIYA",cat5Text:"Tarihin duniya, wayewa da tsoffin dauloli."},
+    fr:{navSections:"Rubriques",sectionsLabel:"NOS CINQ RUBRIQUES",sectionsTitle:"Explorez nos rubriques",sectionsIntro:"Livres, actualités, sport, cinéma et histoire mondiale — au même endroit.",cat1No:"01 · LITTÉRATURE",cat1Title:"ROMANS HAoussa",cat1Text:"Livres haoussa, romance et récits de vie.",cat2No:"02 · ACTUALITÉ",cat2Title:"ACTUALITÉS",cat2Text:"Le Nigeria, l’Afrique et le monde.",cat3No:"03 · COMPÉTITION",cat3Title:"SPORT",cat3Text:"Football et autres événements sportifs.",cat4No:"04 · DIVERTISSEMENT",cat4Title:"CINÉMA & DIVERTISSEMENT",cat4Text:"Kannywood, Nollywood et cinéma mondial.",cat5No:"05 · PATRIMOINE",cat5Title:"HISTOIRE MONDIALE",cat5Text:"Histoire du monde, civilisations et empires."},
+    ar:{navSections:"الأقسام",sectionsLabel:"أقسامنا الخمسة",sectionsTitle:"استكشف أقسامنا",sectionsIntro:"الكتب والأخبار والرياضة والسينما وتاريخ العالم — في مكان واحد.",cat1No:"01 · الأدب",cat1Title:"روايات الهوسا",cat1Text:"كتب الهوسا والرومانسية وقصص الحياة.",cat2No:"02 · الأخبار",cat2Title:"الأخبار",cat2Text:"نيجيريا وأفريقيا والعالم.",cat3No:"03 · المنافسات",cat3Title:"الرياضة",cat3Text:"كرة القدم والفعاليات الرياضية الأخرى.",cat4No:"04 · الترفيه",cat4Title:"الأفلام والترفيه",cat4Text:"كانيوود ونوليوود والسينما العالمية.",cat5No:"05 · التراث",cat5Title:"تاريخ العالم",cat5Text:"تاريخ العالم والحضارات والإمبراطوريات."}
+  };
+  function apply(){
+    const lang=(document.getElementById("language")||{}).value||"en";
+    const dict=copy[lang]||copy.en;
+    document.querySelectorAll("[data-aam-i18n]").forEach(el=>{const key=el.getAttribute("data-aam-i18n");if(dict[key])el.textContent=dict[key];});
+    const brand=document.querySelector(".brand strong");if(brand)brand.textContent="AFRICA AWAKE";
+    const footerBrand=document.querySelector(".footer-brand strong");if(footerBrand)footerBrand.textContent="AFRICA AWAKE";
+    const about=document.querySelector('[data-i18n="aboutText"]');
+    if(about){about.textContent=({ha:"AFRICA AWAKE MEDIA kafar watsa labarai ne mai harsuna da dama, wanda ya mayar da hankali kan labaran Afirka, tarihi, tarihin rayuwa, wayar da kai da tattaunawa mai amfani game da makomar nahiyar.",en:"AFRICA AWAKE MEDIA is a multilingual platform focused on African news, history, biographies, public awareness and constructive conversations about the continent’s future.",fr:"AFRICA AWAKE MEDIA est une plateforme multilingue consacrée à l’actualité africaine, à l’histoire, aux biographies, à la sensibilisation et au dialogue sur l’avenir du continent.",ar:"أفريقيا أويك ميديا منصة متعددة اللغات تهتم بأخبار أفريقيا وتاريخها والسير الذاتية والتوعية والحوار البنّاء حول مستقبل القارة."})[lang]||"";}
+  }
+  document.addEventListener("DOMContentLoaded",apply);
+  const select=document.getElementById("language");if(select)select.addEventListener("change",apply);
+  apply();
+})();
