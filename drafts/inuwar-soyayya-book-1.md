@@ -1975,3 +1975,272 @@ Aminu ya kalli saƙonnin biyu a jere. A karon farko, ya fara jin cewa abokin da 
 **Tambayar da ta rage:** Shin Faisal yana taimaka wa Aminu ne ko yana amfani da shi? Wane ne ya aika masa da saƙon gargadi, kuma me ya sa Alhaji Abdullahi yake tsoron hoton?
 
 *Babi na gaba: SOYAYYA A TSAKANIN GIDAJE BIYU.*
+
+---
+
+# BABI NA GOMA
+## SOYAYYA A TSAKANIN GIDAJE BIYU
+
+*Soyayya kan haɗa zukata biyu, amma idan tarihin iyalansu ya zama bango, sai masoyan su koyi bambanta abin da suka gada da abin da suka zaɓa.*
+
+### SHAFI NA ƊAYA
+
+Saƙonnin biyu da Aminu ya karɓa a daren jiya sun hana shi samun barci mai kyau. Na farko ya yi masa gargaɗi game da Faisal; na biyu kuwa Faisal ne ya aiko masa, yana neman su haɗu ba tare da ya gaya wa kowa ba. Ya kwashe lokaci yana nazarin su, yana tambayar kansa ko akwai wanda yake son raba shi da abokinsa, ko kuwa Faisal yana ɓoye masa wani abu.
+
+Da asuba, ya tashi ya yi sallah. Ya zauna a gefen gadonsa, ya buɗe hoton da Haruna ya ba shi. Mutane uku ne a hoton, amma fuskar mutum na uku ba ta nan. Ya tuna kalaman Hajiya Safiya: kada ya zargi Faisal, amma ya lura da duk wanda yake neman sanin sirrin iyalinsu.
+
+Ya fita falo. Mahaifiyarsa tana shirya karin kumallo.
+
+“Ka yi barci kuwa, Aminu?” ta tambaya.
+
+“Na yi, Mama. Amma akwai abin da yake damuna.”
+
+Hajiya Safiya ta ajiye kofin shayi. “Game da saƙon da ka samu ne?”
+
+Aminu ya yi mamaki. “Wane saƙo?”
+
+“Na ga kana ta duba waya da daddare. Na san akwai abin da ba ka faɗa ba.”
+
+Ya zauna kusa da ita. “Wani mutum ya aiko min da saƙon cewa Faisal yana neman Haruna. Ban san ko gaskiya ne ba.”
+
+Hajiya Safiya ta numfasa a hankali. “Kada ka yanke hukunci bisa saƙon da ba ka san wanda ya aiko ba. Amma ka tuna, Aminu, abota ba ta hana mutum yin tambaya. Idan Faisal yana da wani bayani, ka saurare shi. Kada ka ba shi abin da ba ka tabbatar kana son ya sani ba.”
+
+“Na fahimta.”
+
+Ta riƙe hannunsa. “Kuma game da Zainab, ka yi hankali. Ba laifinta ba ne abin da iyayenta suka yi ko suka ɓoye. Amma kada ka manta cewa wannan al'amari ya fi ku biyu girma.”
+
+Aminu ya kalli mahaifiyarsa. “Ina son ta, Mama. Ba na son mu zama abokan gaba saboda abubuwan da ba mu aikata ba.”
+
+Hajiya Safiya ta yi shiru. A idanunta akwai tausayi, amma kuma akwai tsoron abin da zai iya biyo baya.
+
+“Idan soyayyarku ta kasance ta gaskiya, za ta buƙaci haƙuri. Amma kada ku yi amfani da soyayya wajen tilasta wa juna manta da gaskiya.”
+
+Aminu ya gyada kai. Ya tashi ya nufi aiki, amma kalaman mahaifiyarsa suka raka shi.
+
+A gidan Alhaji Abdullahi kuwa, Zainab ta nemi mahaifiyarta a ɗakin cin abinci. Hajiya Mariya tana shan shayi ita kaɗai. Tun bayan tambayar da Zainab ta yi wa mahaifinta game da hoton, ta lura cewa gidan ya yi shiru fiye da yadda ya saba.
+
+“Mama, zan iya magana da ke?”
+
+“Ki zauna, 'yata.”
+
+Zainab ta zauna. “Na tambayi Baba game da hoton. Ya fusata, ya ce akwai kuskuren da idan aka tona zai iya jawo wa mutane da yawa wahala.”
+
+Hajiya Mariya ta sauke kofinta. “Ya faɗi haka?”
+
+“Eh. Kuma na lura ke ma kin san wani abu. Don Allah, ki taimake ni in fahimci abin da ke faruwa.”
+
+Mahaifiyarta ta kalli ƙofar ɗakin kafin ta amsa. “Akwai wasu abubuwan da iyaye suke ɓoyewa saboda suna tunanin kare 'ya'yansu suke yi. Amma wani lokaci, ɓoyewar kan ƙara musu nauyi.”
+
+“To me ya sa ba za ku gaya mana ba?”
+
+“Domin ba duk abin da aka sani ake iya faɗa a lokaci guda ba. Wasu gaskiya suna buƙatar a fara tabbatar da su.”
+
+Zainab ta sunkuyar da kai. “Ni da Aminu muna son mu fahimci abin da ya haɗa iyalanmu. Ba mu neman ramuwar gayya.”
+
+Hajiya Mariya ta kalli 'yarta da tausayi. “Kin san cewa mahaifinki ba zai amince da wannan alaƙa cikin sauƙi ba?”
+
+“Na sani. Amma ba zan iya ƙin mutum saboda sunan mahaifinsa ba.”
+
+Hajiya Mariya ta miƙa hannu ta taɓa kafadarta. “Ki yi hankali, Zainab. Kada ki sa kanki cikin rikici. Amma kuma kada ki bar tsoron wasu ya sa ki manta da mutuncinki.”
+
+Da rana, Zainab ta kira Aminu. Sun yi magana a takaice, suka yanke shawarar haɗuwa a wani lambun shakatawa na jama'a. Ba su so su ɓoye juna, amma ba su kuma so su jawo hankalin iyayensu da gaggawa ba.
+
+Aminu ya isa wurin kafin ita. Da ta zo, ya miƙe ya gaishe ta. Ta zauna kusa da shi, ta ajiye jakarta.
+
+“Na yi magana da Mama,” Zainab ta fara. “Ta tabbatar min cewa akwai abubuwan da iyayenmu suka ɓoye, amma ba ta shirya gaya min komai ba.”
+
+“Ni ma na yi magana da Mama. Ta ce mu yi haƙuri, kada mu yanke hukunci kan abin da ba mu sani ba.”
+
+Zainab ta kalle shi. “Kana ganin za mu iya ci gaba da wannan alaƙa duk da abin da ke faruwa?”
+
+Aminu ya ɗan yi shiru. “Ba zan yi miki alƙawarin cewa komai zai kasance da sauƙi ba. Amma zan iya yi miki alƙawarin cewa ba zan yi amfani da abin da iyayenmu suka yi a matsayin hujjar cutar da ke ba. Ina son mu san juna da kanmu.”
+
+Zainab ta yi murmushi mai ɗan rauni. “Ni ma haka nake ji. Amma ina tsoron ranar da za a tilasta mana zaɓi tsakanin juna da iyalanmu.”
+
+“Ba mu kai wannan matakin ba. Kada mu rayu cikin tsoron abin da bai faru ba.”
+
+Ta gyada kai. “To, mu fara da gaskiya. Idan wani abu ya taso, kada mu ɓoye wa juna.”
+
+Sun zauna suna tattauna rayuwarsu, karatunsu da burinsu. A karon farko tun bayan fara wannan rikici, sun ɗan samu damar zama kamar matasa biyu da suka haɗu saboda son juna, ba saboda tsohon sirrin iyalansu ba.
+
+### SHAFI NA BIYU
+
+Da suka tashi daga lambun, Aminu ya raka Zainab zuwa motarta. Kafin ta shiga, ta tsaya ta kalle shi.
+
+“Zan so ka haɗu da wani daga cikin dangina a rana mai zuwa. Ba Baba ba ne. Wataƙila idan muka fara da mutumin da zai iya sauraronmu, za mu samu sauƙin fahimtar abin da ke faruwa.”
+
+“Waye?”
+
+“Yayana, Nura. Yana aiki a wajenmu, amma ba ya shiga harkokin Baba sosai. Zan fara magana da shi.”
+
+Aminu ya yi tunani. “Idan kina ganin hakan zai taimaka, to. Amma kada ki yi abin da zai jawo miki matsala a gida.”
+
+Zainab ta yi murmushi. “Na gode da damuwa.”
+
+Ta shiga mota ta tafi. Aminu ya tsaya yana kallonta, sannan ya koma nasa aikin. Bai lura da motar da ta yi parking a gefen titi ba. Mutumin da ke cikinta ya ɗauki hoton su, ya aika wa wani lamba ba tare da rubutu ba.
+
+A can ofishin Alhaji Abdullahi, Faisal yana jiran ganawa. Alhaji ya shigo da fuskar damuwa.
+
+“Na gaya maka kada ka sa ido kan Zainab,” ya ce.
+
+Faisal ya yi ƙoƙarin nuna rashin laifi. “Ban yi mata komai ba, Alhaji. Ina son in tabbatar da cewa ba a cutar da ita ba.”
+
+“Ba aikinka ba ne ka bi ta. Aikinka shi ne ka nemo Haruna da takardar da ya ce yana da ita.”
+
+Faisal ya ɗan yi shiru. “Na ji cewa Aminu yana da wani tsohon hoto.”
+
+Alhaji ya juya da sauri. “Wane ne ya gaya maka?”
+
+“Wani bayani ne kawai ya zo min.”
+
+“Ka san cewa idan ka ci gaba da ɓoye min inda kake samun bayananka, ba zan iya amincewa da kai ba.”
+
+Faisal ya sunkuyar da kai, amma a zuciyarsa ya fara jin haushin yadda Alhaji yake son ya san komai alhali shi ba ya gaya masa komai. Ya fahimci cewa Alhaji yana amfani da shi, kuma idan ya samu abin da yake nema, zai iya watsar da shi.
+
+“Alhaji,” Faisal ya ce, “idan na gano takardar, me zan samu?”
+
+Alhaji ya kalle shi na ɗan lokaci. “Za ka samu abin da muka yi magana a kai. Amma sai ka fara yin aikinka.”
+
+Faisal ya gyada kai. Bai gamsu da amsar ba. Ya fita daga ofishin yana tunanin yadda zai iya samun hujjar da za ta tilasta wa Alhaji ya biya shi fiye da abin da suka amince da shi.
+
+Da yamma, Nura ya dawo gida. Zainab ta same shi a falon yana duba wasu takardu.
+
+“Yaya, ina son in tambaye ka wani abu.”
+
+Nura ya ɗaga kai. “Me ya faru? Kina da damuwa ne?”
+
+“Na haɗu da wani mutum mai suna Aminu Sani. Ina son ka san shi.”
+
+Nura ya ajiye takardunsa. “Aminu Sani?”
+
+“Eh. Shi ne ya taimaka min lokacin da motata ta tsaya. Mun fara magana, kuma ina ganin akwai wani abu da ya shafi iyalanmu.”
+
+Nura ya yi shiru. “Me ya sa kike ganin haka?”
+
+“Na ga Baba ya firgita da sunansa. Kuma na ga tsohon hoto da Baba yake ciki tare da wani mutum mai suna Sani.”
+
+Nura ya miƙe a hankali. “Kin nuna wa Baba hoton?”
+
+“Eh. Ya fusata.”
+
+Nura ya kalli ƙofar ofishin mahaifinsu. “Zainab, akwai abubuwan da ni ma ban sani ba. Amma na taɓa jin Baba yana magana da Mama game da wani abokin hulɗarsa da suka yi rashin jituwa. Ban san ko wannan mutumin ne ba.”
+
+“Za ka taimaka min in gano?”
+
+Nura ya yi tunani kafin ya amsa. “Zan iya sauraronki. Amma kada ki yi gaggawar ɗaukar mataki. Zan yi ƙoƙarin tambayar Mama cikin natsuwa.”
+
+Zainab ta ji sauƙi. Aƙalla yanzu ba ita kaɗai ce ke son neman amsa ba.
+
+A wannan lokacin, Alhaji Abdullahi ya fito daga ofishinsa. Da ya ga yaran biyu suna magana, ya tsaya.
+
+“Me kuke tattaunawa?”
+
+“Babu komai, Baba,” Nura ya amsa.
+
+Alhaji ya kalli Zainab. “Kina da wani abu da kike son ki gaya min?”
+
+Zainab ta daure. “Ina son in san gaskiya game da mutanen da ke cikin tsohon hoton.”
+
+“Na gaya miki ki daina wannan batu.”
+
+“Amma ni ma ina cikin wannan iyali, Baba. Idan abin ya shafe mu, ina da hakkin sanin abin da ya faru.”
+
+Alhaji ya yi shiru. Nura ya shiga tsakani.
+
+“Baba, watakila ya kamata mu zauna mu tattauna. Ba za mu iya ci gaba da rayuwa cikin tambayoyi ba.”
+
+Alhaji ya kalli ɗansa, sannan ya kalli 'yarsa. “Ba yau ba. Ku bar ni in huta.”
+
+Ya koma ofishinsa ya rufe ƙofa.
+
+A daren, Aminu ya samu kiran Faisal. Ya tuna da saƙon gargadin da ya karɓa, amma ya yanke shawarar sauraron abokinsa.
+
+“Ka ce kana son mu haɗu,” Aminu ya fara.
+
+“Eh. Akwai wani abu da ya kamata ka sani. Na ji ana neman Haruna, kuma ina zargin akwai wanda yake son ya samu abin da yake hannunsa.”
+
+Aminu ya yi shiru. “Ta yaya ka san Haruna?”
+
+Faisal ya ɗan yi jinkiri. “Na ji sunansa ne a wajen wasu mutane. Ina ƙoƙarin taimaka maka.”
+
+“Wadanne mutane?”
+
+“Ba zan iya faɗa maka yanzu ba. Amma ka yi hankali. Kada ka ba kowa hoton da kake da shi.”
+
+Aminu ya ji wani abu ya motsa a zuciyarsa. “Ta yaya ka san ina da hoto?”
+
+Faisal ya yi shiru na ɗan lokaci. “Na ji ne kawai.”
+
+“Daga wa?”
+
+“Abokina, kada ka mayar da wannan tambayoyi. Ina ƙoƙarin kare ka.”
+
+Aminu ya sauke numfashi. “Faisal, idan kana da wani abu da ya shafi wannan batu, ka gaya min gaskiya. Ba na son a riƙa wasa da ni.”
+
+“Zan gaya maka komai idan lokaci ya yi.”
+
+Kiran ya ƙare. Aminu ya zauna yana kallon wayarsa. A yanzu ba saƙon da ba a san wanda ya aiko ba ne kawai yake damunsa. Faisal ya san game da hoton, amma bai bayyana yadda ya samu labarin ba.
+
+Ya kira Zainab ya ba ta labarin. Ta saurare shi har ya gama.
+
+“Ka ga dalilin da ya sa nake son mu yi hankali?” ta ce. “Ba na cewa Faisal yana da laifi. Amma idan yana da bayanai, ya kamata ya faɗa mana yadda ya same su.”
+
+“Zan sake magana da shi. Amma ba zan zarge shi ba sai na samu hujja.”
+
+“Na yarda. Ni ma zan jira in yi magana da Nura.”
+
+Sun yi sallama. Zainab ta ajiye waya, ta kalli taga. A can waje, hasken fitilar titi yana haskaka wani ɓangare na lambun gidan. Ta ji cewa soyayyarsu tana girma ne a daidai lokacin da rikicin iyalansu yake ƙara tsananta.
+
+Kafin ta kwanta, ta samu saƙo daga Nura:
+
+*“Na yi magana da Mama. Ta ce akwai wani suna da bai kamata mu manta da shi ba: Sani. Za mu tattauna gobe.”*
+
+Zainab ta karanta saƙon sau biyu. Ta rubuta wa Aminu, amma kafin ta aika, wayarta ta sake haskakawa. Wannan karon saƙo ne daga lambar da ba ta sani ba:
+
+*“Ki daina neman abin da aka binne. Idan kika ci gaba, ba ke kaɗai za ki shiga matsala ba.”*
+
+Hannunta ya yi sanyi. Ta sake karanta saƙon, sannan ta kalli ƙofar ɗakinta. Ba ta san wanda ya aiko ba, amma ta fahimci cewa wani yana sa ido kan bincikensu.
+
+Ta aika wa Aminu saƙon gargadin. A lokaci guda, a wani wuri daban, Faisal yana karɓar kuɗi daga wani mutum domin ya ci gaba da binciken takardar Haruna.
+
+Kuma a cikin tsohuwar akwatin Hajiya Safiya, takardar da ta shafe shekaru tana ɓoyewa tana jiran ranar da za a buɗe ta.
+
+### ƘARSHEN BABI NA GOMA
+
+Aminu ya karanta saƙon Zainab, sannan ya kira ta nan take.
+
+“Ki kwantar da hankalinki. Kada ki fita ko'ina ke kaɗai. Zan zo gobe mu tattauna da Nura, idan ya amince.”
+
+“Na gode, Aminu. Amma akwai wani abu da nake tsoro.”
+
+“Me?”
+
+“Idan wannan sirri ya raba iyalanmu, shin za mu iya tsayawa tare?”
+
+Aminu ya yi shiru na ɗan lokaci kafin ya amsa.
+
+“Ba zan iya yi miki alƙawarin cewa babu abin da zai raba mu. Amma zan iya yi miki alƙawarin cewa ba zan zama wanda zai fara karya amana ba.”
+
+Zainab ta rufe idanuwanta. “To, mu tsaya kan gaskiya.”
+
+Bayan sun katse, Aminu ya buɗe aljihun tebur ya ɗauki hoton Haruna. Ya duba rubutun bayansa, sannan ya juya shi. A wannan karon ya lura da wata ƙaramar alama a kusurwar hoton da bai taɓa gani ba: haruffa biyu da aka rubuta da jan tawada — **“S.A.”**
+
+Ya kusantar da hoton ga hasken fitila.
+
+Kafin ya iya fahimtar ma'anar haruffan, wayarsa ta yi ƙara. Lambar da ba a sani ba ce.
+
+Ya ɗaga.
+
+Muryar da ta fito ta ce: “Aminu, idan kana son sanin gaskiyar mahaifinka, kada ka je wurin Faisal gobe. Ka zo kai kaɗai.”
+
+“Waye kai?”
+
+“Mutumin da ya san dalilin da ya sa aka ɓoye sunan mutum na uku.”
+
+Kiran ya katse.
+
+Aminu ya tsaya cak. Yanzu ba soyayya kaɗai ce ke tsakanin gidajensu biyu ba. Akwai wani abu da ke neman tilasta musu zaɓi tsakanin amana da gaskiya.
+
+**Tambayar da ta rage:** Wane ne ya aiko wa Zainab saƙon barazana? Me Faisal yake nema a hannun Haruna? Kuma menene ma'anar haruffan “S.A.” da Aminu ya gani a hoton?
+
+*Babi na gaba: WASIƘAR DA TA CANJA KOMAI.*
