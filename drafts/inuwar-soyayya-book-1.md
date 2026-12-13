@@ -2476,3 +2476,200 @@ Motar ta tashi, ta bar wurin. Faisal ya kalli sabuwar wayar a hannunsa. A allont
 Ya ɗaga kai da sauri, yana kallon hanyar da motar ta bi. A karon farko, ya fara tambayar kansa ko mutumin da yake yi wa aiki zai iya zama mafi haɗari fiye da mutanen da yake bincika.
 
 *Babi na gaba: ZUCIYAR FAISAL.*
+
+# BABI NA GOMA SHA BIYU
+## ZUCIYAR FAISAL
+
+*Wani lokaci cin amana ba ya farawa da ƙiyayya. Yana farawa ne da tsoron rasa abin da mutum yake ganin shi ne kaɗai damar da zai tsira.*
+
+### SHAFI NA ƊAYA
+
+Faisal bai yi barci mai kyau ba tun daren da aka ba shi sabuwar wayar. Kalmomin da suka bayyana a allon nata sun ci gaba da yawo a zuciyarsa: *“Mataki na gaba: ka sa Aminu ya zargi Nura.”* Ya karanta su sau da dama, kamar maimaitawa za ta sauya ma’anarsu. Bai ji daɗin aikin ba, amma mutumin da ke ba shi umarni ya san inda zai same shi, ya san bukatunsa, kuma—abin da ya fi tayar masa da hankali—ya san abubuwan da Faisal ya yi ƙoƙarin ɓoyewa.
+
+Da safe ya tashi, ya zauna a gefen gado yana kallon tsohuwar wayarsa. A ciki akwai hotunan da ya ɗauka tare da Aminu tun lokacin da suka fara hulɗa. Akwai hoton ranar da suka kammala wani ƙaramin aiki, suna murmushi a gaban wani ofishi da suka yi wa lissafi. A lokacin ba su da kuɗi sosai, amma suna da buri. Aminu ya kasance mutum mai iya raba abin da yake da shi ko da kaɗan ne. Faisal ya tuna lokacin da ya rasa kuɗin haya, Aminu ya ba shi abin da ya tara domin kada a kore shi daga ɗakin da yake haya.
+
+Ya runtse ido. Wannan tunanin ne ya fi sa shi jin kunya.
+
+Wayarsa ta yi ƙara. Saƙo ne daga Aminu: *“Kana nan yau? Ina son mu tattauna game da wasiƙar da hoton.”*
+
+Faisal ya kalli saƙon na dogon lokaci. Ya rubuta, ya goge, ya sake rubutawa.
+
+*“Ina nan. Mu haɗu da rana.”*
+
+Ya aika, sannan ya kashe allon.
+
+A wani ɓangare na birnin, mutumin da ke ba shi umarni yana zaune a ofishi mai labule masu kauri. Ba a ga fuskarsa sosai ba. A gabansa akwai takardu da aka jera cikin tsari, da hotunan Aminu, Zainab, Nura da Haruna. Ya ɗauki hoton Nura, ya dube shi, sannan ya ajiye shi kusa da na Faisal.
+
+“Yaron yana fara tunanin kansa,” ya ce wa wani mutum da ke tsaye a ƙofa.
+
+“Me kake so mu yi?”
+
+“Ba komai yanzu. Mutum idan yana jin tsoro, sai ya fara yin kuskure da kansa. Mu dai mu tabbatar ya ci gaba da tunanin cewa ba shi da zaɓi.”
+
+Da rana, Faisal ya haɗu da Aminu a wani wurin cin abinci da suka saba zuwa. Aminu ya iso da sauri, fuskarsa cike da damuwa. Ya zauna ba tare da ya yi doguwar gaisuwa ba.
+
+“Faisal, akwai abin da nake son ka gaya min,” ya fara. “Ta yaya ka san ana neman Haruna tun kafin mu tattauna batun?”
+
+Faisal ya ɗan gyara zamansa. “Na ji ne ta wajen wani abokin hulɗa.”
+
+“Wane abokin hulɗa?”
+
+“Wani da yake harkar takardu da tsoffin kadarori. Ba ka san shi ba.”
+
+Aminu ya zuba masa ido. “Kana ganin wannan amsa ce?”
+
+Faisal ya yi ajiyar zuciya. “Aminu, na san kana cikin damuwa. Amma ka fara zargin kowa. Nura ma ba ka san abin da yake ɓoyewa ba.”
+
+Aminu ya daure fuska. “Me ya sa ka kawo sunan Nura?”
+
+“Saboda shi ne ya fara haɗa ku da wasiƙar. Kai da Zainab kuna bin bayanansa ne ba tare da kun tabbatar da komai ba.”
+
+“Mun samu wasiƙar a gidan Zainab. Nura bai ƙirƙire ta ba.”
+
+“Ka tabbatar?”
+
+Aminu ya yi shiru. Ba don ya yarda da Faisal ba, sai don ya lura cewa tambayar ta fito da sauri fiye da yadda ake tsammani.
+
+“Faisal, ina tambayarka a matsayin abokina. Kana da wata alaƙa da mutanen da suke neman takardar?”
+
+Faisal ya kalli gefen titi. “A'a.”
+
+“Ka kalle ni ka faɗa.”
+
+Ya juya. Idanunsu suka haɗu. Na ɗan lokaci Faisal ya ji kamar zai faɗi komai. Amma sai tunanin barazanar ya dawo masa. Ya tuna maganar mutumin: idan wasiƙar ta bayyana, ba kai kaɗai za ka rasa abin da kake nema ba.
+
+“Ba ni da alaƙa da su,” ya maimaita.
+
+Aminu ya ja numfashi a hankali. “To, me ya sa kake ƙoƙarin sa ni in zargi Nura?”
+
+“Domin kana iya shiga matsala saboda shi.”
+
+“Ko saboda kai?”
+
+Faisal ya yi shiru. Tambayar ta same shi a inda yake ƙoƙarin ɓoyewa.
+
+### SHAFI NA BIYU
+
+Bayan sun rabu, Faisal bai koma gida ba. Ya tuka mota zuwa wani tsohon wurin ajiye motoci da ke bayan kasuwa. Mutumin da ya ba shi umarni yana jiransa a cikin mota mai duhun gilashi.
+
+“Ka haɗu da Aminu?” mutumin ya tambaya.
+
+“Eh.”
+
+“Ka fara shigar masa da shakku?”
+
+Faisal bai amsa nan take ba. “Aminu ba wawa ba ne. Yana lura da duk abin da nake faɗa.”
+
+“Ba na biyan ka domin ka yi min bayanin halinsa. Ina son sakamako.”
+
+“Ya tambaye ni ko ina da alaƙa da mutanen da suke neman takardar.”
+
+Mutumin ya yi murmushi marar daɗi. “Me ka ce?”
+
+“Na musanta.”
+
+“Ka yi daidai. Ka ci gaba da haka.”
+
+Faisal ya kalli hannayensa. “Ina so in san dalilin da ya sa kuke son takardar. Me ke cikinta?”
+
+Mutumin ya juyo gare shi a hankali. “Ka fara tambayoyi da yawa.”
+
+“Ba zan iya ci gaba da shiga cikin abu ba tare da sanin abin da nake yi ba.”
+
+“Ka manta da wanda ya biya maka kuɗin da ka kasa samu? Ka manta wanda ya taimaka maka lokacin da matsalolinka suka taru?”
+
+Faisal ya ji zafi a kirjinsa. “Ban manta ba. Amma taimako ba ya nufin zan yi komai.”
+
+Mutumin ya buɗe ƙaramin fayil, ya zaro takarda guda ya nuna masa. Faisal ya gane sunansa a saman takardar, tare da wasu bayanan da ya yi tsammanin babu wanda ya sani.
+
+“Ka san abin da wannan yake nufi?” mutumin ya tambaya. “Idan muka rasa juna, wannan takarda za ta iya isa wurin mutanen da ba za ka so su gani ba.”
+
+Faisal ya ji kamar iska ta ƙare a cikin motar. “Kun ce za ku taimaka min in fara sabuwar rayuwa.”
+
+“Har yanzu zan taimaka. Amma sai ka kammala abin da aka ɗora maka.”
+
+“Me kuke so in yi?”
+
+“Ka samu hoton da Aminu yake da shi. Kada ka taɓa shi, kada ka lalata shi. Ka kawo mana bayanin duk abin da ya rubuta a bayansa. Kuma ka sa ya yarda cewa Nura yana amfani da shi.”
+
+Faisal ya girgiza kai. “Ba zan iya satar hoton abokina ba.”
+
+Mutumin ya mayar da takardar cikin fayil. “To, ka nemo wata hanya.”
+
+Kafin Faisal ya tafi, mutumin ya ƙara da cewa, “Ka tuna, akwai bambanci tsakanin aboki da wanda zai iya kare maka makomarka.”
+
+Faisal ya fita daga motar, amma maganar ta bi shi har ya shiga tasa. Ya tuka ba tare da ya san inda zai dosa ba.
+
+Da yamma ya samu kiran Hajiya Mariya. Bai yi tsammanin za ta kira shi ba. Ya san mahaifiyar Zainab tana da wasu bayanai game da tsohon al'amari, amma ba su taɓa tattaunawa kai tsaye ba.
+
+“Faisal?” muryarta ta fito a hankali.
+
+“Na'am, Hajiya.”
+
+“Ina son in tambaye ka wani abu. Kin taɓa ganin wata takarda mai tambarin kamfani da sunan Sani a kanta?”
+
+Faisal ya daidaita zama. “Me ya sa kike tambaya?”
+
+“Na samu wani tsohon kundin takardu a cikin kayan mahaifin Zainab. Akwai shafuka da aka cire. Na tuna an taɓa ambaton cewa wani matashi yana taimaka wa Alhaji wajen tattara bayanai. Sunansa Faisal ne.”
+
+Jin sunansa daga bakinta ya sa zuciyarsa ta buga da ƙarfi. “Wane ne ya gaya miki?”
+
+“Ba zan iya tuna wa da kyau ba. Amma ina son sanin ko kai ne wannan mutumin.”
+
+Faisal ya yi shiru na ɗan lokaci. “Ni ban san komai game da tsohuwar yarjejeniyar ba, Hajiya.”
+
+“Ban ce ka sani ba. Ina tambaya ne kawai.”
+
+“Idan na samu wani bayani, zan sanar da ke.”
+
+Ta yi ajiyar zuciya. “Ka yi hankali, Faisal. Wani lokaci mutum yana ɗaukar kansa a matsayin mai taimako, alhali ana amfani da shi wajen ɓoye gaskiya.”
+
+Kiran ya katse. Faisal ya zauna yana kallon wayarsa. Yanzu Hajiya Mariya ma ta fara tambayarsa. Wataƙila sunan nasa yana cikin tsoffin takardu fiye da yadda ya sani.
+
+Da dare ya koma gidansa. Ya buɗe aljihun tebur, ya fito da ƙaramin littafin rubutu da ya daɗe yana ɓoye. A ciki akwai wasu lambobi, ranaku da sunayen mutanen da ya yi hulɗa da su a shekarun baya. Ya fara bincika shafukan har ya tsaya a kan wani rubutu da ya yi da kansa:
+
+*“Aikin tattara bayanan kadarori — ofishin Alhaji A. — kwafin takardu ya wuce hannun H.”*
+
+Ya dube shi na dogon lokaci. A wancan lokacin ya ɗauki aikin a matsayin hanyar samun kuɗi kawai. Bai san abin da takardun suka ƙunsa ba. Amma ya tuna an umurce shi kada ya tambayi dalilin da ya sa ake cire wasu shafuka daga kundin.
+
+Ya ɗauki wayarsa ya buɗe saƙon Aminu. Ya fara rubuta: *“Akwai abin da ban gaya maka ba game da aikin da na yi a gidan Alhaji...”* Sai ya tsaya. Ya goge saƙon.
+
+A maimakon haka, ya aika wa mutumin da ke ba shi umarni:
+
+*“Ina buƙatar ganin takardar da ke ɗauke da sunana. Ba zan sake yin wani abu ba sai na san abin da kuke ɓoyewa.”*
+
+Amsar ta zo cikin sauri:
+
+*“Ka duba ƙofar gidanka.”*
+
+Faisal ya miƙe. Ya je bakin ƙofa ya duba ta ƙaramar ramin kallo. Babu kowa. Ya buɗe a hankali, ya ga ƙaramin ambulan a ƙasa. Ya ɗauka ya koma ciki.
+
+A cikin ambulan akwai hoton tsohon ofishi. Faisal yana tsaye a gefe, yana riƙe da babban kundin takardu. A bayan hoton an rubuta:
+
+*“Ka tuna ranar da ka kai mana kundin. Kada ka sa mu tuna maka abin da ya ɓace daga ciki.”*
+
+Faisal ya ji hannunsa ya yi sanyi. Ya zauna, ya ɗora hoton a kan tebur. A yanzu ya fara fahimtar cewa ba wai kawai yana taimaka wa wani mutum ya nemo takarda ba ne. Wataƙila shi kansa yana cikin tarihin takardar.
+
+### ƘARSHEN BABI NA GOMA SHA BIYU
+
+Da tsakar dare, Faisal ya ji ƙarar wayarsa. Saƙo ne daga Aminu:
+
+*“Na samu wani abu game da wasiƙar. Ina so ka zo gobe. Kada ka ɓoye min komai.”*
+
+Faisal ya kalli hoton da ke gabansa. Ya tuna ranar da Aminu ya taimaka masa, sannan ya tuna takardar da mutumin ya nuna masa. A tsakaninsu akwai zaɓi biyu: ya faɗi gaskiya ya fuskanci sakamakon abin da ya yi, ko ya ci gaba da ɓoye ta har sai ɓarnar ta wuce inda zai iya gyarawa.
+
+Ya fara rubuta amsa ga Aminu:
+
+*“Zan zo. Amma akwai abin da nake buƙatar in gaya maka.”*
+
+Kafin ya aika, wayar ta sake yin ƙara. Wani sabon saƙo ya bayyana:
+
+*“Idan ka faɗa wa Aminu abin da ka sani, ba shi kaɗai za ka jefa cikin haɗari ba.”*
+
+Faisal ya runtse ido. A karo na farko, bai san ko tsoronsa ya fi na kansa ba, ko na abokin da ya daɗe yana ƙoƙarin karewa daga gaskiyar da yake ɓoyewa.
+
+Ya goge saƙon da bai aika ba. Amma bai iya goge hoton daga tebur ba.
+
+A ƙarshe ya kashe wayar, ya zauna cikin duhu. A zuciyarsa, ya yanke shawarar cewa ba zai iya ci gaba da zama ɗan amshin shatan wani ba. Sai dai bai san yadda zai fita daga tarkon da ya taimaka wajen gina wa kansa ba.
+
+*Babi na gaba: WANI BAƘO A TSAKAR DARE.*
