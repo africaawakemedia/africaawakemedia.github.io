@@ -2673,3 +2673,180 @@ Ya goge saƙon da bai aika ba. Amma bai iya goge hoton daga tebur ba.
 A ƙarshe ya kashe wayar, ya zauna cikin duhu. A zuciyarsa, ya yanke shawarar cewa ba zai iya ci gaba da zama ɗan amshin shatan wani ba. Sai dai bai san yadda zai fita daga tarkon da ya taimaka wajen gina wa kansa ba.
 
 *Babi na gaba: WANI BAƘO A TSAKAR DARE.*
+
+---
+
+# BABI NA GOMA SHA UKU
+## WANI BAƘO A TSAKAR DARE
+
+*Baƙon da ya zo da dare ba koyaushe yake neman mafaka ba. Wani lokaci yana zuwa ne da abin da aka daɗe ana jira, ko kuma da tambayar da kowa yake tsoron amsawa.*
+
+### SHAFI NA ƊAYA
+
+Dare ya yi nisa a gidan Hajiya Safiya. Iskar sanyi tana ratsawa ta ƙananan ramukan tagogi, yayin da agogon bango ke bugun lokaci cikin natsuwa. Aminu yana zaune a falon, wasiƙar mahaifinsa a gabansa, hoton da aka goge fuskar mutum a gefe. Tun bayan karɓar saƙon da ya yi gargaɗi game da Faisal, bai iya samun nutsuwa ba.
+
+Hajiya Safiya ta fito daga ɗakinta sanye da mayafi. Ta tsaya tana kallon ɗanta.
+
+“Har yanzu ba ka kwanta ba?”
+
+“Zuciyata ba ta kwanciya, Mama. Kullum sai wani sabon abu ya bayyana. Yanzu Faisal, gobe Nura, jibi kuma wani mutum dabam. Ta yaya zan san wanda yake faɗin gaskiya?”
+
+Ta zauna a kujerar da ke gabansa. “Ba za ka iya gane gaskiya daga yawan magana ba. Ka duba abin da mutum yake yi, ka kwatanta shi da abin da ya faɗa. Amma kada ka bari tsoro ya sa ka yanke hukunci cikin gaggawa.”
+
+Aminu ya ɗauki hoton. “Kin ce kin taɓa ganin zoben da ke hannun mutumin da aka goge. Kin san mai shi?”
+
+Hajiya Safiya ta yi shiru. “Na taɓa ganin irin wannan zobe a hannun wani mutum da ya zo gidanmu bayan mahaifinka ya fara samun matsala. Ban tabbatar ko shi ne mutumin hoton ba.”
+
+“Wane ne?”
+
+“Kafin in faɗi suna, ina so in tabbatar. Ba na son in ɗora wa wani laifi saboda tsohon tunani.”
+
+Aminu ya mayar da hoton kan tebur. “To, me ya sa ba za mu je wurin Haruna mu tambaye shi ba?”
+
+“Domin Haruna ya san wasu abubuwa, amma ba mu san ko yana faɗin duk abin da ya sani ba. Kuma wanda ya aika mana da waɗannan saƙonni yana iya lura da duk motsinmu.”
+
+Kafin Aminu ya amsa, an ji ƙwanƙwasawa a ƙofar gida. Sau uku, a hankali, sannan aka yi shiru.
+
+Dukansu suka kalli juna.
+
+“Wane ne zai zo da wannan lokaci?” Hajiya Safiya ta rada.
+
+Aminu ya miƙe. Ya ɗauki wayarsa, ya kunna fitilar cikinta, sannan ya leƙa ta ƙaramin ramin ƙofar. Wani dattijo ne tsaye a waje, sanye da doguwar riga mai launin toka. Ya riƙe ƙaramin jaka a hannunsa, kansa a sunkuye.
+
+“Waye?” Aminu ya tambaya ba tare da buɗe ƙofar ba.
+
+“Sunana Haruna. Ina son magana da Hajiya Safiya.”
+
+Aminu ya juya ya kalli mahaifiyarsa. Fuskarta ta canja.
+
+“Haruna?” ta maimaita a hankali.
+
+Ya koma bakin ƙofa. “Me ya kawo ka nan da dare?”
+
+“Ba zan iya tsayawa a waje ba. Akwai wanda ya bi ni daga kasuwa. Ban san ko har yanzu yana kusa ba.”
+
+Aminu bai buɗe ƙofar nan take ba. Ya duba ta taga, ya ga titi babu kowa. Daga nan ya buɗe ƙofar kaɗan, ya bar sarkar tsaro a wurinta.
+
+Dattijon ya nuna masa tafin hannunsa babu komai. “Na fahimci taka-tsantsanka. Amma idan na zo da mugun nufi, da ban tsaya ina ƙwanƙwasawa ba.”
+
+Aminu ya cire sarkar, ya ba shi hanya. Haruna ya shiga, ya kalli falon, sannan idanunsa suka tsaya kan Hajiya Safiya.
+
+“Safiya,” ya ce cikin murya mai rauni. “Na san kin daɗe kina jiran wannan rana.”
+
+Hajiya Safiya ta miƙe. “Shekaru nawa, Haruna? Shekaru nawa ka yi kana ɓoye kanka?”
+
+Haruna ya sunkuyar da kai. “Na yi shiru ne saboda na ji tsoro. Amma shiru na ya ƙara tsawaita wahalar da kuke ciki.”
+
+Aminu ya matsa kusa. “Kai ne Haruna da muke nema?”
+
+“Idan kana nufin mutumin da ya san Sani da Abdullahi, eh. Ni ne.”
+
+Aminu ya ji kamar an buɗe wata ƙofa a gabansa. “To, ka gaya mana gaskiya. Me ya faru tsakanin mahaifina da Alhaji Abdullahi?”
+
+Haruna ya ajiye jakarsa a ƙasa. “Ba zan iya ba da amsa cikin dare guda ba. Kuma ba zan so ku yarda da duk abin da zan faɗa ba sai kun ga hujja. Amma akwai abu guda da ya kamata ku sani: mahaifinka bai bar ku da talauci saboda ya yi sakaci ba. Ya yi ƙoƙarin kare wani abu da ya fi kuɗi muhimmanci.”
+
+“Me ya kare?” Aminu ya tambaya.
+
+Haruna ya kalli hoton da ke kan tebur. “Wannan hoton yana da alaƙa da ranar da aka fara zargin Sani.”
+
+### SHAFI NA BIYU
+
+Haruna ya zauna, amma bai cire jakarsa daga kusa da ƙafarsa ba. Ya buɗe ta, ya zaro wani tsohon littafin rubutu mai murfin fata. Gefun littafin sun tsage, wasu shafuka kuma sun yi launin ruwan kasa saboda shekaru.
+
+“Wannan ba ita ce takardar asali ba,” ya ce, “amma akwai bayanan da mahaifinka ya rubuta kafin komai ya rikice.”
+
+Aminu ya miƙa hannu, amma Haruna ya ɗaga littafin sama kaɗan.
+
+“Ka yi haƙuri. Kafin ka karanta, ka fahimci cewa akwai sunaye a ciki. Wasu daga cikinsu suna da iyalai. Ba za mu jefa kowa cikin zargi ba sai mun tabbatar da abin da ya faru.”
+
+Hajiya Safiya ta kalle shi da kaifi. “Haruna, ka zo nan ne domin ka taimaka mana ko domin ka sake jefa mu cikin ruɗani?”
+
+“Na zo ne domin in daina gudu,” ya amsa. “Amma ba zan yi kamar ni ba ni da laifi ba. Na san wani ɓangare na abin da ya faru, kuma na yi shiru a lokacin da ya kamata in yi magana.”
+
+Aminu ya buɗe littafin. A shafukan farko akwai ranaku, lambobin kuɗi da bayanan wasu kadarori. A gefe an rubuta sunayen Sani da Abdullahi. A wani shafi kuma akwai kalmomin: *“Kwafin ya tafi. Asalin yana hannun mai shaida.”*
+
+“Wane ne mai shaidar?” Aminu ya tambaya.
+
+Haruna ya girgiza kai. “Ban san inda yake yanzu ba. A lokacin akwai mutum uku da suka san yadda aka fara wannan yarjejeniya. Ni na riƙe kwafi, Sani ya san yadda aka tara bayanan, Abdullahi kuma shi ne ke kula da harkar kuɗi. Amma wani mutum na huɗu ya shiga daga baya.”
+
+“Mutumin da aka goge fuskarsa?” Aminu ya tambaya.
+
+Haruna bai amsa kai tsaye ba. Ya ɗauki hoton ya duba gefensa. “Wannan hoton an ɗauke shi ne kafin takaddamar ta tsananta. Amma wanda ya goge fuskar bai yi haka domin ya ɓoye sunan mutum kawai ba. Yana son a rasa hanyar gane wanda ya kasance a wurin.”
+
+Hajiya Safiya ta zauna a hankali. “Kana nufin wanda ya goge hoton yana da shi a hannunsa?”
+
+“Ko yana da damar shiga wurin da ake ajiye shi. Ba zan iya cewa wanene ba.”
+
+Aminu ya nuna haruffan S.A. da ke bayan hoton. “Waɗannan fa?”
+
+Haruna ya ɗauki hoton kusa da fitila. “Na taɓa ganin irin wannan alama a wasu takardu. Amma ba zan iya tabbatar da ma’anarta ba. Kada ku ɗauke ta a matsayin sa hannu har sai mun ga asalin takardar.”
+
+Aminu ya yi shiru na ɗan lokaci. “Me ya sa ka jira har yanzu kafin ka zo?”
+
+Haruna ya runtse ido. “Domin na samu saƙo cewa an fara neman littafin nan. Na yi tunanin idan na ɓoye shi, zan kare kaina. Amma jiya wani ya shiga tsohon ɗakina. Bai ɗauki komai ba. Ya bar min hoton da aka yanke daga wannan. A bayan hoton an rubuta cewa lokaci na ƙarewa.”
+
+Ya zaro wani ƙaramin hoto daga aljihunsa ya ajiye a kan tebur. Hoton ƙofar wani tsohon ofishi ne. A ƙasan sa akwai kwanan wata na makon da ya gabata.
+
+Aminu ya ɗaga kai. “Wane ne ya ɗauki hoton?”
+
+“Ban sani ba. Amma mutumin ya san inda nake zama, kuma ya san ina da wannan littafin.”
+
+Hajiya Safiya ta tambaya, “Shin kana ganin Faisal yana cikin wannan?”
+
+Haruna ya yi nazarin fuskarta. “Na ji sunan Faisal a baya. Amma ba zan iya cewa shi ne mai bin diddiginmu ba. Abin da zan iya cewa shi ne, a lokacin da aka fara cire shafuka daga kundin, akwai wani matashi da ke kai da dawo da takardu. Ban san ko shi ne wannan Faisal ɗin ba.”
+
+Aminu ya ji zuciyarsa ta nauyi. Ya tuna hoton da Faisal yake riƙe da kundin, da saƙonnin da yake ƙoƙarin ɓoyewa.
+
+“Me ya kamata mu yi yanzu?” ya tambaya.
+
+Haruna ya rufe littafin. “Kada ku sanar da kowa cewa ina nan. Zan ba ku kwafin wasu shafuka, amma asalin littafin zan riƙe har sai na tabbatar da inda zan ajiye shi cikin aminci. Ku kuma nemi wanda ya rubuta wasiƙar da ke gidan Zainab. Rubutun na iya taimaka mana wajen gane wanda ya san yarjejeniyar.”
+
+A lokacin ne aka ji wani sauti a waje, kamar ƙaramar ƙara daga ƙofar ƙarfe. Aminu ya tashi ya je taga. Ya ɗan buɗe labule, ya hango hasken mota yana wucewa a hankali. Motar ta tsaya na ɗan lokaci a ƙarshen titi, sannan ta kashe fitilunta.
+
+“Haruna,” ya kira a hankali, “kana tsammanin wanda ya bi ka ne?”
+
+Dattijon ya tashi da sauri. “Ba zan iya zama a nan ba.”
+
+Aminu ya koma ƙofar, ya leƙa. Motar ta sake kunna fitilu, ta juya ta tafi. Bai iya ganin lambar ta ba.
+
+Hajiya Safiya ta ɗauki littafin da Haruna ya bari a kan tebur. “Ka manta da wannan.”
+
+Haruna ya girgiza kai. “Ku riƙe shi. Wannan kwafi ne kawai. Idan aka ɗauke shi, ba zai warware komai ba. Amma ku kula da shi.”
+
+Ya ɗauki jakarsa, ya nufi ƙofa. Kafin ya fita, ya tsaya ya kalli Aminu.
+
+“Ka yi haƙuri da mahaifinka idan ka gano ya yi shiru a wasu lokuta. Ba duk shiru ne alamar laifi ba. Wani lokaci mutum yana ƙoƙarin kare wanda yake ƙauna.”
+
+Aminu ya kasa amsawa.
+
+Haruna ya fita cikin dare. Aminu ya jira har ya ga ya wuce ƙarshen titi kafin ya rufe ƙofa. Da ya dawo falo, Hajiya Safiya tana riƙe da littafin, hawaye sun taru a idanunta.
+
+“Kin san abin da Haruna yake nufi?” ya tambaya.
+
+Ta girgiza kai. “Na san mahaifinka ya taɓa cewa akwai gaskiyar da za ta iya cutar da mutane idan ta fito ba tare da shiri ba. Ban san duk abin da ya faru ba. Amma yanzu na fara ganin cewa ba ni kaɗai aka bar cikin duhu ba.”
+
+Aminu ya zauna kusa da ita. “Ba zan daina neman gaskiya ba, Mama. Amma ba zan bari a sake cutar da mu saboda ɓoye-ɓoye ba.”
+
+Hajiya Safiya ta riƙe hannunsa. “Ka yi hankali. Kada neman gaskiya ya sa ka rasa kanka.”
+
+### ƘARSHEN BABI NA GOMA SHA UKU
+
+Bayan Haruna ya bar gidan, Aminu ya sake duba ƙofar ta taga. A gefen titi, wani ƙaramin takarda ya makale a ƙarƙashin abin goge ruwan sama na tsohuwar motar da ke kusa da gidan.
+
+Ya fita ya ɗauko ta. Takardar ba ta da sa hannu. A ciki akwai jimla guda:
+
+*“Haruna ya zo wurinku. Yanzu kun shiga cikin abin da ba za ku iya fita daga cikinsa cikin sauƙi ba.”*
+
+Aminu ya koma ciki ya nuna wa mahaifiyarsa. Ta karanta, ta yi shiru.
+
+A lokaci guda, a wani wuri daban, Faisal ya karɓi saƙo daga lambar da ta saba ba shi umarni:
+
+*“An ga Haruna yana zuwa unguwar Aminu. Ka gano abin da ya kai masa.”*
+
+Faisal ya kalli saƙon, sannan ya buɗe tsohon hoton ofishin da yake ɓoye. Ya gane cewa mutumin da ke matsa masa yana da bayanai fiye da yadda ya taɓa zato.
+
+Ya fara rubuta wa Aminu, amma bai aika ba.
+
+Aminu kuwa ya tsaya a gaban taga, yana kallon duhun titi. Baƙon da ya zo da tsakar dare ya kawo musu ɗan haske, amma hasken ya nuna musu cewa akwai wasu inuwa da suka fi kusa da su fiye da yadda suka yi zato.
+
+*Babi na gaba: HOTON DA AKA ƁOYE.*
