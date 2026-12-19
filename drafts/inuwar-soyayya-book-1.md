@@ -3685,3 +3685,217 @@ Ya rubuta amsa, amma kafin ya aika sai wani sabon saƙo ya shigo daga wata lamba
 Aminu ya ajiye wayar. Alƙawarin da ya yi na kare Zainab zai iya fara gwajinsa ne a wurin mutumin da ya fi kusa da shi.
 
 *Babi na gaba: HANNUN DA YA CI AMANA.*
+
+
+---
+
+# BABI NA GOMA SHA TAKWAS
+## HANNUN DA YA CI AMANA
+
+*Cin amana ba koyaushe yake zuwa da fuskar maƙiyi ba. Wani lokaci yana zuwa ne da murmushin wanda ka saba kira aboki.*
+
+### SHAFI NA ƊAYA
+
+Da safe, Aminu ya tashi da saƙonnin biyu a zuciyarsa. Na farko daga Faisal, wanda ya nemi su haɗu su kaɗai. Na biyun kuma daga lambar da ba a sani ba, wanda ya umurce shi ya tambayi Faisal game da ranar da aka ɗauki hoton lamba 04.
+
+Ya zauna a gefen gadonsa, yana kallon wayar. A baya, idan Faisal ya kira shi, ba ya buƙatar tunani kafin ya amsa. Sun yi shekaru suna tare; sun raba wahala, dariya da ƙananan nasarori. Faisal ya san halin gidansu, ya san irin nauyin da Aminu ke ɗauka, kuma ya taɓa taimaka masa a lokacin da kuɗi suka yi ƙaranci. Yanzu kuwa, duk waɗannan abubuwan sun zama dalilin da ya sa zargin Faisal ya fi masa zafi.
+
+Hajiya Safiya ta shigo ɗakin da kofin shayi. Ta lura da yadda ɗanta yake kallon waya ba tare da ya motsa ba.
+
+“Me ke damunka tun da safe?”
+
+Aminu ya yi ƙoƙarin murmushi. “Wata magana ce ta aiki.”
+
+Ta ajiye kofin. “Ka san ni ba na tilasta maka ka faɗi abin da ba ka shirya ba. Amma kada ka bari damuwa ta sa ka ɗauki mataki cikin gaggawa.”
+
+“Idan mutum ya gano cewa abokinsa yana ɓoye masa wani abu fa?”
+
+Hajiya Safiya ta zauna kusa da shi. “Sai ya fara da tambaya, ba da hukunci ba. Amma kada ya manta cewa amana tana buƙatar gaskiya daga ɓangarorin biyu.”
+
+Aminu ya gaya mata cewa Faisal ya nemi ganawa, kuma ya ce kada ya zo da Zainab. Hajiya Safiya ta ba shi shawarar ya zaɓi wurin jama'a, ya sanar da wani inda zai kasance. Bai yi mamakin shawarar ba; mahaifiyarsa ta saba kallon haɗari tun kafin ya bayyana.
+
+Kafin ya fita, ya kira Zainab ya gaya mata komai, har da saƙon da ya umurce shi ya tambayi Faisal game da ranar hoton lamba 04.
+
+“Ka saurare shi,” Zainab ta ce, “amma kada ka bari ya matsa maka ka yanke hukunci a lokacin da kake cikin fushi.”
+
+“Na fahimta.”
+
+“Ka tuna, gaskiya ba ta buƙatar ka cutar da kanka domin tabbatar da ita.”
+
+Faisal ya zaɓi wani ƙaramin gidan shayi kusa da babban titi. Ya isa kafin Aminu, ya zauna a teburin da ke kusa da taga. Yana ta kallon ƙofar duk lokacin da wani ya shigo. Da Aminu ya iso, Faisal ya yi ƙoƙarin murmushi, amma murmushin bai kai idanunsa ba.
+
+“Abokina,” ya ce yana miƙa hannu.
+
+Aminu ya amsa gaisuwar, ya zauna. “Ka ce akwai abin da za ka gaya min.”
+
+Faisal ya kalli ma'aikacin da ya zo karɓar odarsu. Ya nemi ruwa, sannan ya jira har mutumin ya tafi.
+
+“Na san kana binciken tsohon sirrin iyalanka,” ya fara.
+
+“Ta yaya ka sani?”
+
+“Na ji wasu maganganu. Kuma na san cewa Zainab ma tana ciki.”
+
+“Wannan ba amsa ba ce.”
+
+Faisal ya shafa goshinsa. “Akwai mutumin da ya tuntube ni tun kafin ka fara wannan binciken. Ya nemi in tattara masa bayanai game da kai da gidan Alhaji Abdullahi.”
+
+Aminu ya ji wani sanyi ya ratsa shi. “Wane mutum?”
+
+“Ban san cikakken sunansa ba. Yana amfani da lambobi daban-daban. Da farko ya ce aikin bincike ne kawai. Ya biya ni domin in gano ko kai ɗan Sani ne, da kuma ko kana da wata tsohuwar takarda.”
+
+“Ka karɓi kuɗi domin ka bincike ni?”
+
+Faisal ya sunkuyar da kai. “Eh.”
+
+Aminu ya jingina da kujera. Bai yi ihu ba, bai kuma tashi ba. Sai dai fuskarsa ta nuna cewa amsar ta yi masa rauni fiye da yadda ya zata.
+
+“Tun yaushe?”
+
+“Tun kafin mu fara jin labarin hoton. Ban san cewa al'amarin zai kai nan ba.”
+
+“Ka san yadda mahaifiyata ta yi fama. Ka san yadda na yi ƙoƙarin riƙe gida. Ka zaɓi kuɗi maimakon ka zo ka gaya min.”
+
+Faisal bai samu amsa ba.
+
+“Me ya sa ka yi?”
+
+“Na shiga wasu matsalolin kuɗi. Na yi tunanin zan iya yin aikin ba tare da ya shafe ka ba. Mutumin ya ce idan na taimaka masa, zai biya ni sosai. Ban yi tunanin zai zama haka ba.”
+
+Aminu ya ɗauki gilashin ruwa, ya sha kaɗan. “Ranar da aka ɗauki hoton lamba 04, ina kake?”
+
+Faisal ya ɗaga kai da sauri. “Wane ne ya gaya maka ka tambaye ni wannan?”
+
+“Ka amsa tambayar.”
+
+“Na kasance a wani ɗakin ajiya. Na kai wasu takardu ne a madadin mutumin da ya ɗauke ni aiki.”
+
+“Wane ɗakin ajiya?”
+
+“Ba na tuna adireshin. An kai ni da mota. Amma akwai wata ƙofa mai lamba 04. Na ga wasu takardu da aka nade a cikin rufi. An ce kada in buɗe su.”
+
+“Ka ga hoton?”
+
+“Ban ga hoton ba a lokacin. Amma wani mutum ya zo bayan na gama. Ya tambaye ni ko na ga shafin da aka cire daga kundin. Na ce ban gani ba.”
+
+“Wane mutum?”
+
+“Ban san sunansa ba. Amma yana da tabo a hannunsa na dama.”
+
+Aminu ya rubuta bayanin a wayarsa. “Me ya sa ba ka gaya min tun farko ba?”
+
+“Na ji tsoro. Ya yi min barazana.”
+
+“Ka yi tunanin kanka kaɗai?”
+
+Faisal ya sunkuyar da kai. “Na yi kuskure.”
+
+### SHAFI NA BIYU
+
+Aminu ya miƙe. “Ba zan iya yanke hukunci a kanka yanzu ba. Amma daga yau, kada ka sake zuwa gidanmu ko ka nemi bayanin mahaifiyata. Idan kana son gyara abin da ka yi, ka faɗi duk abin da ka sani ga Haruna. Ba ni kaɗai ba.”
+
+Faisal ya miƙe shi ma. “Za ka iya gafarta min?”
+
+“Gafara ba kuɗin fansa ba ce. Kana buƙatar nuna cewa ka fahimci abin da ka yi. Kuma dole ne ka daina ɓoye gaskiya.”
+
+Aminu ya bar gidan shayin. A cikin motarsa, ya kira Haruna ya ba shi labarin ganawar, musamman maganar ɗakin ajiya da ƙofar lamba 04.
+
+Haruna ya yi shiru na ɗan lokaci. “Kada ka je neman wannan wuri da kanka. Idan Faisal yana faɗin gaskiya, akwai yiwuwar an shirya maka tarko tun farko.”
+
+“Amma ya ce zai iya gane hanyar.”
+
+“Ka bar shi ya fara rubuta duk abin da ya tuna. Kada ka kai shi wurin har sai mun tantance bayanansa.”
+
+Aminu ya yarda, sannan ya kira Zainab. Ya gaya mata cewa Faisal ya amsa karɓar kuɗi domin ya bincike su.
+
+Zainab ta yi shiru kafin ta ce, “Na san wannan zai yi maka zafi.”
+
+“Abin da ya fi min zafi shi ne yadda ya san matsalolinmu, amma ya zaɓi ya yi amfani da su.”
+
+“Ka ba shi damar faɗin gaskiya, amma kada ka mayar da amana kamar ba ta da iyaka.”
+
+Aminu ya numfasa. “Ba zan yi hakan ba.”
+
+A wannan lokacin, Faisal yana zaune shi kaɗai a cikin motarsa. Ya buɗe jakar da ya zo da ita. A ciki akwai wasu takardun da ya kwashe daga wani aljihun tebur a gidan Alhaji Abdullahi. Bai yi niyyar ba Aminu su ba tun farko, amma bayan ganawar ya fahimci cewa ba zai iya ci gaba da ɓoye komai ba.
+
+Ya fito da wata takarda mai launin rawaya. A saman ta akwai rubutun hannu: **“Ranar ajiya — 04.”** A ƙasan rubutun akwai sa hannun mutum biyu, amma ɗaya an goge shi da tawada.
+
+Faisal ya ɗauki hoton takardar, ya ajiye ta cikin wayarsa. Ya yi tunanin aika wa Aminu, amma kafin ya yi haka wayarsa ta yi ƙara.
+
+Saƙo ne daga lambar da ta saba ba shi umarni:
+
+*“Mun san ka haɗu da Aminu. Kada ka sake gaya masa abin da ya faru a ɗakin ajiya. Ka kawo takardar da ke hannunka kafin dare.”*
+
+Faisal ya ji tsoro. Ya duba madubin motarsa, sai ya ga wata mota mai duhun gilashi ajiye a gefen titi. Bai iya ganin wanda ke ciki ba.
+
+Ya kunna motarsa ya bar wurin. Amma motar ta tashi a bayansa.
+
+Aminu kuwa yana dawowa gida lokacin da wani kira ya shigo. Lambar Faisal ce.
+
+“Na manta da wani abu,” Faisal ya ce cikin sauri. “Ina da takarda da za ta iya taimaka mana. Amma akwai wanda yake bina.”
+
+“Ka je wurin jama'a. Kada ka tsaya a wuri mai duhu. Ka kira Haruna.”
+
+“Na riga na kira shi, amma bai ɗauka ba. Aminu, idan wani abu ya same ni, ka duba aljihun tebur na uku a ofishin da muka taɓa zuwa tare.”
+
+“Faisal, kada ka yi wani abu cikin gaggawa. Ina zuwa—”
+
+Kiran ya katse.
+
+Aminu ya kira Faisal sau da yawa, amma bai samu amsa ba. Ya kira Haruna, ya gaya masa abin da ya faru. Haruna ya ce kada ya bi motar Faisal shi kaɗai; zai nemi a duba wuraren da Faisal ya saba zuwa.
+
+Bayan mintuna kaɗan, Zainab ta kira Aminu.
+
+“Na samu saƙo daga wata lamba,” ta ce. “Hoton Faisal ne, yana tsaye kusa da wata mota. An rubuta cewa ‘wanda ya ci amana zai biya’.”
+
+Aminu ya rufe idanunsa. “Kada ki fita daga gida. Ki sanar da mahaifiyarki.”
+
+“Me ya faru da Faisal?”
+
+“Ban sani ba tukuna.”
+
+Da dare ya yi, Haruna ya kira Aminu. An samu motar Faisal a wani gefen titi, amma babu shi a ciki. Ƙofar motar a buɗe take, jakarsa kuma babu ita.
+
+A kan kujerar gaba akwai ƙaramin takarda da aka rubuta da hannu:
+
+**“Ba duk wanda ya ɓace ne aka sace shi ba. Wasu suna gudu daga abin da suka aikata.”**
+
+Aminu ya karanta kalmomin sau biyu. Bai san ko Faisal ya gudu ne saboda tsoro, ko wani ya ɗauke shi ba. Amma ya san cewa yanzu ba batun cin amanar aboki kawai ba ne.
+
+### ƘARSHEN BABI NA GOMA SHA TAKWAS
+
+Da Aminu ya koma gida, ya tarar da Hajiya Safiya tana zaune a falo. Ta ga damuwa a fuskarsa.
+
+“Faisal ne?” ta tambaya.
+
+Aminu ya gyada kai. “Ya amsa cewa ya karɓi kuɗi domin ya bincike mu. Yanzu kuma ya ɓace.”
+
+Hajiya Safiya ta dafe ƙirjinta. “Allah Ya kiyaye.”
+
+Aminu ya zaro wayarsa. Akwai sabon saƙo daga lambar da ba a sani ba. Wannan karon hoton tsohon ɗakin ajiya ne, ƙofar da ke jikin hoton tana ɗauke da lamba **04**.
+
+A ƙarƙashin hoton an rubuta:
+
+*“Abokinka ya san ƙofar. Amma bai san wanda ke jiran ku a bayanta ba.”*
+
+Aminu ya nuna wa Haruna hoton. Dattijon ya duba shi, sai fuskarsa ta canja.
+
+“Wannan ba hoton tsohon ɗakin ajiya ba ne kawai,” ya ce. “An sake amfani da wannan wurin kwanan nan.”
+
+“Ta yaya ka sani?”
+
+Haruna ya nuna ƙaramin alamar da ke gefen ƙofar. “An canja makullin. Wannan sabon abu ne.”
+
+Aminu ya ji zuciyarsa ta buga. Idan an sake buɗe ɗakin, to wataƙila shafin huɗu yana nan. Amma idan wani yana jiran su a wurin, shiga ba tare da shiri ba zai iya zama kuskure mafi girma.
+
+Sai wayar Haruna ta yi ƙara. Ya ɗauka, ya saurara, sannan ya kalli Aminu.
+
+“An samu wani abu a cikin motar Faisal,” ya ce.
+
+“Me aka samu?”
+
+Haruna ya sauke muryarsa.
+
+“Takardar da ke ɗauke da sunan mahaifinka. Amma abin da ya fi ban mamaki shi ne… an rubuta ranar da za a miƙa amanar ƙarshe.”
+
+*Babi na gaba: BIKIN DA YA ZAMA BALA'I.*
