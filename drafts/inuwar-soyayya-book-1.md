@@ -3899,3 +3899,258 @@ Haruna ya sauke muryarsa.
 “Takardar da ke ɗauke da sunan mahaifinka. Amma abin da ya fi ban mamaki shi ne… an rubuta ranar da za a miƙa amanar ƙarshe.”
 
 *Babi na gaba: BIKIN DA YA ZAMA BALA'I.*
+
+---
+
+# BABI NA GOMA SHA TARA
+## BIKIN DA YA ZAMA BALA'I
+
+*Wani lokaci, ana shirya biki domin a haɗa zukata, amma tsohon sirri kan zo ya tuna wa mutane cewa akwai raunukan da ba su taɓa warkewa ba.*
+
+### SHAFI NA ƊAYA
+
+Tun da sassafe gidan Alhaji Abdullahi ya fara cika da motsi. Ma'aikata suna gyaran harabar gida, ana ɗaura fitilu a kan bishiyoyi, ana shimfiɗa tabarma da kujeru, yayin da masu girki ke ta kai-komo tsakanin kicin da babban ɗakin cin abinci. Alhaji ya shirya taron liyafa ne domin murnar kammala wani babban aikin kasuwancinsa. Ya gayyaci 'yan uwa, abokan hulɗa da wasu manyan baƙi. A wajensa, taron zai zama wata dama ta nuna cewa gidansa yana nan daram, duk da jita-jitar da ta fara yawo game da tsoffin takardu.
+
+Zainab ta sauko daga bene sanye da doguwar riga mai launin ruwan kasa. Ta tsaya a bakin falo tana kallon yadda ake shirye-shirye. Tun daren jiya hankalinta bai kwanta ba. Saƙon da ta samu game da Faisal ya dame ta, musamman yadda ba a san inda yake ba. Ta kira Aminu sau biyu, amma ya ce Haruna na ƙoƙarin gano inda Faisal yake.
+
+Hajiya Mariya ta fito daga ɗaki tana gyara mayafinta.
+
+“Kin shirya kuwa?” ta tambaya.
+
+“Na shirya, Mama. Amma ban ji daɗin wannan taron ba.”
+
+“Me ya sa?”
+
+Zainab ta yi shiru na ɗan lokaci. “Kamar akwai abin da ke shirin faruwa. Baba ma tun safe yake cikin damuwa.”
+
+Hajiya Mariya ta kalli gefen falo, ta tabbatar babu wanda ke sauraron su. “Ba duk abin da mutum yake ji a zuciyarsa ne yake faruwa ba. Amma idan kin ga alamun haɗari, kada ki yi watsi da su.”
+
+“Mama, kin san abin da ke faruwa tsakanin Baba da dangin Aminu?”
+
+Fuskar Hajiya Mariya ta yi tsauri. “Na gaya miki cewa akwai abubuwan da suka faru tun kafin ki girma. Amma ba zan so ki shiga tsakiyarsu ba tare da kin san gaskiya ba.”
+
+“Ta yaya zan san gaskiyar idan kowa yana ɓoye min ita?”
+
+Hajiya Mariya ta numfasa. “Akwai bambanci tsakanin neman gaskiya da bin ta cikin duhu. Ki yi hankali.”
+
+Kafin Zainab ta sake tambaya, Alhaji Abdullahi ya shigo. Ya sanya babbar riga mai kyau, agogonsa yana kyalli a wuyan hannunsa. Ya yi musu murmushi, amma idanunsa ba su da annuri.
+
+“Baƙi za su fara zuwa nan ba da daɗewa ba,” ya ce. “Zainab, ina son ki tarbi mutanen da suka zo. Ki nuna musu cewa wannan gida yana da mutunci.”
+
+“Zan yi, Baba.”
+
+Ya juya ya kalli matarsa. “Mariya, ina son ki kasance kusa da ni yau. Kada a samu wani abu da zai ɓata taron.”
+
+Hajiya Mariya ta amsa a hankali. “In sha Allah.”
+
+A wani ɓangaren birnin, Aminu yana zaune tare da Haruna a wani ƙaramin ofishi. A kan tebur akwai kwafin hoton ɗakin ajiya mai lamba 04 da kuma bayanan da suka tattara game da takardar da aka samu a motar Faisal. Haruna ya karanta rubutun da ke jikin takardar sau da dama, amma bai bayyana komai ba.
+
+“Ranar da aka rubuta a nan,” Aminu ya ce, “ita ce ranar da mahaifina ya bar aiki a kamfanin?”
+
+Haruna ya gyada kai. “Haka bayanan da muka samu suka nuna. Amma ba mu da cikakken tabbaci ko ranar miƙa amanar ce, ko ranar da aka shirya miƙa ta.”
+
+“Me ya sa Faisal ya ɓoye mana wannan takarda?”
+
+“Wataƙila ya ji tsoro. Wataƙila kuma bai san abin da take nufi ba. Kada mu gina hukunci a kan zato.”
+
+Aminu ya dube shi. “Har yanzu ba mu san inda yake ba.”
+
+“An nemi shi a wuraren da ya saba zuwa. Ba a same shi ba. Amma wani ya ce ya ga motarsa kusa da tsohon ofishin da ya taɓa aiki.”
+
+Aminu ya tuna da maganar Faisal game da aljihun tebur na uku. “Wataƙila abin da ya bar a ofishin yana da alaƙa da takardar.”
+
+“Za mu bincika, amma ba yau ba. Ka tuna, duk wanda ya aika maka hoton ɗakin ajiya yana son ka yi sauri. Kada ka ba shi abin da yake nema.”
+
+Wayar Aminu ta yi ƙara. Zainab ce.
+
+“Yaya kake?” ta tambaya.
+
+“Ina tare da Haruna. Kina lafiya?”
+
+“Ina lafiya, amma yau akwai taron gida. Ina so ka sani cewa idan wani abu ya faru, kada ka yi gaggawar zuwa nan kai kaɗai.”
+
+Aminu ya yi murmushi mai rauni. “Kin san ba zan yi watsi da gargadinki ba.”
+
+“Na san. Amma ina jin tsoro.”
+
+“Ni ma ina jin tsoro, Zainab. Amma ba zan bari tsoro ya sa mu daina neman gaskiya ba.”
+
+Ta yi shiru, sannan ta ce, “Ka yi min alƙawarin za ka kiyaye kanka.”
+
+“Na yi.”
+
+Bayan sun katse, Haruna ya ɗaga kai. “Taron gidan Alhaji ne yau, ko?”
+
+“Eh.”
+
+Haruna ya yi tunani na ɗan lokaci. “Ka guji zuwa wurin idan ba a gayyace ka ba. Kuma idan ka ji wani labari, ka fara sanar da ni.”
+
+Aminu ya amince. Bai san cewa kafin dare ya yi, wannan taron zai shafi rayuwarsa kai tsaye ba.
+
+Da yamma, baƙi suka fara isa gidan Alhaji Abdullahi. An ji kiɗa mai laushi a harabar gida, ana musayar gaisuwa da dariya. Zainab tana tarbar baƙi tare da mahaifiyarta. A duk lokacin da ta ga wani baƙo ya shigo, sai ta duba fuskarsa, kamar tana tsammanin ganin wani da ba ta san ko wanene ba.
+
+Faisal bai bayyana ba. Alhaji Abdullahi ya tambayi mai kula da baƙi ko ya ga wani matashi mai suna Faisal, amma aka ce ba a gan shi ba. Ya ɓoye damuwarsa, ya ci gaba da tarbar manyan baƙi.
+
+Sai ga wani mutum mai matsakaicin shekaru ya shigo. Sanye yake da riga mai launin toka, hannunsa na dama yana riƙe da ƙaramin jakar fata. Ya yi gaisuwa ga Alhaji, sannan ya ce a hankali, “Na zo ne saboda maganar da muka yi.”
+
+Alhaji ya kalli jakar. “Ba yanzu ba. Ka jira har taron ya lafa.”
+
+Mutumin ya ɗan sunkuyar da kai. “Lokaci ya kusa ƙarewa.”
+
+Alhaji ya matse leɓɓansa. “Na ce ka jira.”
+
+Mutumin ya juya ya shiga cikin baƙi. Zainab ta lura da gajeriyar tattaunawar, amma ba ta ji abin da suka faɗa ba.
+
+### SHAFI NA BIYU
+
+Da dare ya fara yin duhu, an fara gabatar da jawabai. Alhaji Abdullahi ya tashi ya yi godiya ga baƙi, ya yaba wa ma'aikatansa, sannan ya yi magana kan muhimmancin haɗin kai da amana a harkokin kasuwanci. Kalmar “amana” ta sa Hajiya Mariya ta kalli mijinta. Ita kaɗai ce ta fahimci yadda wannan kalma ta yi nauyi a bakinsa.
+
+Aminu kuwa yana gida lokacin da aka kira shi daga wata lamba da bai sani ba.
+
+“Ka san inda Faisal yake?” muryar namiji ta tambaya.
+
+“Wane ne kai?”
+
+“Ba wannan ne abin da ya kamata ka fara tambaya ba. Abokinka ya bar maka saƙo. Ka duba wurin da kuka taɓa zama tare.”
+
+“Wane wuri?”
+
+Kiran ya katse.
+
+Aminu ya kira Haruna nan take. Ya ba shi labarin kiran, sai Haruna ya ce, “Kada ka fita. Zan duba lambar idan akwai hanyar gano inda ta fito.”
+
+Amma kafin Haruna ya gama magana, wani saƙo ya shigo wayar Aminu. Hoto ne na taron gidan Alhaji Abdullahi. An ɗauki hoton daga nesa, ana ganin Zainab tana tsaye kusa da mahaifiyarta. A ƙarƙashin hoton akwai rubutu:
+
+*“Idan kana son sanin inda Faisal yake, ka kalli wanda ke tsaye kusa da Zainab.”*
+
+Aminu ya ji bugun zuciyarsa ya ƙaru. Ya aika hoton ga Haruna, sannan ya kira Zainab.
+
+“Ki shiga cikin gida yanzu,” ya ce da zarar ta ɗauka.
+
+“Me ya faru?”
+
+“Na samu hotonki daga wani mutum. Ban san abin da yake nufi ba, amma ina so ki shiga gida ki sanar da mahaifiyarki.”
+
+Zainab ta duba gefenta. Ba ta ga wani abu na musamman ba. “Aminu, ina tsakiyar taro. Baba yana nan.”
+
+“Ki yi abin da na ce, don Allah.”
+
+Ta ji tsoron da ke cikin muryarsa. Ta kira mahaifiyarta da hannu, suka shiga cikin falon da ke kusa da harabar. A wannan lokacin ne wutar fitilu ta ɗan yi kyalli, sannan kiɗan ya tsaya. Wasu baƙi suka fara tambayar abin da ya faru.
+
+Ma'aikaci ya yi sauri ya ce an samu matsala a janareta. Amma a cikin wannan ɗan duhun, mutumin da ke riƙe da jakar fata ya matsa kusa da Alhaji Abdullahi. Ya miƙa masa ƙaramin takarda.
+
+Alhaji ya karɓa, ya karanta, sai launin fuskarsa ya canja. Ya kalli mutumin da sauri.
+
+“Wane ne ya aiko ka?”
+
+Mutumin ya amsa da murya ƙasa, “Wanda ya ce lokaci ya yi.”
+
+Kafin Alhaji ya sake magana, an ji ƙarar wani abu ya faɗo a gefen harabar. Mutane suka juya. Wani tire ne ya faɗi daga hannun ma'aikaci, gilashi ya tarwatse. Ba a samu rauni ba, amma hayaniyar ta sa mutane suka fara motsi.
+
+Hajiya Mariya ta kama hannun Zainab. “Ki tsaya kusa da ni.”
+
+A lokacin ne wani matashi ya shigo daga ƙofar gefe. Ya yi sauri ya nufi wurin da Alhaji yake, yana riƙe da wata ambulaf. Masu tsaro suka tare shi.
+
+“Ina da saƙo ne kawai!” ya yi ihu. “Dole ne Alhaji ya karɓa!”
+
+Alhaji ya umarci masu tsaron su bar shi ya zo. Matashin ya miƙa ambulaf ɗin, sannan ya ja da baya. A jikin ambulaf ɗin an rubuta sunan **Aminu Sani**.
+
+Zainab ta karanta sunan, ta ji jikinta ya yi sanyi. “Me ya sa sunan Aminu yake a nan?”
+
+Alhaji ya karɓi ambulaf ɗin. Bai buɗe shi nan take ba. Ya kalli 'yarsa, sannan ya kalli matashin.
+
+“Wa ya ba ka wannan?”
+
+“Wani mutum ne ya ce in kawo. Bai gaya min sunansa ba.”
+
+“Yaya yake?”
+
+Matashin ya yi bayani, amma kafin ya gama, mutumin mai tabo a hannun dama ya bayyana a bakin ƙofa. Ya tsaya yana kallon Alhaji. Da Alhaji ya gan shi, sai ya koma baya kamar ya ga fatalwa.
+
+“Ba zai yiwu ba,” ya furta.
+
+Hajiya Mariya ta ji maganar. Ta bi kallonsa, ta ga mutumin. Hannunta ya fara rawa.
+
+“Abdullahi,” ta rada, “shi ne?”
+
+Alhaji bai amsa ba. Mutumin ya yi murmushi marar annuri, sannan ya juya ya fita cikin baƙi kafin masu tsaro su gane abin da ke faruwa.
+
+Zainab ta matsa kusa da mahaifinta. “Baba, wane ne wannan?”
+
+“Ba kowa ba ne,” ya amsa da sauri.
+
+“Amma Mama ta san shi.”
+
+Hajiya Mariya ta kalli 'yarta, amma ba ta ce komai ba. Ta san cewa ɓoyewa ba zai ƙara kare su ba har abada.
+
+Aminu kuwa ya karɓi kira daga Haruna. “Na duba lambar da ta kira ka. Ba ta da cikakken bayani, amma akwai wani abu da na gano. Mutumin da ke da tabo a hannun dama an gan shi kusa da gidan Alhaji yau.”
+
+“Wannan shi ne mutumin da Faisal ya ambata?”
+
+“Ba mu da tabbaci, amma alamun suna kama. Kada ka je gidan yanzu.”
+
+Aminu ya dube ambulaf ɗin da hoton ya nuna. “An aika wani abu zuwa gidan Alhaji da sunana. Wataƙila akwai abin da ya kamata in gani.”
+
+“Ka jira. Zan zo mu tafi tare idan ya zama dole.”
+
+A wannan lokacin, wayar Aminu ta yi ƙara. Saƙo ne daga Zainab:
+
+*“Aminu, an kawo ambulaf da sunanka. Baba ya gan shi, amma ya ƙi buɗewa. Akwai wani mutum da ya bayyana, kuma Mama ta san shi. Ina jin tsoro.”*
+
+Aminu ya rubuta mata cewa kada ta taɓa ambulaf ɗin, sannan ya nuna wa Haruna saƙon. Haruna ya yi shiru na ɗan lokaci.
+
+“Wannan taron bai zama taron kasuwanci kawai ba,” ya ce. “Wani ya shirya ya fito da tsohon sirri a gaban mutane.”
+
+A gidan kuwa, Alhaji ya shiga ofishinsa tare da Hajiya Mariya. Ya rufe ƙofa, ya buɗe ambulaf ɗin. A ciki akwai hoton tsohon ɗakin ajiya mai lamba 04, tare da wani ƙaramin takarda. Rubutun ya ce:
+
+*“Ba a manta da ranar da aka yi alkawari ba. Idan ba ku miƙa abin da kuka riƙe ba, za a bayyana wanda ya sa hannu na huɗu.”*
+
+Alhaji ya zauna a hankali. Hajiya Mariya ta rufe baki da tafin hannu.
+
+“Sun dawo,” ta ce.
+
+Alhaji ya ɗaga kai. “Ba su dawo ba. Ba su taɓa tafiya ba.”
+
+A waje, ana ƙoƙarin ci gaba da taron, amma labarin baƙon da ya zo ya riga ya bazu. Baƙi suna tambayar juna abin da ya faru. Wasu sun fara tafiya, wasu kuma suna jiran a ba su bayani.
+
+Sai aka ji ƙarar waya a ofishin Alhaji. Ya ɗauka, ya saurara, sannan ya miƙe da sauri.
+
+“Me kake nufi da an same shi?”
+
+Muryar da ke ɗaya gefen ta amsa, “An same motarsa, amma ba a same shi ba. Kuma akwai jini a kujerar baya.”
+
+Alhaji ya kalli Hajiya Mariya. “Faisal ne.”
+
+Ta girgiza kai, hawaye suka cika idanunta. “Allah Ya sa bai mutu ba.”
+
+Alhaji ya kashe wayar, ya kalli takardar da ke hannunsa. A karo na farko cikin shekaru masu yawa, ya fahimci cewa abin da suka ɓoye ya fara neman hanyar fitowa fili.
+
+### ƘARSHEN BABI NA GOMA SHA TARA
+
+Aminu ya isa bakin gidan Alhaji tare da Haruna, amma masu tsaro ba su bar su shiga ba. Kafin su juya, wata yarinya daga cikin ma'aikatan gida ta zo ta miƙa wa Aminu ƙaramin takarda.
+
+“An ce in ba ka wannan,” ta faɗa, sannan ta koma ciki.
+
+Aminu ya buɗe takardar. Rubutu ne gajere:
+
+*“Kada ka nemi Faisal a gidan Alhaji. Idan kana son ya dawo, ka buɗe ƙofar da aka rufe shekaru ashirin da suka wuce.”*
+
+A ƙarƙashin rubutun akwai zane na ƙofa mai lamba **04**.
+
+Haruna ya karɓi takardar ya duba ta. “Wannan ba gayyata ba ce,” ya ce. “Gargadi ne.”
+
+Aminu ya kalli gidan da ke gabansa. A can ciki akwai Zainab, mahaifinta, da sirrin da ya daɗe yana raba iyalansu. A wani wuri kuma, Faisal yana iya kasancewa cikin haɗari.
+
+Sai wayarsa ta yi ƙara. An aika masa da saƙon murya daga lambar da ba a sani ba. Ya kunna shi.
+
+Muryar Faisal ce, raunana kuma cike da gaggawa:
+
+“Aminu… kada ka yarda da duk abin da Haruna ya gaya maka. Akwai wani abu da bai faɗa maka ba. Kuma mutumin da kuke nema… yana kusa da kai fiye da yadda kake zato.”
+
+Saƙon ya ƙare da ƙarar wani abu ya faɗi, sannan shiru.
+
+Aminu ya ɗaga kai ya kalli Haruna. A karon farko, bai san ko ya kamata ya tambaye shi abin da Faisal ya faɗa ba, ko ya yi shiru ya jira.
+
+Haruna kuwa ya kau da kai.
+
+*Babi na gaba: ƘOFAR DA BA TA KAMATA A BUƊE BA.*
