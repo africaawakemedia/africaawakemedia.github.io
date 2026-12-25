@@ -5035,3 +5035,237 @@ A karon farko, ya fara jin tsoron cewa sirrin da yake nema ba wai kawai zai canj
 
 *Babi na gaba: MAHAIFIYAR DA TA SAN GASKIYA.*
 
+
+---
+
+# BABI NA ASHIRIN DA HUƊU
+## MAHAIFIYAR DA TA SAN GASKIYA
+
+*Wani lokaci uwa kan ɓoye gaskiya ba don ta cutar da ɗanta ba, sai don tana tunanin shiru ne kaɗai zai iya kare shi. Amma idan shiru ya daɗe, shi ma kan zama wani nau'in rauni.*
+
+### SHAFI NA ƊAYA
+
+Aminu bai sake yin barci ba bayan saƙon da ya karɓa. Ya zauna a falo, hoton da aka kawo masa a hannu, yana kallon mahaifiyarsa wadda ta kasa ɗaga kai. Hajiya Safiya kuwa tana zaune a gefen kujera, hannayenta a haɗe, kamar tana ƙoƙarin tara ƙarfin da ta rasa tun shekaru da suka wuce.
+
+“Mama,” Aminu ya kira ta a hankali. “Ba zan tilasta miki ki faɗi abin da ba ki shirya faɗa ba. Amma ki taimake ni in fahimci dalilin da ya sa kowa yake magana game da haihuwata kamar wani abu ne da ya kamata a ɓoye.”
+
+Hajiya Safiya ta share hawayenta da gefen mayafi. “Haihuwa ba laifi ba ce, Aminu. Kai ba ka yi komai ba. Abin da ya faru a lokacin ne ya sa na ji tsoron cewa idan ka san komai, za ka ɗauki nauyin abin da manya suka aikata.”
+
+“Wane ne mutumin da ya riƙe ni?”
+
+Ta kalli hoton. “A daren da aka haife ka, mahaifinka yana tare da ni a asibiti. Amma kafin wayewar gari, ya fita na ɗan lokaci. Ya ce akwai wani abu da dole ya tabbatar. Da ya dawo, fuskar sa ta canja. Ya ɗauke ka daga hannun ungozoma, ya riƙe ka na ɗan lokaci, sannan ya miƙa ka ga wani mutum da ya zo tare da shi.”
+
+“Wane mutum?”
+
+“Ban iya ganin fuskarsa sosai ba. Fitilar ɗakin ta yi rauni, kuma hankalina yana kan jariri. Amma na tuna zoben da ke hannunsa. Zoben ƙarfe ne, da tambarin murabba'i da harafin S a ciki.”
+
+Aminu ya duba hoton. Zoben da ke hannun mutumin ya yi kama da wanda aka bayyana masa. “Shin wannan shi ne mutumin da aka ce ya ɓace?”
+
+“Ban sani ba. Na taɓa ganin wannan zoben a hannun mutane biyu. Ɗaya mahaifinka ne, ɗayan kuma mutumin da ya zo tare da shi.”
+
+“Me ya sa aka ba shi ni?”
+
+Hajiya Safiya ta girgiza kai. “Ba a ba shi kai ba. Mahaifinka ya miƙa ka ne domin ya duba wata alama a wuyan hannunka. Akwai ƙaramin tabo tun lokacin haihuwa. Ya ce yana son tabbatar da wani abu, amma bai bayyana min abin da yake nema ba.”
+
+Aminu ya ɗaga hannunsa ya taɓa wuyan hannunsa na hagu. Akwai ɗan tabo mai laushi tun yana ƙarami. Bai taɓa ɗaukar shi a matsayin wani abu mai muhimmanci ba.
+
+“Me ya tabbatar?”
+
+“Ban sani ba. Mutumin ya dube ka, ya ce kalma ɗaya kawai: ‘Shi ne.’ Sai mahaifinka ya ɗauke ka daga hannunsa. Daga baya ya ce in manta da abin da na gani.”
+
+Aminu ya ji zuciyarsa tana bugawa da sauri. “Kuma kika manta?”
+
+“Na yi ƙoƙari. Amma uwa ba ta manta da abin da ya shafi ɗanta. Na zaɓi in yi shiru ne saboda mahaifinka ya roƙe ni. Ya ce akwai mutane da suke neman wata takarda, kuma idan suka fahimci cewa an tabbatar da wani abu a daren haihuwarka, za su iya amfani da kai.”
+
+“Wace takarda?”
+
+Hajiya Safiya ta kalli ƙofar ɗakin, sannan ta sauke murya. “Ban taɓa ganin cikakkiyar takardar ba. Amma na ji mahaifinka yana magana da Haruna a waya. Ya ce ‘asalin sunan yaron yana nan, amma ba za a taɓa amfani da shi ba sai an sami shaidu uku.’”
+
+Aminu ya mike. “Asalin sunana? Ni Aminu Sani ne. Wane suna kuma?”
+
+“Ba zan iya cewa na san amsar ba. Abin da na sani shi ne, mahaifinka ya dage cewa kai ɗansa ne, kuma ya yi rantsuwa cewa ba zai bar kowa ya cutar da kai ba.”
+
+“Shin akwai wanda ya taɓa cewa ba ɗansa ba ne?”
+
+Hajiya Safiya ta girgiza kai da sauri. “A'a. Kada ka juya abin da nake faɗa zuwa wani abu dabam. Mahaifinka ya ƙaunace ka. Ya raina ka. Ya yi maka duk abin da uba zai yi wa ɗansa. Abin da ya ɓoye ba ya canja wannan.”
+
+Aminu ya zauna a hankali. Wannan ita ce magana ta farko da ta ba shi ɗan natsuwa. Amma tambayoyin sun ƙaru. Idan mahaifinsa ya ƙaunace shi, me ya sa aka ɓoye masa wannan labari? Me ya sa Alhaji Abdullahi da Haruna suke da alaƙa da shi? Kuma me ya sa Faisal yake bincikensa?
+
+“Mama, akwai wata takarda da kika ɓoye?”
+
+Hajiya Safiya ta yi shiru na ɗan lokaci. Daga nan ta tashi ta shiga ɗakinta. Ta dawo da ƙaramin littafin rubutu mai murfin baƙi. Ta buɗe shi a gabansa. Shafuka da dama sun cika da rubutun hannun mahaifinsa.
+
+“Wannan littafin ya bar mini kafin rasuwarsa,” ta ce. “Ban taɓa karanta dukkan shafukan ba. Na ji tsoron abin da zan iya samu.”
+
+Aminu ya karɓa. A shafin farko akwai kwanan wata da kuma jimla guda: *‘Idan Aminu ya fara tambaya, kada a ba shi amsa daga mutum ɗaya. Gaskiya tana da ɓangarori uku.’*
+
+Ya juya shafi na gaba, amma an yage shi. A gefen ragowar takardar an rubuta: *“Mariya ta san inda na ajiye na farko.”*
+
+“Mariya?” Aminu ya tambaya.
+
+“Hajiya Mariya ce,” Hajiya Safiya ta amsa. “Wataƙila ita ce ta san inda mahaifinka ya ajiye takardar farko.”
+
+Aminu ya rufe littafin. “Zan je in gan ta.”
+
+“Ba kai kaɗai ba. Ka sanar da Zainab. Kada ka je ba tare da ita ba, domin wannan sirrin ya shafe ta ma.”
+
+Aminu ya gyada kai. Ya fahimci cewa mahaifiyarsa ba ta ƙara ɓoye masa komai ne saboda son cutar da shi ba. Amma har yanzu akwai wasu bayanai da take tsoron faɗa. Ya yanke shawarar ba zai matsa mata ba. Zai tattara shaidu, ya haɗa ɓangarorin labarin, sannan ya nemi gaskiya ba tare da ya bari tsoro ya jagorance shi ba.
+
+### SHAFI NA BIYU
+
+Da safe, Aminu ya kira Zainab. Ya gaya mata cewa mahaifiyarsa ta fara bayyana abin da ta sani game da daren haihuwarsa. Bai faɗi komai dalla-dalla ta waya ba. Sun yarda su haɗu a wani wuri na jama'a tare da Haruna.
+
+Zainab ta isa wurin kafin su. Ta zauna a ƙarƙashin rumfar wani ƙaramin gidan shayi, jakarta a gefenta. Tana ta tunanin takardar da Hajiya Mariya ta ba ta. Ta san cewa mahaifiyarta tana ɓoye wani ɓangare na gaskiya, amma ba ta san ko wannan ɓangaren zai taimaka musu ko kuwa zai ƙara jefa su cikin haɗari ba.
+
+Aminu ya iso tare da Haruna. Bayan gaisuwa, ya buɗe littafin mahaifinsa ya nuna musu shafin da aka rubuta sunan Mariya.
+
+Zainab ta karanta. “Mama ba ta taɓa gaya min cewa mahaifin Aminu ya bar mata wani abu ba.”
+
+“Wataƙila ba ta san cewa yana cikin littafin ba,” Aminu ya ce. “Amma mahaifiyata ta ce tana iya sanin inda aka ajiye takardar farko.”
+
+Haruna ya kalli rubutun. “Wannan ya tabbatar da cewa mahaifinka yana shirin barin wa wani mutum hanyar gano gaskiya. Amma dole ne mu tabbatar cewa littafin bai samu hannun wani ba.”
+
+“Me kake nufi?” Zainab ta tambaya.
+
+“Idan wani ya san cewa wannan littafi yana hannun Aminu, zai iya ƙoƙarin karɓe shi. Kada mu manta cewa an riga an shiga ofishin Alhaji, an ɓace da fayil, kuma Faisal ya ɓace bayan barazanar da aka yi masa.”
+
+Aminu ya kalli Haruna. “Kana zargin Faisal ne?”
+
+“Ba na zargin kowa ba tare da hujja ba. Amma Faisal ya san abubuwa da yawa tun kafin mu gano su. Kuma har yanzu ba mu san wanda yake ba shi umarni ba.”
+
+Zainab ta zaro wayarta. “Na samu wani saƙo daga wata lamba da ban sani ba jiya da dare. Ban gaya muku ba saboda ina son in tabbatar da abin da yake nufi.”
+
+Ta nuna musu saƙon. Ya ƙunshi hoton wani tsohon gini da aka rubuta lamba 04 a ƙofarsa. A ƙasan hoton akwai kalmomi: *“Kada ku nemi takardar farko a wurin da aka ajiye ta. Ku nemi mutumin da ya taimaka wajen ɓoye ta.”*
+
+Haruna ya daɗe yana kallon hoton. “Wannan ba daga mutumin da ya dawo ba ne.”
+
+“Ta yaya ka sani?” Aminu ya tambaya.
+
+“Domin mutumin da ya dawo ba zai kira ɗakin da aka ɓoye takarda da ‘wurin da aka ajiye ta’ ba. Yana amfani da wata kalma dabam. Wannan saƙon daga wanda ya san tsarin yarjejeniyar ne, amma ba lallai ya san dukkan gaskiyarta ba.”
+
+Zainab ta yi shiru. “To, wa zai iya zama?”
+
+Haruna ya rufe idanunsa na ɗan lokaci. “Akwai wani tsohon ma'aikaci da ya kula da takardun gidan Alhaji. Sunansa Malam Bashir. Ya bar aiki bayan daren yarjejeniyar. Mahaifinka ya taɓa cewa shi ne ya taimaka wajen kwashe wasu takardu daga ɗakin.”
+
+Aminu ya ɗaga kai. “Ina yake yanzu?”
+
+“Ban sani ba. Amma idan Hajiya Mariya tana da bayanin da ya shafe shi, za ta iya taimaka mana.”
+
+Zainab ta ce za ta kira mahaifiyarta. Ta yi ƙoƙari sau biyu, amma ba a ɗaga ba. Sai ta aika mata saƙo. Bayan mintuna kaɗan, wayarta ta yi ƙara. Hajiya Mariya ce.
+
+“Zainab, ina kike?” mahaifiyarta ta tambaya.
+
+“Ina tare da Aminu da Haruna. Muna son sanin abin da kika sani game da takardar farko.”
+
+A ɗayan ɓangaren aka yi shiru. “Ku dawo gida. Kada ku tattauna wannan a waya.”
+
+“Me ya faru, Mama?”
+
+“Na samu wani baƙo. Ya kawo mini saƙo daga mutumin da ya dawo. Ya ce idan muna son sanin inda takardar take, dole mu fara gano abin da ya faru da Malam Bashir.”
+
+Zainab ta kalli Aminu. “Muna zuwa yanzu.”
+
+Kafin ta katse kiran, Hajiya Mariya ta ƙara da cewa, “Kada ku zo ta babbar ƙofa. Ku bi ƙofar baya. Akwai mota da ta tsaya a gabana tun safe.”
+
+Aminu ya mike. Haruna ya bi shi. Ba su yi gaggawar fita ba; sun fara duba ko akwai wanda ke bin su. Bayan sun tabbatar da cewa babu wata mota da ta bi su, suka nufi gidan Alhaji Abdullahi.
+
+Da suka isa, suka bi ƙofar baya kamar yadda Hajiya Mariya ta umarta. Ta buɗe musu da kanta. Fuskarta ta nuna damuwa.
+
+“Na ga wannan motar tun safe,” ta ce. “Ba ta motsa ba. Mutumin da ke ciki bai fito ba.”
+
+Haruna ya leka ta taga. “Ba na gane motar ba.”
+
+Hajiya Mariya ta kai su ɗakin karatu. Ta buɗe wani ƙaramin aljihun tebur, ta zaro tsohon kundin adireshi. A cikin kundin akwai sunan Malam Bashir da wani adireshi a unguwar da ke bayan kasuwar tsohon gari.
+
+“Wannan shi ne adireshin da ya ba ni kafin ya bar aiki,” ta ce. “Ya ce idan wani abu ya faru da shi, in miƙa wannan ga wanda zai zo neman gaskiya.”
+
+Aminu ya ɗauki kundin. “Me ya sa ba ki miƙa wa Alhaji ba?”
+
+“Domin a lokacin ban san ko Alhaji yana cikin waɗanda ake zargi ba. Kuma ban san ko zai kare ni ba idan na bayyana abin da na sani.”
+
+Zainab ta kama hannun mahaifiyarta. “Mama, yanzu dole mu yi magana da Baba.”
+
+Hajiya Mariya ta girgiza kai. “Ba tukuna ba. Sai mun san abin da Malam Bashir yake da shi.”
+
+Haruna ya duba agogonsa. “Zan je in tabbatar da adireshin. Ku biyu ku zauna a nan.”
+
+Aminu ya ƙi. “Ba zan sake barin ka ka je kai kaɗai ba. Idan akwai wani abu da ya shafi mahaifina, ni ma ina da haƙƙin sani.”
+
+Haruna ya kalle shi. “To, za mu tafi tare. Amma Zainab za ta zauna tare da mahaifiyarta.”
+
+Zainab ta yi zanga-zanga, amma Aminu ya roƙe ta ta saurare shi. “Ba don ina son in hana ki shiga ba. Ina son a tabbatar cewa aƙalla ɗaya daga cikinmu yana nan idan wani abu ya faru.”
+
+Ta amince ba tare da farin ciki ba.
+
+Kafin Aminu da Haruna su fita, Hajiya Mariya ta kira Aminu a gefe. Ta miƙa masa ƙaramin zobe mai tambarin murabba'i.
+
+“Wannan na mahaifinka ne,” ta ce. “Ya bar shi a hannuna shekaru da suka wuce. Ya ce kada in ba kowa sai ranar da ɗansa ya fara neman takardar farko.”
+
+Aminu ya karɓa. “Me ya sa kika riƙe shi har yanzu?”
+
+“Domin ban san ko wane ne ya cancanci ya karɓa ba. Yanzu na ga cewa lokaci ya yi.”
+
+Aminu ya kalli zoben. A ciki akwai ƙaramin rubutu da bai iya karantawa ba. Ya saka shi a aljihunsa, sannan ya fita tare da Haruna.
+
+Suna cikin mota, Haruna ya ce, “Akwai abin da ban gaya maka ba. A daren yarjejeniyar, Malam Bashir ya zo wurina da wata takarda. Ya ce idan wani ya tambayi inda aka ajiye ta, in ce ban sani ba. Amma ya kuma ce akwai wani mutum da zai dawo neman ta bayan shekaru.”
+
+“Me ya sa ba ka gaya min ba?”
+
+“Domin ban san ko mutumin ya dawo ba sai yanzu. Kuma ban san ko takardar da yake nema ita ce wadda mahaifinka ya ambata ba.”
+
+Aminu ya kalli zoben da ke hannunsa. “To, yanzu za mu gano.”
+
+Haruna ya gyada kai, amma fuskarsa ta nuna cewa yana da wani tsoro dabam. Ya duba madubin mota. Wata baƙar mota tana bin su tun da suka bar gidan.
+
+“Haruna,” Aminu ya ce, “wannan motar tana bin mu.”
+
+Haruna ya kalli madubin. “Na lura. Kada ka juya. Mu ci gaba da tafiya.”
+
+Matar ta ƙara matsowa. Da suka isa wani mahadar hanya, ta yi ƙoƙarin wuce su, sannan ta tsaya a gabansu. Ƙofar gefenta ta buɗe, amma babu wanda ya fito. An jefa ƙaramin ambulaf a kan bonnet ɗin motarsu.
+
+Haruna ya taka birki. Aminu ya sauka ya ɗauki ambulaf ɗin. Ba a rubuta suna a kansa ba. Ya buɗe shi a hankali.
+
+A ciki akwai takarda guda:
+
+*“Kada ku je wurin Malam Bashir. Ya riga ya gaya wa wani abin da ya faru. Idan kuna son sanin gaskiya, ku tambayi Hajiya Safiya wanda ya sa ta rantse ba za ta taɓa bayyana sunan mutumin da ya riƙe Aminu ba.”*
+
+Aminu ya ɗaga kai ya kalli Haruna. “Wani yana son mu koma ga mahaifiyata.”
+
+Haruna ya karɓi takardar, ya karanta ta, sannan ya nannade ta. “Wannan yana nuna cewa wanda yake bin mu ya san abin da muka tattauna a gidan Hajiya Mariya. Wataƙila akwai wanda ya ji maganarmu.”
+
+Aminu ya ji wani sabon nauyin tsoro. “Ko kuma akwai wanda ke cikin gidan.”
+
+Haruna bai amsa ba. Ya kalli baƙar motar, wadda ta fara motsawa ta bar mahadar.
+
+Aminu ya shiga motar. A zuciyarsa, ya yanke shawarar cewa zai koma wurin mahaifiyarsa, amma ba zai zargi kowa ba sai ya samu hujja. Yanzu ya fahimci cewa Hajiya Safiya ba kawai tana ɓoye sunan mutum ba ce; tana kare wani alkawari da aka ɗora mata tun lokacin da aka haife shi.
+
+### ƘARSHEN BABI NA ASHIRIN DA HUƊU
+
+Da suka koma gidan Aminu, Hajiya Safiya tana zaune a ɗakin ta, littafin mahaifinsa a gabanta. Ta ɗaga kai lokacin da suka shigo.
+
+“Na san za ku dawo,” ta ce.
+
+Aminu ya nuna mata saƙon da aka jefa musu. Ta karanta, ta rufe idanuwanta, sannan ta buɗe aljihun da ke cikin littafin.
+
+A ciki akwai wata tsohuwar takardar da ba a taɓa nuna wa Aminu ba. Ta miƙa masa.
+
+“Wannan ita ce rantsuwar da mahaifinka ya sa na yi,” ta ce. “Amma yanzu na fahimci cewa idan na ci gaba da yin shiru, zan iya zama dalilin da zai sa a cutar da kai.”
+
+Aminu ya buɗe takardar. A saman ta akwai sunan mahaifinsa. A ƙasan sunan kuwa akwai sa hannun mutane uku, da kuma wata kalma da aka rubuta da jan tawada:
+
+**“MAI RIƘE AMANA: Hajiya Safiya.”**
+
+Aminu ya kalli mahaifiyarsa.
+
+“Wace amana kika riƙe, Mama?”
+
+Hajiya Safiya ta ɗauki numfashi mai zurfi.
+
+“Na yi alƙawarin kare wani yaro da ba kai ba ne, Aminu. Amma mahaifinka ya ce kai ne kaɗai za ka iya gano dalilin da ya sa aka yi wannan alƙawari.”
+
+Ta tsaya, ta kalli ɗanta cikin hawaye.
+
+“Kuma yaron nan… yana raye.”
+
+*Babi na gaba: MUTUMIN DA YA ƁACE.*
+
