@@ -5269,3 +5269,203 @@ Ta tsaya, ta kalli ɗanta cikin hawaye.
 
 *Babi na gaba: MUTUMIN DA YA ƁACE.*
 
+
+
+---
+
+# BABI NA ASHIRIN DA BIYAR
+## MUTUMIN DA YA ƁACE
+
+*Mutum na iya ɓacewa daga idon duniya, amma ba lallai ya ɓace daga tarihin waɗanda suka san abin da ya faru ba.*
+
+### SHAFI NA ƊAYA
+
+Aminu bai yi barci mai daɗi ba a daren da Hajiya Safiya ta bayyana cewa akwai wani yaro da ta yi alƙawarin karewa. Maganar ta yi masa nauyi fiye da tambayoyin da ya shafe kwanaki yana yi. Har yanzu yana tunanin dalilin da ya sa aka haɗa sunansa da amanar da ba ta shafe shi kai tsaye ba, da kuma dalilin da ya sa mahaifiyarsa ta ɗauki wannan sirri ita kaɗai tsawon shekaru.
+
+Da gari ya waye, ya sami mahaifiyarsa a falo. Littafin mahaifinsa yana gabanta, amma ba ta buɗe shi ba.
+
+“Mama, kina nufin akwai wani yaro da aka haifa a lokacin da aka haife ni?” ya tambaya.
+
+Hajiya Safiya ta ɗaga kai. “Ban ce an haife shi a rana ɗaya da kai ba. Na ce akwai yaro da aka damƙa mini amanar karewa. Kada ka haɗa abubuwan da ba ka tabbatar ba.”
+
+“To, ina yake?”
+
+“Ban sani ba, Aminu. Wannan shi ne abin da ya fi damuna. Na san an kai shi wani wuri, amma ban san inda aka kai shi daga baya ba.”
+
+“Wa ya kai shi?”
+
+Ta sauke numfashi. “Mahaifinka ne ya shirya tafiyar. Malam Bashir ya taimaka masa. Ni kuma an ce in jira umarni. Umarnin bai sake zuwa ba.”
+
+Aminu ya zauna kusa da ita. “Me ya sa ba ki gaya min tun da wuri ba?”
+
+“Saboda na yi imani cewa shiru zai kare ka. Kuma saboda ban san ko yaron yana raye ba. Idan na faɗa maka abin da ban tabbatar ba, da na ɗora maka wani nauyin da ba naka ba.”
+
+Aminu ya dube ta cikin tausayi, amma ba tare da ɓoye takaicinsa ba. “Yanzu kuma kin ga cewa shiru ya ƙara mana matsala.”
+
+Hajiya Safiya ta gyada kai. “Na sani. Shi ya sa na yanke shawarar ba zan ƙara ɓoye abin da na sani ba. Amma ina roƙonka, kada ka yi gaggawar hukunta mahaifinka. Ya yi abubuwan da ban fahimta ba, amma na san ya yi ƙoƙarin kare mutane.”
+
+“Har da ni?”
+
+“Musamman kai.”
+
+Aminu ya ɗauki littafin mahaifinsa. “Zan je wurin Malam Bashir. Haruna yana da adireshinsa.”
+
+“Ka je, amma kada ka tafi kai kaɗai. Kuma kada ka bari fushi ya sa ka manta da hankali.”
+
+Ya yi mata alƙawari. Kafin ya fita, Hajiya Safiya ta kira shi ta miƙa masa ƙaramin mayafi da aka nannade wani tsohon hoton baki da fari.
+
+“Wannan hoton ne na ƙarshe da na samu daga mahaifinka kafin ya rasu. A bayansa akwai rubutun da ban taɓa fahimta ba.”
+
+Aminu ya buɗe hoton. Ya ga mahaifinsa a tsaye tare da wasu mutane uku a gaban wani gini. Ɗaya daga cikinsu shi ne Haruna, ɗayan kuma bai gane shi ba. Mutum na uku yana riƙe da ƙaramin yaro a hannunsa. Fuskar yaron ba ta fito sosai ba.
+
+A bayan hoton an rubuta: *“Bashir ya san inda aka kai na biyu. Kada a haɗa sunan yaran biyu har sai an sami shaidu.”*
+
+Aminu ya ji sanyi ya ratsa bayansa. “Na biyu? Ashe akwai fiye da yaro ɗaya?”
+
+Hajiya Safiya ta rufe idanunta. “Wannan shi ne abin da nake tsoro. Ban san yawan yaran ba. Na san kawai akwai amanar da aka raba zuwa sassa.”
+
+Aminu ya saka hoton a aljihunsa, sannan ya kira Haruna. Sun yarda su haɗu kafin su nufi adireshin Malam Bashir.
+
+Haruna ya iso cikin mota. Ya karɓi hoton, ya dube shi na dogon lokaci.
+
+“Na tuna wannan ranar,” ya ce a hankali. “An ɗauki hoton ne bayan an gama kwashe wasu takardu daga ɗakin ajiya. Amma ban san cewa yaron da ke hannun mutumin yana da alaƙa da amanar ba.”
+
+“Ka san mutumin?”
+
+“Ban taɓa sanin cikakken sunansa ba. Ana kiransa da suna ‘Malam J.’ Ya zo sau biyu kawai. Mahaifinka ya amince da shi sosai.”
+
+“Me ya sa ba ka taɓa gaya min ba?”
+
+“Domin ban san ko yana da muhimmanci ba. Kuma mahaifinka ya ce kada a yi magana game da wannan hoton sai an sami shaidu uku.”
+
+Aminu ya nuna masa rubutun bayan hoton. Haruna ya karanta, ya yi shiru.
+
+“Wannan ya canja abin da nake tunani,” ya ce. “Muna neman mutum ɗaya da ya ɓace, amma wataƙila akwai fiye da mutum ɗaya da aka ɓoye daga tarihin wannan yarjejeniya.”
+
+### SHAFI NA BIYU
+
+Adireshin da Hajiya Mariya ta bayar yana bayan tsohuwar kasuwa, a wani yanki da gine-ginensa suka tsufa. Sun isa can da rana ta yi tsaka. Gidan Malam Bashir ƙarami ne, an kewaye shi da katanga mai fenti da ya fara barewa. Ƙofar ƙarfe tana da tsohon makulli, amma an ga alamun an buɗe ta kwanan nan.
+
+Haruna ya ƙwanƙwasa sau uku. Ba a amsa ba.
+
+Ya sake ƙwanƙwasawa. Wata tsohuwa ta leƙo daga gidan maƙwabta.
+
+“Wa kuke nema?” ta tambaya.
+
+“Malam Bashir,” Haruna ya amsa. “Muna son mu gan shi.”
+
+Tsohuwar ta kalle su da kyau. “Kun makara. Ya tafi tun jiya da yamma.”
+
+“Ya tafi ina?” Aminu ya tambaya.
+
+“Ban sani ba. Wasu mutane biyu sun zo da mota suka yi magana da shi. Bayan sun tafi, ya tattara wasu kayansa. Da dare kuma na ga ya fita da ƙaramin jaka.”
+
+Haruna ya matsa kusa da ita. “Kun san mutanen da suka zo?”
+
+“Ban san su ba. Amma ɗaya yana da tabo a gefen wuyansa. Ya yi magana da Malam Bashir cikin fushi.”
+
+Aminu da Haruna suka kalli juna. Bayanin tabon ya tuna musu da mutumin da aka gani a liyafar gidan Alhaji Abdullahi. Amma ba su da tabbacin mutum ɗaya ne.
+
+“Ya bar wani saƙo?” Aminu ya tambaya.
+
+Tsohuwar ta yi tunani. “Ya ce idan wani matashi mai suna Aminu ya zo, in ba shi wannan.”
+
+Ta shiga gida, ta dawo da ƙaramin ambulan da aka nannade cikin leda. Aminu ya karɓa. A ciki akwai takarda mai ɗauke da adireshin wani ofishin tsohon kamfanin sufuri, da kuma wata lamba da aka rubuta da hannu: 17.
+
+A ƙasan takardar akwai jimla: *“Kada ka nemi inda aka kai yaron. Ka fara neman wanda ya dawo da shi.”*
+
+Aminu ya sake karanta kalmomin. “Wanda ya dawo da shi? Ashe an taɓa mayar da yaron?”
+
+Haruna ya ɗauki takardar. “Wannan na iya nufin yaron ya taɓa dawowa bayan an kai shi wani wuri. Amma ba mu san ko wane yaro ake magana a kai ba.”
+
+Tsohuwar ta ƙara da cewa, “Malam Bashir ya ce akwai wani abu a bayan tsohon ofishin sufuri. Amma ya ce kada a je sai an sami mutumin da ke da zoben murabba'i.”
+
+Aminu ya taɓa aljihunsa inda zoben mahaifinsa yake. “Wannan zoben?”
+
+Tsohuwar ta gyada kai. “Ban san yadda yake ba, amma ya ce mai shi zai gane.”
+
+Haruna ya tambayi tsohuwar ko za ta iya bayyana lokacin da Malam Bashir ya bar gidan. Ta ce ya tafi cikin dare, yana ɗauke da jaka, kuma ya yi kama da wanda yake tsoron a gan shi. Sun gode mata, suka koma mota.
+
+A hanya, Aminu ya kira Zainab. Ta amsa cikin damuwa.
+
+“Na samu saƙonki tun safe,” ta ce. “Mama ta gaya min cewa kun je neman Malam Bashir.”
+
+“Mun tarar ya tafi. Amma ya bar mana wata alama. Za mu je tsohon ofishin sufuri.”
+
+“Zan zo tare da ku.”
+
+Aminu ya yi shiru na ɗan lokaci. “Zainab, wannan na iya zama haɗari.”
+
+“Na sani. Amma sirrin ya shafi iyalina ma. Ba zan zauna ina jiran ku kawo min sakamakon ba.”
+
+Haruna ya ji maganarta ta waya, ya ce, “Ta zo. Amma mu haɗu a wuri na jama'a, kada ta zo ita kaɗai.”
+
+Sun haɗu da Zainab a wani gidan shayi kusa da tsohon ofishin. Ta kawo musu hoton da Hajiya Mariya ta ajiye a cikin kayanta. Hoton yana nuna wani gini mai alamar kamfanin sufuri, kuma a gefensa akwai mutum mai kama da wanda ke cikin hoton Aminu.
+
+“Wannan shi ne mutumin da ya taɓa zuwa gidanmu,” Zainab ta ce. “Mama ta ce ba ta san sunansa ba, amma ta tuna da tabon da ke wuyansa.”
+
+Aminu ya nuna mata hoton mahaifinsa. “Shin wannan shi ne?”
+
+Zainab ta dubi hoton sosai. “Ba zan iya tabbatarwa ba. Amma yana kama da shi.”
+
+Sun nufi tsohon ofishin. Ginin ya zama rumbun ajiya, amma wani ɗan ƙaramin ɗaki a bayansa har yanzu yana kulle. A ƙofar akwai lamba 17 da aka rubuta da fenti mai duhu.
+
+Haruna ya duba makullin. “Wannan ba tsohon makulli ba ne. An saka shi kwanan nan.”
+
+Aminu ya zaro zoben mahaifinsa. A gefensa akwai ƙaramin tsagi mai kama da siffar makullin. Ya gwada shi a kan wani ƙaramin rami da ke ƙasan makullin. Da zarar ya saka zoben, sai wani ƙaramin ɓangare na ƙofar ya motsa.
+
+Zainab ta ja numfashi. “Yaya aka yi zoben ya dace?”
+
+“Ba zan iya cewa na sani ba,” Aminu ya amsa.
+
+Haruna ya taimaka masa ya buɗe ƙofar. A ciki akwai tebur, tsohuwar kujera, da akwatin ƙarfe. Babu wani mutum. Akwatin yana kulle da lamba uku. A saman sa an rubuta: *“Ga wanda ya dawo.”*
+
+Aminu ya gwada lamba 17, amma bai buɗe ba. Zainab ta lura da wata ƙaramar takarda a ƙarƙashin tebur. Ta ɗauka, ta buɗe. A ciki akwai lambobi uku: 04 — 17 — 21.
+
+Haruna ya kalli lambobin. “Waɗannan ba lambobin ɗaki kaɗai ba ne. Wataƙila kwanaki ne ko kuma alamun wurare.”
+
+Aminu ya gwada 0-4-1, amma akwatin bai buɗe ba. Ya sake gwadawa da 1-7-2. Har yanzu babu komai. Zainab ta ɗauki takardar, ta juya ta duba bayanta. A can an rubuta da ƙaramin rubutu: *“Ka fara da ranar da aka ɗauki hoton.”*
+
+A bayan hoton mahaifinsa akwai kwanan wata: 04/17/21.
+
+Aminu ya shigar da lambobin 0-4-1-7-2-1. Akwatin ya buɗe da ƙaramar ƙara.
+
+A ciki akwai tsohon fayil, wani ƙaramin kaset, da hoton yaro mai kusan shekaru biyar. Fuskar yaron ta yi kama da Aminu, musamman idanu da siffar hanci. A bayan hoton an rubuta: *“An dawo da shi, amma ba ga inda aka nufa ba.”*
+
+Aminu ya ji kamar ƙafafunsa sun yi sanyi.
+
+“Wannan yaron waye?” Zainab ta tambaya cikin rauni.
+
+Haruna bai amsa ba. Ya ɗauki fayil ɗin, ya buɗe shafin farko. A ciki akwai jerin sunaye uku, amma an goge biyu. Sunan da ya rage shi ne: **Malam Bashir — mai shaida.**
+
+Sai aka ji ƙarar mota a waje. Wani ya rufe ƙofar ginin daga waje.
+
+Aminu ya juya da sauri. “Wane ne?”
+
+Ba a amsa ba. Sai aka ji takun ƙafa yana matsowa. Haruna ya ɗauki akwatin, Zainab ta riƙe hoton yaron. Aminu ya nufi ƙofar, amma kafin ya kai, wata murya ta fito daga bayan ƙofar.
+
+“Ku bar abin da kuka ɗauka. Ba ku san abin da kuke buɗewa ba.”
+
+Aminu ya gane muryar. Muryar Faisal ce.
+
+### ƘARSHEN BABI NA ASHIRIN DA BIYAR
+
+Aminu ya tsaya cak. “Faisal? Me kake yi a nan?”
+
+Shiru ya biyo baya. Sai Faisal ya ce cikin murya mai sanyi:
+
+“Na zo ne domin in hana ka yin kuskuren da mahaifinka ya yi.”
+
+Aminu ya kalli Haruna, sannan ya kalli Zainab. A hannunsa akwai fayil ɗin da zai iya canja duk abin da ya sani game da kansa.
+
+“Ka buɗe ƙofar,” Aminu ya ce.
+
+Faisal ya amsa: “Ba zan buɗe ba sai ka gaya min ko ka ga hoton yaron.”
+
+Aminu ya ɗaga hoton ya kalli fuskar yaron. Kafin ya iya amsawa, wayarsa ta yi ƙara. Saƙo ne daga wata lamba da bai sani ba:
+
+*“Kada ka yarda da Faisal. Shi ba ya neman yaron. Yaron ne yake neman shi.”*
+
+Aminu ya ɗaga kai. A wancan gefen ƙofar, Faisal ya yi shiru.
+
+*Babi na gaba: WASIƘAR ƘARSHE.*
