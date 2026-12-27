@@ -5469,3 +5469,211 @@ Aminu ya ɗaga hoton ya kalli fuskar yaron. Kafin ya iya amsawa, wayarsa ta yi �
 Aminu ya ɗaga kai. A wancan gefen ƙofar, Faisal ya yi shiru.
 
 *Babi na gaba: WASIƘAR ƘARSHE.*
+
+
+---
+
+# BABI NA ASHIRIN DA SHIDA
+## WASIƘAR ƘARSHE
+
+*Wasu wasiƙu ba sa zuwa domin su ba da amsa; suna zuwa ne domin su nuna wa mutum irin tambayoyin da bai taɓa tunanin yi ba.*
+
+### SHAFI NA ƊAYA
+
+Shiru ya mamaye ɗakin ajiya bayan saƙon da ya shigo wayar Aminu. A waje, Faisal yana tsaye a bayan ƙofar, shi kuma Aminu yana riƙe da hoton yaron da ya yi kama da shi. Kalaman saƙon sun tsaya masa a rai: *“Shi ba ya neman yaron. Yaron ne yake neman shi.”*
+
+“Ka buɗe ƙofar,” Aminu ya sake faɗa, wannan karon cikin nutsuwa da ƙarfi.
+
+“Ba zan iya ba,” Faisal ya amsa. “Ba sai kun fara saurare na ba.”
+
+Haruna ya matsa kusa da Aminu. “Kada ka yanke shawara cikin fushi. Mu fara sanin abin da yake so.”
+
+Zainab ta riƙe hoton da kyau. “Faisal, idan kana da gaskiya, ka faɗa mana daga nan. Me ya sa ka zo?”
+
+Faisal ya yi ajiyar zuciya. “Saboda an sanar da ni cewa kun buɗe akwatin. Na san abin da ke ciki, kuma na san abin da zai biyo baya idan aka fitar da takardun.”
+
+“Ta yaya ka san abin da ke cikin akwatin?” Aminu ya tambaya.
+
+“Na taɓa ganin wani ɓangare na takardun. Ba duka ba.”
+
+“Wa ya nuna maka?”
+
+Shiru.
+
+Aminu ya dubi Haruna. “Kada mu ɓata lokaci. Idan bai buɗe ba, akwai wata hanyar fita?”
+
+Haruna ya duba bangon baya. Akwai wata ƙaramar taga mai ƙarfe, amma ta yi tsatsa. “Za mu iya fita ta nan, amma akwatin ba zai bi ta ba.”
+
+“Ba zan bar akwatin nan ba,” Zainab ta ce. “Ba bayan abin da muka sha ba.”
+
+Faisal ya sake magana daga waje. “Akwatin ba shi ne abin da ya fi muhimmanci ba. Ku duba ƙarƙashin takardun da ke cikinsa. Akwai wasiƙa. Kada ku karanta ta a nan.”
+
+Aminu ya buɗe fayil ɗin. A ƙasan wasu takardu masu lambobi, ya ga wata farar ambulan da aka rufe da zaren shuɗi. A gabanta an rubuta: **“Ga wanda zai karɓi amana bayan ni.”** Ba a rubuta sunan kowa ba.
+
+“Wannan ita ce?” Zainab ta tambaya.
+
+Haruna ya karɓi ambulan, amma bai buɗe ba. “Akwai wata alama a nan.” Ya nuna musu ƙaramin tambarin da aka zana a gefen ambulan: da'ira mai layi uku a tsakiya. “Na taɓa ganin wannan a takardun mahaifin Aminu.”
+
+Aminu ya tuna da littafin mahaifinsa. A wasu shafuka akwai irin wannan alama, amma bai taɓa tambayar ma'anarta ba.
+
+Faisal ya ce, “Ku saurare ni. Kada ku kai wasiƙar gidan Alhaji Abdullahi. Kada ku nuna ta wa Hajiya Safiya tukuna.”
+
+“Me ya sa?” Aminu ya tambaya.
+
+“Saboda ba ita ce ta rubuta ta ba. Kuma ba duk abin da ta sani take iya jurewa ba.”
+
+Wannan magana ta ƙara tayar da hankalin Aminu. “Kana magana kamar ka san mahaifiyata fiye da ni.”
+
+“Na san abin da aka gaya mini,” Faisal ya amsa. “Amma ban san komai ba.”
+
+Haruna ya yanke shawara. Ya nuna wa Aminu wata ƙaramar ƙofa a gefe, wadda ta haɗu da tsohon hanyar ma'aikata. Sun ɗauki fayil ɗin da hoton, suka bar akwatin a wurinsa. Kafin su fita, Aminu ya tsaya ya kalli ƙofar da Faisal yake tsaye a bayanta.
+
+“Idan kana son taimaka mana, ka daina ɓoye gaskiya.”
+
+“Ba ni kaɗai nake ɓoyewa ba,” Faisal ya ce. “Wasu sun fi ni nisa.”
+
+Suka fita ta hanyar baya, suka tarar da wata ƙaramar hanya zuwa bayan ginin. Ba su ga Faisal ba. Motarsa ma ba ta nan. Sai dai a ƙasa akwai ƙaramin takarda da aka naɗe. Aminu ya ɗauka. A ciki an rubuta adireshin wani tsohon gidan waya da kuma kalmomi biyu: **“Kafin magariba.”**
+
+Zainab ta kalli agogonta. “Ba mu da lokaci mai yawa.”
+
+Haruna ya ce, “Mu fara zuwa gidan waya. Amma ba za mu rabu ba.”
+
+Aminu ya saka wasiƙar a aljihunsa. Yana jin cewa wannan ambulan shi ne abin da ya fi kusa da amsar tambayoyinsa. Amma a karon farko, ya fara tsoron abin da zai karanta.
+
+### SHAFI NA BIYU
+
+Tsohon gidan waya yana kusa da tashar mota, amma an daina amfani da babban sashensa shekaru da suka wuce. Wani ƙaramin ofishi a bayansa ne kawai yake aiki a matsayin wurin adana tsoffin takardu. Sun isa can kafin la'asar ta yi nisa. Haruna ya yi magana da wani dattijo mai kula da wurin, ya nuna masa alamar da ke jikin ambulan.
+
+Dattijon ya zuba musu ido. “Ina kuka samo wannan?”
+
+“Mun gaje ta,” Aminu ya amsa.
+
+“Ba kowace wasiƙa ce ake iya karɓa ba. Wasu an ajiye su ne bisa umarnin wanda ya aiko su.”
+
+Aminu ya nuna masa rubutun da ke gaban ambulan. Dattijon ya ɗauki tabarau, ya karanta. “Wannan alama ce ta tsohon tsarin ajiyar wasiƙu. Idan aka rubuta ‘ga wanda zai karɓi amana bayan ni’, to akwai wani kundin rajista da ake buƙatar dubawa.”
+
+Ya shiga wani ɗaki, ya dawo da babban littafi mai kauri. Ya buɗe shafuka da dama har ya tsaya a wani wuri. A can akwai rubutun hannu da aka yi shekaru da suka wuce. Sunan mai aikawa ba a cika ba; an rubuta haruffa biyu kawai: **A.A.** A matsayin wanda za a miƙa wa, an rubuta: **“Mai riƙe da alamar zobe.”**
+
+Aminu ya zaro zoben mahaifinsa. Dattijon ya duba shi, ya gyada kai.
+
+“An taɓa zuwa nan domin a tabbatar cewa wasiƙar ba za ta shiga hannun wani ba. An ce idan mai zoben ya zo, a miƙa masa ita. Amma akwai sharaɗi.”
+
+“Wane sharaɗi?” Zainab ta tambaya.
+
+“Dole ne ya zo tare da mutum biyu da suka san tarihin iyalan da abin ya shafa. Ba a rubuta sunayensu ba.”
+
+Haruna ya ce, “Mu ne muka zo tare da shi.”
+
+Dattijon ya dube su. “Ku san abin da kuke shiga?”
+
+“Ba duka ba,” Aminu ya amsa. “Amma muna son gaskiya.”
+
+Dattijon ya ɗauki maɓalli daga aljihunsa, ya buɗe wani ƙaramin kabad. A ciki akwai akwatin wasiƙu mai lamba 21. Ya cire wata ambulan mai launin ruwan kasa, sannan ya kwatanta tambarin da ke jikinta da wanda ke jikin ambulan Aminu.
+
+“Wannan ita ce wasiƙar da aka ajiye,” ya ce. “Amma ba zan iya ba ku ita ba sai kun sa hannu a kundin.”
+
+Aminu ya sa hannu. Haruna da Zainab suka yi haka. Dattijon ya miƙa masa ambulan. A ciki akwai takarda guda ɗaya da kuma ƙaramin hoto. Hoton ya nuna mahaifin Aminu yana zaune kusa da wani mutum da fuskar sa ba ta fito sosai ba. A tsakaninsu akwai ƙaramin yaro, amma an rufe fuskarsa da wani farin zane.
+
+Aminu ya buɗe wasiƙar. Rubutun mahaifinsa ne.
+
+*“Ga wanda zai karɓi wannan bayan na tafi:*
+
+*Idan wannan wasiƙa ta shiga hannunka, to abubuwan da na yi ƙoƙarin hana su faruwa sun fara bayyana. Kada ka ɗauki abin da aka rubuta a takardun a matsayin cikakkiyar gaskiya. An rubuta su ne domin a kare mutane, ba domin a bayyana komai ba.*
+
+*Na san za ka tambayi dalilin da ya sa aka raba amanar zuwa sassa. Amsar ita ce: babu mutum guda da ya kamata ya mallaki dukkan gaskiyar. Idan mutum ɗaya ya samu duka, zai iya amfani da ita wajen cutar da waɗanda aka yi niyyar karewa.*
+
+*Ka nemi wanda ya dawo da yaron, ba wanda ya kai shi ba. Ka tambayi Hajiya Safiya game da ranar da aka sauya sunan a rajista. Ka tambayi Haruna game da takardar da bai sa hannu a kanta ba. Kuma kada ka yarda da duk wanda ya ce yana neman taimaka maka ba tare da ya bayyana abin da yake tsoro ba.*
+
+*Abu na ƙarshe: idan ka ga alamar layi uku a cikin da'ira, ka san cewa akwai wani ɓangare na amana da ba a taɓa miƙa wa kowa ba. Ba a ɓoye shi domin ya ɓace ba. An ɓoye shi domin a jira wanda ya dace ya same shi.*
+
+*Mahaifinka.”*
+
+Aminu ya gama karantawa, hannunsa yana rawa. Ya kalli Haruna.
+
+“Me ya sa aka ce ka tambaye ka game da takardar da ba ka sa hannu a kanta?”
+
+Haruna ya sauke ido. “Domin akwai takarda da aka kawo mini a wancan lokacin. Na ƙi sa hannu. Amma ban gaya wa mahaifinka dalilin da ya sa na ƙi ba.”
+
+“Me ya sa?”
+
+“Saboda takardar tana neman in tabbatar da cewa yaron da aka dawo da shi shi ne wanda aka tura. Ni ban iya tabbatar da hakan ba. Na ga yaron, amma ban san ko shi ne ɗaya ba.”
+
+Zainab ta matso kusa. “Kana nufin akwai yiwuwar an dawo da wani yaro dabam?”
+
+Haruna ya gyada kai a hankali. “Wannan shi ne abin da na ji tsoro tun lokacin.”
+
+Aminu ya sake kallon wasiƙar. “Mama ta san wannan?”
+
+“Wataƙila ta san wani ɓangare,” Haruna ya ce. “Amma ba za mu yanke hukunci ba sai mun ji daga gare ta.”
+
+Dattijon gidan waya ya yi gyaran murya. “Akwai wani abu kuma. An bar umarni cewa idan an karɓi wasiƙar, a miƙa wannan ƙaramin takarda.”
+
+Ya ba Aminu wata takarda mai ninkewa. A ciki akwai suna guda ɗaya: **Malam Jibril**, tare da lambar waya da aka rubuta da hannu. A ƙasa an ƙara: *“Shi kaɗai ne ya ga fuskar yaron kafin a rufe rajista.”*
+
+Aminu ya ɗaga kai. “Malam Jibril yana ina?”
+
+Dattijon ya ce, “Ba a rubuta adireshinsa ba. Amma an bar wata alama: yana aiki a asibitin da aka yi rajistar haihuwar yaron.”
+
+Haruna ya yi shiru. “Asibitin da mahaifinka ya ambata a baya.”
+
+Aminu ya ji kamar ƙasa ta buɗe a gabansa. “To, mu je yanzu.”
+
+Zainab ta riƙe hannunsa. “Ka fara kira. Kada mu shiga wani wuri ba tare da sanin wanda muke nema ba.”
+
+Aminu ya kira lambar. Sau ɗaya, sau biyu. Ba a ɗauka ba. A karo na uku, wata murya mai rauni ta amsa.
+
+“Waye?”
+
+“Sunana Aminu. Ina neman Malam Jibril.”
+
+A ɗayan gefen layin, aka yi shiru na ɗan lokaci.
+
+“Wane ne ya ba ka wannan lambar?”
+
+“Mahaifina ya bar ta.”
+
+“Wane ne mahaifinka?”
+
+Aminu ya faɗi sunan mahaifinsa. Sai aka ji numfashi mai nauyi.
+
+“Na yi tsammanin wannan rana ba za ta zo ba,” mutumin ya ce. “Ka zo da kanka, amma kada ka zo da mutumin da ake kira Faisal.”
+
+Aminu ya kalli Haruna da Zainab. “Me ya sa?”
+
+“Saboda Faisal ya taɓa zuwa nan. Kuma abin da ya tambaye ni shi ne ko yaron da aka dawo da shi yana da alamar haihuwa a kafadarsa.”
+
+Aminu ya ji zuciyarsa ta buga da ƙarfi. Bai taɓa gaya wa kowa game da wannan ƙaramin tabon da ke kafadarsa ba.
+
+Kafin ya iya tambayar wani abu, Malam Jibril ya ƙara da cewa:
+
+“Amma abin da ya fi muhimmanci shi ne, Aminu… akwai wani mutum da ya zo kafin Faisal. Ya ce shi ne ainihin mahaifin yaron.”
+
+### ƘARSHEN BABI NA ASHIRIN DA SHIDA
+
+Wayar ta katse.
+
+Aminu ya tsaya cak, yana kallon allon wayarsa. Zainab ta tambaye shi abin da aka ce, amma ya kasa amsawa nan take. Haruna ya karɓi takardar daga hannunsa, ya sake karanta sunan Malam Jibril.
+
+“Wannan ya fi abin da muka zata,” Haruna ya ce a hankali.
+
+Aminu ya ɗaga kai. “Idan wani ya ce shi ne mahaifin yaron, to wane ne mahaifina yake karewa?”
+
+Babu wanda ya amsa.
+
+A wannan lokacin wayar Aminu ta sake yin ƙara. Saƙo ne daga lambar da ba a sani ba:
+
+*“Kada ka je asibiti. Malam Jibril ya riga ya ba da amsa ga wanda ya fi ka cancanta.”*
+
+Aminu ya kalli Zainab. A idanunta ya ga irin tsoron da yake ji a nasa zuciyar.
+
+Sai ya juya ga Haruna.
+
+“Yanzu ba za mu nemi wasiƙa ta gaba ba. Za mu nemi mutumin da ya ce shi ne mahaifin yaron.”
+
+Haruna ya gyada kai, amma fuskarsa ta nuna damuwa.
+
+Domin a ƙasan wasiƙar mahaifin Aminu, akwai ƙaramin rubutu da ba su lura da shi ba a farko:
+
+*“Idan an tambaye ka game da mahaifin yaron, kada ka amsa da sunan da aka rubuta a rajista.”*
+
+*Babi na gaba: SIRRIN RAJISTAR HAIHUWA.*
