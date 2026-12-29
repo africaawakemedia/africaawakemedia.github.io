@@ -19,12 +19,28 @@
 .sports-card p{color:#c8c2b7;line-height:1.7;font-size:14px}
 .sports-card a{display:inline-block;margin-top:7px;color:#e0b75e;font-weight:700;text-decoration:none}
 .sports-count{color:#b88935;font-weight:800}
+.sports-toolbar{align-items:end}
+.sports-toolbar h2{margin:0;font:700 clamp(22px,4vw,30px)/1.2 Georgia,serif;color:#201b13}
+.sports-toolbar input{background:#fff;color:#171717;flex:1;max-width:420px}
+.sports-card{position:relative;display:flex;flex-direction:column;min-height:255px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.sports-card:hover{transform:translateY(-3px);border-color:#c99a45;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sports-card h3{font-size:clamp(17px,2vw,20px)}
+.sports-card p{flex:1}
+.sports-card a{align-self:flex-start;padding:9px 0}
+.sports-card[hidden]{display:none}
+.sports-toolbar small{display:block;color:#746b5d;margin-top:8px}
+.sports-intro-note{background:#f5f0e6;border-left:4px solid #b88935;padding:14px 17px;border-radius:8px;margin:0 0 24px;color:#514632;line-height:1.7}
+.sports-empty{display:none;padding:24px;border:1px dashed #b88935;border-radius:12px;color:#66583d;text-align:center}
+.sports-card-top span{font-weight:800;letter-spacing:.03em}
+.sports-card time{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.sports-card{transition:none}.sports-card:hover{transform:none}}
 @media(max-width:520px){.sports-hero{padding:46px 6%}.sports-wrap{padding:25px 4%}}
 </style></head><body>
 <div class="topline"><span>AFRICA AWAKE MEDIA · HAUSA & ENGLISH</span><span class="top-right">READ · LEARN · DISCOVER</span></div>
 <header class="header"><a class="brand" href="../index.html"><strong>AFRICA AWAKE MEDIA</strong></a><nav class="nav"><a href="../index.html#categories">Babban Shafi</a><a href="#sports-news">Rahotannin Wasanni</a></nav></header>
 <main><section class="sports-hero"><div class="eyebrow">SPORTS · AFRICA · NIGERIA</div><h1>Wasanni a Afirka: Rahotanni 50</h1><p>Sabbin labarai da muhimman rahotannin wasanni daga Najeriya da kasashen Afirka. Daga kwallon kafa zuwa cricket, rugby, kwando, tennis, ninkaya da wasannin nakasassu.</p><p><strong>50 rahotanni</strong> · An tattara su tare da hanyoyin zuwa majiyoyin asali.</p></section>
-<section class="sports-wrap" id="sports-news"><div class="sports-toolbar"><h2>Rahotanni 50 / Sports News</h2><input id="sportsSearch" type="search" placeholder="Nemo kasa ko labari..."></div>
+<section class="sports-wrap" id="sports-news"><div class="sports-intro-note"><strong>Yadda za ka yi amfani da shafin:</strong> Rubuta sunan kasa, kungiya ko kalma a akwatin bincike domin tace rahotanni. Kowanne rahoto yana da ranar da aka wallafa shi da hanyar zuwa majiyar asali.</div>
+<div class="sports-toolbar"><div><h2>Rahotanni 50 / Sports News</h2><small id="sportsCount" aria-live="polite">Ana nuna rahotanni 50</small></div><input id="sportsSearch" type="search" aria-label="Nemo rahoton wasanni" placeholder="Nemo kasa, kungiya ko labari..."></div>
 <div class="sports-grid" id="sportsGrid"><article class="sports-card"><div class="sports-card-top"><span class="sports-country">Senegal</span><time>28 Disamba 2026</time></div><h3>01. Ƙungiyar Rugby ta Senegal ta sanya ranar zaɓen shugabanni</h3><p>An shirya babban taron zaɓen shugabanni a Dakar ranar 16 Janairu 2027.</p><a href="https://africanstreetjournal.com/sn/senegal-rugby-federation-sets-election-assembly-for-16-46579d/" target="_blank" rel="noopener">Karanta rahoton asali ↗</a></article>
 <article class="sports-card"><div class="sports-card-top"><span class="sports-country">Afirka ta Kudu</span><time>28 Disamba 2026</time></div><h3>02. Bedingham ya ci 182, Afirka ta Kudu ta samu gagarumin jagoranci kan Ingila</h3><p>Rahoton wasan gwajin cricket ya nuna gudun da David Bedingham ya taimaka wa tawagarsa ta samu.</p><a href="https://africanstreetjournal.com/za/bedingham-s-182-gives-south-africa-a-385-run-lead-over-b92d26/" target="_blank" rel="noopener">Karanta rahoton asali ↗</a></article>
 <article class="sports-card"><div class="sports-card-top"><span class="sports-country">Eswatini</span><time>28 Disamba 2026</time></div><h3>03. Dlamini na neman kyautata sakamako a gasannin yawon shakatawa takwas na 2027</h3><p>Dan wasan na shirin inganta sakamakonsa a gasannin shekara mai zuwa.</p><a href="https://africanstreetjournal.com/sz/dlamini-targets-improved-results-across-eight-2027-tour-c4db0f/" target="_blank" rel="noopener">Karanta rahoton asali ↗</a></article>
@@ -78,5 +94,7 @@
 <p style="margin-top:28px;color:#aaa;font-size:13px;line-height:1.7">Bayani: Wannan shafi ya kunshi takaitattun rahotanni da aka sake rubutawa cikin Hausa. Danna “Karanta rahoton asali” domin ganin cikakken rahoton da majiyarsa. Wasu rahotannin na Nuwamba 2026 ne; an nuna ranar kowanne domin kada a dauke su a matsayin labaran yau.</p>
 <p><strong>Majiyoyi:</strong> The African Street Journal da sauran kafafen da aka ambata a rahotannin asali.</p></section></main>
 <footer class="footer"><a class="brand footer-brand" href="../index.html"><strong>AFRICA AWAKE MEDIA</strong></a><p>Ku san tarihi · Ku fahimci yau · Ku gina gobe</p><small>© 2026 AFRICA AWAKE MEDIA</small></footer>
-<script>const q=document.getElementById('sportsSearch');q.addEventListener('input',()=>{const v=q.value.toLowerCase();document.querySelectorAll('.sports-card').forEach(c=>c.hidden=!c.innerText.toLowerCase().includes(v));});</script>
+<script>
+(()=>{const q=document.getElementById('sportsSearch');const cards=[...document.querySelectorAll('.sports-card')];const count=document.getElementById('sportsCount');const empty=document.getElementById('sportsEmpty');const update=()=>{const v=q.value.trim().toLocaleLowerCase();let shown=0;cards.forEach(card=>{const match=card.innerText.toLocaleLowerCase().includes(v);card.hidden=!match;if(match)shown++;});count.textContent='Ana nuna '+shown+' daga cikin '+cards.length+' rahotanni';empty.style.display=shown?'none':'block';};q.addEventListener('input',update);update();})();
+</script>
 <script src="../chatbot.js" defer></script><script src="../aam-language.js"></script></body></html>
