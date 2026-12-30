@@ -154,3 +154,179 @@ An fara shi ne da tambaya.
 
 ### Bayanin ci gaba
 Wannan shi ne farkon rubutun littafi, ba cikakken shafi 1,300-kalma ko cikakken littafi ba tukuna. Za a faɗaɗa surori da sassan labari a matakai, sannan a yi bitar nahawu, ci gaban labari da daidaiton sunaye kafin wallafawa.
+
+## BABI NA BIYU: INUWAR DA KE BIYO BAYAN GASKIYA
+
+Washegari da safe, Zayyan bai je ofishin jarida kai tsaye ba. Ya fara zuwa wani ƙaramin gidan shayi a unguwar Tsohon Gari, inda ya saba haɗuwa da mutanen da ke kawo masa bayanai. Gidan shayin ba shi da wani abin burgewa: kujerun katako, tebura masu tabo da tsohuwar rediyo da ke ta karanta labaran safiya. Amma a nan ne mutane ke magana cikin nutsuwa, domin ba kowa ne yake son a ji abin da yake faɗa ba.
+
+Ya zauna a kusurwar da zai iya ganin ƙofar shiga. Ya ajiye wayarsa a gabansa, amma bai kunna ta ba. Daga aljihunsa ya zaro ƙaramin littafin rubutu, ya sake duba jerin lambobin kwangilolin da ke cikin takardun.
+
+Wani mutum mai sanye da riga mai launin toka ya shigo. Ya yi saurin kallon wurin kafin ya nufi teburin Zayyan.
+
+“Ka zo da wuri,” Zayyan ya ce.
+
+“Ba ni da lokacin zama,” mutumin ya amsa. “Kuma bai kamata ka kira ni da suna ba.”
+
+Zayyan ya rufe littafinsa. “Kai ne ka aiko min da takardun?”
+
+Mutumin ya zauna, amma bai cire hular kansa ba.
+
+“Na aiko maka da abin da ya kamata jama’a su sani. Amma akwai sauran bayanai da ba ka gani ba.”
+
+“Me ya sa ka zaɓe ni?”
+
+“Saboda ka taɓa rubuta labarin da ya taimaka wa mutanen Kwarin Arewa samun makaranta. Ba ka karɓi kuɗin da aka miƙa maka domin ka yi shiru.”
+
+Zayyan ya kalli mutumin da kyau. “Kana nufin ka san ni tun kafin wannan?”
+
+“Na san aikin da kake yi. Wannan ya isa.”
+
+Mutumin ya zaro ƙaramin ambulan daga cikin jakarsa, ya tura shi a hankali zuwa tsakiyar teburin.
+
+“A ciki akwai kwafin takardar biyan kuɗi da jerin sunayen kamfanonin da suka karɓi kuɗin ayyukan. Amma kada ka ɗauka cewa duk wanda sunansa ya bayyana a nan shi ne mai laifi. Wasu kamfanoni an yi amfani da sunayensu ba tare da saninsu ba.”
+
+Zayyan ya buɗe ambulan. Takardun sun nuna cewa an rarraba kuɗin wani babban shirin samar da ruwan sha zuwa kamfanoni da dama. Wasu daga cikinsu ba su da adireshin ofishi. Wasu kuma an yi rajistarsu ne a cikin mako guda kafin a ba su kwangila.
+
+“Wannan ya isa ya sa a buɗe bincike,” Zayyan ya ce.
+
+“Idan ka buga shi ba tare da ƙarin hujja ba, za su ce ƙarya ce. Za su kuma yi ƙoƙarin nuna cewa kai ma kana neman kuɗi ne.”
+
+“Wane ƙarin hujja kake da shi?”
+
+Mutumin ya sunkuyar da kai. “Akwai wani asusun ajiyar kuɗi da aka yi amfani da shi wajen tura kuɗin ƙarshe. Mai asusun yana da alaƙa da ofishin shugaban ƙasa.”
+
+Zayyan ya ji zuciyarsa ta buga da ƙarfi. “Marshal Darius Komba?”
+
+Mutumin bai amsa kai tsaye ba. Ya kalli ƙofar gidan shayin.
+
+“Ka kiyaye yadda kake ambaton wannan suna.”
+
+A wannan lokaci, wani yaro mai sayar da lemo ya zo kusa da teburinsu. Mutumin mai launin toka ya miƙe nan take.
+
+“Ka karanta takardun. Kada ka kira ni. Idan akwai sabon bayani, zan nemo ka.”
+
+“Ka jira. Har yanzu ban san sunanka ba.”
+
+Mutumin ya tsaya na ɗan lokaci.
+
+“Ka kira ni Sarki.”
+
+Ya fita kafin Zayyan ya samu damar sake tambayarsa.
+
+Zayyan ya kalli ambulan. A ƙasan takarda ta ƙarshe akwai wani rubutu da aka yi da jan tawada: **K-17**.
+
+Ya ɗauki hoton takardar da tsohuwar kyamararsa, sannan ya saka ta cikin jakarsa. Bai lura da wata mota baƙaƙe da ta tsaya a gefen titi ba, tana kallon gidan shayin.
+
+A gidan Veyra kuwa, Nayara ta shafe daren da ya gabata tana tunanin fayil ɗin da ta gani. Da safe ta nemi mahaifinta a ofishinsa. Ta same shi tare da wani mutum mai suna Rauf, babban mai ba shi shawara kan harkokin kasuwanci.
+
+“Baba, ina son in tambaye ka wani abu,” ta ce.
+
+Kamal ya ɗaga hannu yana nuna mata kujera. “Ki zauna.”
+
+“Na ga takardun kwangilar ayyukan ruwa. Me ya sa sunan kamfaninmu yake cikin jerin kamfanonin da aka biya kuɗi?”
+
+Rauf ya kalli Kamal da sauri. Kamal bai nuna mamaki ba, amma ya ajiye alƙalamin da ke hannunsa.
+
+“Kin shiga fayilolina ne?”
+
+“Na ga takarda a ɗakin karatu. Ban ɗauki komai ba.”
+
+“Wannan ba amsar tambayata ba ce.”
+
+“Ni ma ban samu amsar tawa ba.”
+
+Rauf ya yi ƙoƙarin shiga maganar. “Miss Nayara, harkokin kasuwanci suna da tsari mai rikitarwa. Ba za a iya fahimtar kowace takarda ba tare da sanin yarjejeniyoyin da ke bayanta ba.”
+
+Nayara ta juya gare shi. “To ku bayyana min yarjejeniyar.”
+
+Kamal ya ce, “Rauf, ka ba mu wuri.”
+
+Bayan mutumin ya fita, Kamal ya tashi ya rufe ƙofar ofishin.
+
+“Nayara, akwai abubuwan da nake son ki fahimta. Kamfani ba gida ba ne. Akwai ma’aikata, abokan hulɗa da alƙawura. Wani lokaci ana sanya sunan kamfani a takarda saboda dalilan gudanarwa.”
+
+“Shin kamfaninmu ya karɓi kuɗin da bai yi aikin da aka biya shi ba?”
+
+Kamal ya yi shiru.
+
+“Baba, mutane suna fama da rashin ruwa. Idan an karɓi kuɗin aikin rijiyoyi amma ba a gina su ba, wannan ba kuskuren takarda ba ne.”
+
+“Kin san abin da kike faɗa kuwa?”
+
+“Ina tambayar abin da nake son sani.”
+
+Kamal ya koma kujerarsa. A fuskarsa akwai gajiya da wani irin tsoro da Nayara ba ta taɓa gani ba.
+
+“Ba kowane sirri ne mutum yake iya bayyana ba tare da ya jefa wasu cikin haɗari ba.”
+
+“Wane ne yake cikin haɗari? Mutanen da ba su da ruwa, ko mutanen da suka karɓi kuɗin?”
+
+Kamal ya ɗaga kai. A karo na farko, bai samu amsar da zai ba ta ba.
+
+A Madina, Zayyan ya koma ofishin MURYAR JAMA’A da takardun. Idris ya karɓe su, ya fara duba tambarin kamfanonin da aka lissafa.
+
+“Wannan K-17 ɗin fa?” Idris ya tambaya.
+
+“Ban sani ba. Mutumin da ya kawo takardun ya ce akwai wani asusun kuɗi da ya haɗa da ofishin shugaban ƙasa.”
+
+Idris ya ajiye takardar.
+
+“Zayyan, dole ne mu raba abin da muka tabbatar da abin da ake zargi. Idan muka haɗa su wuri guda, za su iya rusa labarin gaba ɗaya.”
+
+“Na yarda. Mu fara da kamfanonin da ba su da adireshi da kuma rajistarsu ta kwanan nan.”
+
+Idris ya gyada kai. “Zan nemi bayanan rajistar kamfanoni. Kai kuma ka tabbatar da wuraren ayyukan.”
+
+Zayyan ya zauna ya fara tsara tambayoyin da zai yi wa ma’aikatan yankunan. Amma kafin ya gama, sakon imel ya shigo daga adireshin da ba a sani ba.
+
+Taken saƙon shi ne: **K-17 BA LAMBA BA CE KAWAI.**
+
+A ciki akwai hoto guda. Hoton wani tsohon littafin rajista ne, an buɗe shi a shafin da ke ɗauke da jerin sunaye. A gefe an rubuta kalmomi uku:
+
+**KOMBA — VEYRA — TAMBA.**
+
+Zayyan ya karanta sunan ƙarshe sau biyu.
+
+Mubarak Tamba.
+
+Abokinsa tun lokacin makaranta. Mutumin da ya taimaka masa a farkon aikinsa, wanda ya tsaya tare da shi a lokacin da babu wanda ya yarda da jaridarsa.
+
+Zayyan ya ji kamar an buɗe ƙasa a ƙarƙashin ƙafafunsa.
+
+“Idris,” ya kira a hankali.
+
+Idris ya zo kusa da kwamfutar. Ya karanta sunayen, sannan ya kalli Zayyan.
+
+“Ka san wannan mutumin?”
+
+Zayyan bai amsa nan take ba.
+
+“Abokina ne,” ya ce daga ƙarshe.
+
+A wajen ofishin, motar baƙaƙe da aka gani a gidan shayi ta tsaya a gefen titi. Mutumin da ke ciki ya yi magana a waya.
+
+“Ya karɓi takardun. Kuma ya ga sunayen.”
+
+Muryar da ta amsa daga ɗayan gefen waya ta ce, “To, lokaci ya yi da za mu san ko Zayyan Kora zai zaɓi abokinsa ko gaskiya.”
+
+Motar ta tashi a hankali ta ɓace cikin cunkoson Madina.
+
+A daren, Nayara ta sake buɗe fayil ɗin mahaifinta. Ta lura da wani ƙaramin lamba a gefen takarda: K-17. A ƙasan lambar akwai sa hannun da ta taɓa gani a wasu takardun iyalinsu.
+
+Ta gane sa hannun.
+
+Na Mubarak Tamba ne.
+
+Ba ta san ko Zayyan ya san mutumin ba, amma ta fahimci cewa duk waɗannan sirrikan suna haɗuwa a wuri guda.
+
+Kuma a wannan karon, ba za ta tsaya gefe tana kallo ba.
+
+Za ta gano gaskiya, ko da kuwa hakan zai sa ta fuskanci mahaifinta.
+
+---
+
+### Binciken ci gaba
+- An kiyaye rubutun sunayen Zayyan Kora, Nayara Veyra, Kamal Veyra, Mubarak Tamba da Marshal Darius Komba.
+- An gabatar da alamar K-17 a matsayin sabon sirrin labari.
+- Ba a tabbatar da laifin kowane mutum ba tukuna; bincike da hujjoji za su bayyana a hankali.
+- Wannan sashe yana ci gaba da draft ne, ba cikakken shafi 1,300-kalma ko littafi ba.
