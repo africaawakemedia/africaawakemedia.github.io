@@ -129,6 +129,42 @@ body{background:#0b0b0d;color:#f4f0e8}
 .film-library-toggle[aria-pressed="true"]{background:#d9b45f;color:#17120a}
 .film-card:focus-within{border-color:#d9b45f}
 @media(max-width:520px){.film-library-bar{align-items:flex-start;flex-direction:column}.film-library-toggle{width:100%}.film-card .film-card-actions{align-items:flex-start}.film-save{padding:8px}}
+
+/* SIGNATURE CINEMA REFRESH — stronger photographic editorial hierarchy */
+.film-hero{min-height:470px;padding:clamp(58px,8vw,104px) 8%;background:linear-gradient(90deg,#09090bf5 0%,#09090bdb 43%,#09090b55 100%),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1900&q=85') center 48%/cover no-repeat, #0b0b0d}
+.film-hero:before{right:8%;top:17%;width:280px;height:280px;border-color:#e8c77b44;box-shadow:0 0 0 18px #d9b45f0b,0 0 0 42px #d9b45f08,0 0 90px #d9b45f20}
+.film-hero:after{right:15%;top:23%;width:150px;height:220px;opacity:.75}
+.film-hero h1{max-width:760px;text-shadow:0 4px 24px #0009}
+.film-hero .eyebrow{font-weight:900}
+.cinema-lead{padding-top:46px;padding-bottom:14px}
+.lead-kicker{align-items:center}
+.lead-main{min-height:340px;box-shadow:0 16px 45px #0005}
+.lead-art{background:linear-gradient(180deg,#0b0b0d22,#09090de8),url('https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1000&q=85') center/cover no-repeat,#302015}
+.lead-art:before{width:245px;height:245px;border-color:#f1d58a88;box-shadow:0 0 0 15px #d9b45f12,0 0 0 34px #d9b45f0c}
+.lead-main-copy{background:linear-gradient(145deg,#201a12,#111113)}
+.lead-main-copy>strong{letter-spacing:-.025em}
+.lead-side a{position:relative;overflow:hidden;isolation:isolate}
+.lead-side a:after{content:"";position:absolute;z-index:-1;right:-25px;bottom:-55px;width:150px;height:150px;border:1px solid #d9b45f2b;border-radius:50%;box-shadow:0 0 0 14px #d9b45f08,0 0 0 30px #d9b45f06}
+.film-card{padding:0!important;background:#141312;border-color:#403323;box-shadow:0 12px 28px #0004}
+.film-cover{height:156px;padding:16px 18px;background-image:linear-gradient(120deg,#0b0b0d88,#0b0b0d30),url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80');background-position:center;background-size:cover}
+.film-card[data-category="Kannywood"] .film-cover{background-image:linear-gradient(120deg,#0b0b0d99,#1c120a55),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80')}
+.film-card[data-category="Nollywood"] .film-cover{background-image:linear-gradient(120deg,#0b0b0d99,#10251d55),url('https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=80')}
+.film-card[data-category="Tarihi"] .film-cover{background-image:linear-gradient(120deg,#0b0b0d99,#3c291455),url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80')}
+.film-card[data-category="Al'adu"] .film-cover{background-image:linear-gradient(120deg,#0b0b0d99,#42211e55),url('https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80')}
+.film-cover:before{width:190px;height:190px;right:-28px;top:-94px;border-color:#f2d58a88}
+.film-cover:after{width:130px;height:130px;right:2px;top:-62px}
+.film-cover .cover-number{font-size:54px}
+.film-card .film-meta{padding:14px 18px 0}
+.film-card h3{min-height:3.1em}
+.film-card p{min-height:3.5em}
+.film-card .film-card-actions{margin:0 18px 17px}
+.film-card:hover{transform:translateY(-5px);border-color:#d9b45f;box-shadow:0 20px 42px #0007}
+.cinema-editorial-promise>div{min-height:72px}
+.film-library-bar{position:sticky;top:8px;z-index:5;backdrop-filter:blur(12px);background:#111113ed;box-shadow:0 8px 24px #0003}
+.film-more{min-width:190px;transition:transform .2s,filter .2s}
+@media(max-width:760px){.film-hero{min-height:390px;background-position:58% center;padding-top:55px}.film-hero:before{width:170px;height:170px;right:-12px}.film-hero:after{right:18px}.lead-art{background-position:center 42%}.film-cover{height:142px}.film-card h3,.film-card p{min-height:0}}
+@media(max-width:420px){.film-hero{background-position:61% center}.film-hero h1{font-size:37px}.film-hero-actions a{font-size:8px}}
+
 </style></head><body id="top">
 <div class="topline"><span>AFRICA AWAKE MEDIA · HAUSA & ENGLISH</span><span class="top-right">READ · LEARN · DISCOVER</span></div>
 <header class="header"><a class="cinema-brand" href="../index.html" aria-label="Africa Awake Media - Babban shafi"><img src="../assets/africa-awake-cinema-logo.svg" alt="Africa Awake Cinema" width="210" height="60"></a><nav class="nav"><a href="../index.html#categories">Babban Shafi</a><a href="#articles">Labarai</a><a href="#filmGrid">Bincika Fina-finai</a></nav></header>
