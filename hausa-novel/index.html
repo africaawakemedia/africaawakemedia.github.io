@@ -47,7 +47,38 @@
  .header .nav{gap:11px}
  .header .nav a{font-size:9px}
 }
-</style></head><body>
+
+/* VIP editorial finish */
+:focus-visible{outline:3px solid #c59a4b;outline-offset:3px}
+::selection{background:#d9bd7d;color:#173329}
+.reading-progress{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,#c59a4b,#f0d99e);z-index:100;box-shadow:0 0 9px #c59a4b66}
+.topline{display:flex;align-items:center;justify-content:space-between}
+.hero{isolation:isolate}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 10%,#ffffff0b,transparent 38%),linear-gradient(135deg,transparent 60%,#d7b66a0c);pointer-events:none;z-index:-1}
+.hero-art:after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;border:1px solid #e6c98724;box-shadow:0 0 0 18px #e6c98708,0 0 0 38px #e6c98706}
+.stack-cover{border-radius:3px;transition:transform .35s ease,box-shadow .35s ease}
+.book-stack:hover .back{transform:translate(-5px,2px) rotate(-15deg)}
+.book-stack:hover .mid{transform:translateY(-7px) rotate(4deg)}
+.book-stack:hover .front{transform:translate(7px,-2px) rotate(16deg)}
+.feature,.book-card,.category,.side-card{box-shadow:0 5px 18px #17231d06}
+.feature img,.book-card>img{transition:transform .35s ease}
+.feature:hover img,.book-card:hover>img{transform:scale(1.025)}
+.book-card{position:relative}
+.book-card:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#b88a3d,#e8d39f);z-index:1}
+.book-card>img{height:245px}
+.book-body{padding:15px}
+.book-status{border:1px solid #e8dfc9}
+.book-link{letter-spacing:.06em}
+.category{position:relative;overflow:hidden}
+.category:after{content:"";position:absolute;width:54px;height:54px;border:1px solid #c59a4b22;border-radius:50%;right:-22px;bottom:-22px}
+.toolbar{align-items:center}
+.result-count{font-size:10px;color:#788078;font-weight:700;margin-left:auto}
+.empty{line-height:1.8}
+.footer{padding:32px max(24px,calc((100% - 1192px)/2));}
+@media(max-width:680px){.book-card>img{height:205px}.book-body{padding:11px}.result-count{width:100%;margin:0 0 2px}.hero-art:after{width:175px;height:175px}}
+@media(max-width:390px){.book-card>img{height:180px}}
+@media(prefers-reduced-motion:reduce){.stack-cover,.feature img,.book-card>img{transition:none!important}}
+</style></head><body><div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
 <div class="topline"><span>AFRICA AWAKE MEDIA · ADABIN HAUSA</span><span class="top-right">KARANTA · KA GANO · KA RABA</span></div>
 <header class="header"><a class="brand" href="../index.html"><span class="brand-mark">✊🏿</span><span><strong>AFRICA AWAKE</strong><small>MEDIA</small></span></a><nav class="nav"><a href="../index.html">Home</a><a href="#categories">Nau'o'i</a><a href="#catalog">Littattafai</a><a href="#about">Game da mu</a></nav></header>
 <main class="wrap">
@@ -64,7 +95,7 @@
 <a class="category" href="#catalog" data-category-link="romance"><span class="icon">♡</span><b>Soyayya</b><small>Ƙauna, aure da dangantaka</small></a><a class="category" href="#catalog" data-category-link="drama"><span class="icon">✧</span><b>Drama</b><small>Iyali da ƙalubalen rayuwa</small></a><a class="category" href="#catalog" data-category-link="mystery"><span class="icon">⌕</span><b>Sirri</b><small>Asirai da abubuwan mamaki</small></a><a class="category" href="#catalog" data-category-link="history"><span class="icon">▤</span><b>Tarihi</b><small>Al'adu da tarihin al'umma</small></a><a class="category" href="#catalog" data-category-link="adventure"><span class="icon">➶</span><b>Kasada</b><small>Jarumta da tafiya</small></a><a class="category" href="#catalog" data-category-link="fiction"><span class="icon">✦</span><b>Almara</b><small>Duniyoyi da labaran ƙirƙira</small></a><a class="category" href="#catalog" data-category-link="series"><span class="icon">▣</span><b>Jerin littattafai</b><small>Labarai masu ci gaba</small></a><a class="category" href="#catalog" data-category-link="all"><span class="icon">＋</span><b>Dukkan littattafai</b><small>Gano duk abin da ke taskar</small></a>
 </div></section>
 <section class="section" id="catalog"><div class="section-head"><div><div class="section-tag">TASKAR KARATU</div><h2>Duba littattafai</h2><p>Bincika da sunan littafi, ko tace bisa nau'i.</p></div></div>
-<div class="catalog-layout"><div class="catalog-main"><div class="toolbar"><label class="searchbox"><span>⌕</span><input id="bookSearch" type="search" placeholder="Nemo littafi ko jerinsa..." aria-label="Nemo littafi"></label><select class="filter" id="statusFilter" aria-label="Tace bisa matsayi"><option value="all">Dukkan matsayi</option><option value="available">Akwai karantawa</option><option value="progress">Ana shiryawa</option></select></div>
+<div class="catalog-layout"><div class="catalog-main"><div class="toolbar"><label class="searchbox"><span>⌕</span><input id="bookSearch" type="search" placeholder="Nemo littafi ko jerinsa..." aria-label="Nemo littafi"></label><select class="filter" id="statusFilter" aria-label="Tace bisa matsayi"><option value="all">Dukkan matsayi</option><option value="available">Akwai karantawa</option><option value="progress">Ana shiryawa</option></select><span class="result-count" id="resultCount" aria-live="polite">Littattafai 3</span></div>
 <div class="chips" id="chips"><button class="chip active" data-filter="all">Duka</button><button class="chip" data-filter="romance">Soyayya</button><button class="chip" data-filter="drama">Drama</button><button class="chip" data-filter="mystery">Sirri</button><button class="chip" data-filter="series">Jerin littattafai</button></div>
 <div class="book-grid">
 <article class="book-card" data-title="farkon qaddara inuwar soyayya" data-category="romance drama mystery series" data-status="available"><img src="covers/farkon-qaddara.svg" alt="Farkon Ƙaddara"><div class="book-body"><span class="book-meta">INUWAR SOYAYYA · BOOK 01</span><h3>FARKON ƘADDARA</h3><p>Farkon soyayya, sirrin iyali da zaɓin da ya sauya komai.</p><span class="book-status">ANA IYA KARANTAWA</span><br><a class="book-link" href="inuwar-soyayya/book-1/">BUƊE LITTAFI →</a></div></article>
@@ -75,5 +106,6 @@
 <section class="callout" id="about"><div><h2>Adabin Hausa ya cancanci babban dandali.</h2><p>AFRICA AWAKE MEDIA na gina taskar da ke girmama harshe, marubuta da masu karatu.</p></div><a href="../index.html">GAME DA AFRICA AWAKE →</a></section>
 </main><footer class="footer"><a class="brand footer-brand" href="../index.html"><span class="brand-mark">✊🏿</span><span><strong>AFRICA AWAKE</strong><small>MEDIA</small></span></a><p>Read · Imagine · Discover</p><small>© 2026 AFRICA AWAKE MEDIA. All rights reserved.</small></footer>
 <script>
-(()=>{const search=document.getElementById('bookSearch'),status=document.getElementById('statusFilter'),cards=[...document.querySelectorAll('.book-card')],chips=[...document.querySelectorAll('.chip')],empty=document.getElementById('emptyState');let category='all';function apply(){const q=search.value.trim().toLocaleLowerCase();let shown=0;cards.forEach(card=>{const okText=card.dataset.title.includes(q),okCat=category==='all'||card.dataset.category.split(' ').includes(category),okStatus=status.value==='all'||card.dataset.status===status.value;card.hidden=!(okText&&okCat&&okStatus);if(!card.hidden)shown++});empty.style.display=shown?'none':'block'}search.addEventListener('input',apply);status.addEventListener('change',apply);chips.forEach(btn=>btn.addEventListener('click',()=>{category=btn.dataset.filter;chips.forEach(x=>x.classList.toggle('active',x===btn));apply()}));document.querySelectorAll('[data-category-link]').forEach(link=>link.addEventListener('click',()=>{category=link.dataset.categoryLink==='all'?'all':link.dataset.categoryLink;chips.forEach(x=>x.classList.toggle('active',x.dataset.filter===category));apply()}));})();
+(()=>{const search=document.getElementById('bookSearch'),status=document.getElementById('statusFilter'),count=document.getElementById('resultCount'),cards=[...document.querySelectorAll('.book-card')],chips=[...document.querySelectorAll('.chip')],empty=document.getElementById('emptyState');let category='all';function apply(){const q=search.value.trim().toLocaleLowerCase();let shown=0;cards.forEach(card=>{const okText=card.dataset.title.includes(q),okCat=category==='all'||card.dataset.category.split(' ').includes(category),okStatus=status.value==='all'||card.dataset.status===status.value;card.hidden=!(okText&&okCat&&okStatus);if(!card.hidden)shown++});empty.style.display=shown?'none':'block';count.textContent='An nuna '+shown+' daga cikin '+cards.length+' littattafai'}search.addEventListener('input',apply);status.addEventListener('change',apply);chips.forEach(btn=>btn.addEventListener('click',()=>{category=btn.dataset.filter;chips.forEach(x=>x.classList.toggle('active',x===btn));apply()}));document.querySelectorAll('[data-category-link]').forEach(link=>link.addEventListener('click',()=>{category=link.dataset.categoryLink==='all'?'all':link.dataset.categoryLink;chips.forEach(x=>x.classList.toggle('active',x.dataset.filter===category));apply()}));})();
+const progress=document.getElementById('readingProgress');function updateProgress(){const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%'}window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();
 </script></body></html>
