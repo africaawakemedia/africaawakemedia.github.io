@@ -6658,3 +6658,284 @@ A wannan lokacin, saƙo ya shigo daga lambar Zainab. Ba kalmomi ba ne, hoto ne k
 
 *Babi na gaba: CIN AMANAR ABOKI.*
 
+
+
+# BABI NA TALATIN DA ƊAYA
+## CIN AMANAR ABOKI
+
+### SHAFI NA ƊAYA
+
+Hoton zoben ya sa Aminu ya kasa magana. Ya ɗauki wayar ya ƙara faɗaɗa hoton. Zoben ya yi kama da wanda mahaifinsa yake sakawa a tsoffin hotunansa, amma a bayan hoton akwai wasu haruffa da ba a iya karantawa sosai.
+
+“Wannan zoben na mahaifinka ne?” Haruna ya tambaya.
+
+Aminu ya girgiza kai a hankali. “Na taɓa ganinsa a hannunsa. Amma ban san wanda ya raka jaririn ba.”
+
+Hajiya Safiya ta share hawaye. “A daren nan, mahaifinka ya dawo gida cikin tashin hankali. Wani mutum ne ya kawo masa jaririn. Na ji suna gardama a bakin ƙofa. Mahaifinka ya ce ba zai bar a cutar da yaron ba.”
+
+“Me ya sa ba ki gaya mini ba?”
+
+“An yi min barazana. An ce idan na furta abin da na gani, za a cutar da kai da mahaifinka. Na yi shiru saboda tsoro, amma shiru ya zama nauyi a zuciyata.”
+
+Barista Musa ya karɓi hoton. “Ba za mu yanke hukunci daga hoto kaɗai ba. Za mu nemi a binciki asalin sa, sannan mu kai duk abin da muka samu ga jami'an tsaro.”
+
+Haruna ya yi shiru na ɗan lokaci. Sai ya ce, “Akwai wani abu da ban gaya muku ba. Na taɓa ganin wannan zobe a hannun wani abokina na baya, Kabiru. Shi ne ya haɗa ni da mutanen da suka fara tambayar Aminu game da takardar.”
+
+Aminu ya juyo gare shi. “Kabiru abokinka ne?”
+
+“Mun yi aiki tare shekaru da suka wuce. Ya ce yana taimaka wa iyalan da suka rasa bayanan haihuwa. Ban san yana da wata manufa ba.”
+
+“Ka ɓoye min wannan?”
+
+Haruna ya sunkuyar da kai. “Na ji tsoron kada ka zarge ni. Amma yanzu na fahimci cewa ɓoye gaskiya ya fi cutarwa.”
+
+### SHAFI NA BIYU
+
+A daren, Haruna ya karɓi kira daga Kabiru. Ya kunna lasifika domin Aminu da Barista Musa su ji.
+
+“Haruna, ka daina shiga wannan batu,” Kabiru ya ce.
+
+“Me ya sa kake da hoton zoben?”
+
+Shiru ya biyo baya. Daga ƙarshe Kabiru ya ce, “Domin ni ne na raka mutumin da ya kawo jaririn.”
+
+Aminu ya matsa kusa da wayar. “Wane jariri?”
+
+“Ba zan faɗa ta waya ba.”
+
+“Ka san inda Zainab take?”
+
+Kabiru ya ja numfashi. “Na san wanda ya san inda take. Amma Jibril ba shi ne shugaban komai ba. Ana amfani da shi ne domin ya ɗauki laifin wasu.”
+
+Barista Musa ya ce, “Kabiru, idan kana da bayani game da garkuwa da mutum, ka miƙa shi ga jami'an tsaro.”
+
+Kabiru ya katse kiran.
+
+Haruna ya zauna a hankali. “Na san na ci amanarku da ɓoye wannan.”
+
+Aminu ya kalle shi cikin ɓacin rai. “Ba zan ce abin da ka yi ba laifi ba ne. Amma idan kana son gyara, ka taimaka mana mu kai gaskiya inda ya dace.”
+
+Ba da daɗewa ba, wani saƙo ya shigo daga Kabiru: adireshin wani tsohon ɗakin ajiya da kuma kalmomi guda uku: *“Ku zo da jami'ai.”*
+
+Barista Musa ya kira jami'an tsaro, ya miƙa musu saƙon da hotunan da aka tara. Ba su yarda su tafi da kansu ba. Sai da aka tsara matakan kariya.
+
+Kafin su tashi, Haruna ya kalli Aminu. “Ko da ba za ka sake yarda da ni ba, zan tsaya in faɗi abin da na sani.”
+
+Aminu bai ba shi amsa nan take ba. “Aminci ba magana ba ne, Haruna. Aiki ne. Ka fara da faɗin gaskiya.”
+
+*Babi na gaba: MUTUMIN DA YA DAWO.*
+
+# BABI NA TALATIN DA BIYU
+## MUTUMIN DA YA DAWO
+
+### SHAFI NA ƊAYA
+
+Jami'an tsaro sun isa tsohon ɗakin ajiya tare da Barista Musa, Aminu da Haruna. Ba su shiga da gaggawa ba. Sun fara binciken wurin, sannan suka ji ana motsi a cikin wani ƙaramin ɗaki.
+
+Wani dattijo ya fito daga ciki. Fuskarsa ta rame, gashinsa ya yi furfura, amma Aminu ya gane shi daga hoton da Jibril ya nuna wa Zainab.
+
+“ kai ne mutumin da ke tare da mahaifina a hoton?” Aminu ya tambaya.
+
+Dattijon ya kalli Aminu na dogon lokaci. “Sunana Nura.”
+
+Aminu ya tuna sunan da Zainab ta ji daga bakin Jibril. “An ce kana raye. Ina ka ɓuya duk waɗannan shekarun?”
+
+Nura ya zauna, ya ce, “Na ɓuya ne saboda na san akwai mutanen da ba sa son a sake buɗe tsohon kundin. Ni ne ma'aikacin da ya rubuta bayanan farko. Na ga an kawo jariri, amma an nemi a saka wani suna daban a rajista.”
+
+“Wane ne ya kawo jaririn?” Barista Musa ya tambaya.
+
+Nura ya kalli zoben da ke hoton. “Mutumin da ya kawo jaririn shi ne mahaifin Kabiru. Ya ce yana ceton yaron daga rikici. Mahaifinka ya ƙi amincewa da canza sunan, amma ya karɓi jaririn na ɗan lokaci domin kada a mayar da shi hannun mutanen da ke neman sa.”
+
+Aminu ya ji kansa ya yi nauyi. “Shin ni ne jaririn?”
+
+“Ba zan iya tabbatar da hakan ba daga abin da na tuna. An rubuta bayanai biyu, kuma an cire ɗaya daga kundin da aka gabatar wa jama'a. Sai an samo asalin kundin da gwajin dangi mai inganci kafin a tabbatar.”
+
+### SHAFI NA BIYU
+
+Nura ya bayyana cewa ya ajiye kwafin shaidar canjin rajista a wani wuri, amma bai iya zuwa ya ɗauko ta ba saboda ana sa ido a kansa.
+
+“Na dawo ne saboda na ji an sake kama Zainab,” ya ce. “Ba zan iya ci gaba da kallon mutane suna shan wahala saboda abin da na yi shiru a kai ba.”
+
+Jami'an tsaro suka tambaye shi ko zai iya nuna musu wurin da aka ɓoye takardar. Ya amince, amma ya nemi a fara tabbatar da lafiyar Zainab.
+
+A wannan lokaci, wayar Aminu ta yi ƙara. Saƙo ne daga lambar da ba a sani ba: *“Ku daina bin Nura. Ba shi ne wanda kuke nema ba.”*
+
+Aminu ya nuna wa Barista Musa.
+
+“Wannan na iya zama ƙoƙarin tsoratar da mu,” lauyan ya ce. “Amma za mu binciki saƙon.”
+
+Nura ya ce, “Akwai mutum ɗaya da zai iya bayyana dalilin da ya sa aka sauya rajistar. Sunansa Jibril. Amma shi ma yana ɓoye wani ɓangare na gaskiya.”
+
+Aminu ya tambaya, “To me ya sa ya tsare Zainab?”
+
+“Domin yana tunanin mahaifinta ne ya ɓoye asalin kundin. Ya yi kuskure, amma kuskurensa ya zama laifi.”
+
+Jami'an tsaro suka samu sabon bayani game da wurin da ake zargin an tsare Zainab. Suka shirya bincike bisa doka, ba tare da Aminu ko Haruna sun shiga haɗari ba.
+
+Kafin a tashi, Nura ya kalli Aminu. “Idan ka gano gaskiya, kada ka bari ta sa ka ƙi mutanen da suka ƙaunace ka. Wani lokaci mutum yana ɓoye abu saboda tsoro, ba don rashin ƙauna ba. Amma hakan ba ya kawar da alhakin da ke kansa.”
+
+Aminu ya amsa, “Ina son gaskiya. Amma ina son a dawo da Zainab lafiya fiye da komai.”
+
+*Babi na gaba: SIRRIN MAHAIFIN AMINU.*
+
+# BABI NA TALATIN DA UKU
+## SIRRIN MAHAIFIN AMINU
+
+### SHAFI NA ƊAYA
+
+A ƙarƙashin jagorancin jami'an tsaro, an gano Zainab a wani gida da ke bayan tsohon ɗakin ajiya. Ta gaji kuma ta firgita, amma ba ta ji rauni mai tsanani ba. Da ta ga Aminu, sai ta fashe da kuka.
+
+Aminu ya tsaya gabanta. “Na yi tunanin ba zan sake ganinki ba.”
+
+Zainab ta kama hannunsa. “Na san za ka nemi gaskiya. Amma kada ka bari neman ta ya sa ka rasa kanka.”
+
+Jami'an tsaro sun kama Jibril a wurin, yayin da Kabiru ya miƙa kansa daga baya tare da wasu takardu. Ba a ɗauki kalamansa a matsayin cikakkiyar shaida ba; an fara binciken takardun da kuma duk wanda ya shiga cikin lamarin.
+
+A ofishin Barista Musa, Nura ya buɗe tsohon fayil ɗin da ya ɓoye. A ciki akwai kwafin takardar haihuwa ta farko, wasiƙar neman gyara, da kuma bayanin mutumin da ya kawo jaririn.
+
+Aminu ya karanta sunan da ke takardar. Ya ɗaga kai cikin mamaki. “Wannan sunan ba na mahaifina ba ne.”
+
+Nura ya ce, “A'a. Mahaifinka bai haifi jaririn ba. Amma ya karɓe shi ya kuma yi ƙoƙarin kare shi.”
+
+Hajiya Safiya ta rufe baki da tafin hannunta. “To, me ya sa aka ce mini yaron nasa ne?”
+
+Nura ya amsa, “Domin mahaifinka ya ɗauki alhakin renon yaron. Ya san idan aka bayyana inda jaririn ya fito, mutanen da suke neman sa za su iya cutar da shi.”
+
+Aminu ya kalli takardar. Sunan mahaifiyarsa ya bayyana a wani sashe, amma an yi gyara a gefensa. Ba a iya tabbatar da komai daga kwafin ba.
+
+### SHAFI NA BIYU
+
+Alhaji Abdullahi ya zauna a gaban Aminu da Hajiya Mariya. Ya yarda cewa ya taimaka wajen ɓoye wasu takardu, amma ya ce bai san cikakken tarihin jaririn ba.
+
+“Mahaifinka ya zo wurina ya ce an kawo masa yaro da ke cikin haɗari,” Alhaji ya ce. “Ya roƙe ni in taimaka wajen nemo hanyar da za a kare shi. Na ji tsoro, sai na ɓoye wasiƙar da zai iya taimaka wa bincike.”
+
+Aminu ya tambaya, “Ka san cewa an canza rajista?”
+
+“Na san akwai gyara da aka nema. Ban san wanda ya yi shi ba. Na yi kuskuren yin shiru.”
+
+Barista Musa ya bayyana cewa dole ne a tantance takardun ta hanyar hukumomi, sannan a yi gwajin dangi idan akwai mutanen da suka dace kuma sun amince.
+
+Zainab ta kalli Aminu. “Ko da kuwa takardar ta nuna wani abu dabam, hakan ba zai canza duk abin da muka rayu da shi ba.”
+
+Aminu ya yi murmushi mai rauni. “Amma ina buƙatar sanin ko wanene ni.”
+
+Hajiya Safiya ta miƙa masa wata wasiƙa da mahaifinsa ya rubuta. A ciki ya ce ya karɓi jaririn ne domin kare shi, kuma ya yi fatan wata rana zai iya bayyana masa gaskiya ba tare da tsoro ba.
+
+A ƙarshen wasiƙar akwai jimla guda:
+
+*“Ɗana, jinin da ya kawo ka duniya ba shi ne kaɗai yake gina mutum ba. Abin da ka zaɓa ka zama shi ne zai bayyana darajarka.”*
+
+Aminu ya ninka wasiƙar a hankali. Ya fahimci cewa sirrin mahaifinsa bai ƙare da sunan da aka rubuta a takarda ba. Ya ƙunshi tsoro, kuskure, ƙauna da kuma ƙoƙarin kare rayuwar yaro.
+
+*Babi na gaba: RANTSUWAR DA BA ZA A MANTA BA.*
+
+# BABI NA TALATIN DA HUƊU
+## RANTSUWAR DA BA ZA A MANTA BA
+
+### SHAFI NA ƊAYA
+
+Bayan an miƙa takardun ga hukumar da ta dace, Aminu ya yanke shawarar cewa ba zai yi wani hukunci cikin gaggawa ba. Jami'an bincike sun tabbatar da cewa akwai alamun an yi gyare-gyare a kundin, amma sai an kammala tantancewa kafin a bayyana cikakken sakamakon.
+
+A wani yamma, Aminu da Zainab suka zauna a lambun da suka saba zuwa. Iskar ta yi sanyi, amma zuciyarsu na ɗauke da nauyin kwanakin da suka gabata.
+
+“Kin yi nadamar shiga wannan al'amari?” Aminu ya tambaya.
+
+Zainab ta girgiza kai. “Na yi nadamar ɓoye wasu abubuwa, amma ban yi nadamar son ka ba. Abin da ya faru ya koya min cewa soyayya ba ta rayuwa da zato kaɗai. Tana buƙatar gaskiya.”
+
+Aminu ya sunkuyar da kai. “Na yi maka alkawarin ba zan sake ɓoye miki abin da ya shafe mu ba.”
+
+“Ni ma zan faɗi gaskiya, ko da tana da wahala.”
+
+A wannan lokaci Haruna ya iso. Ya tsaya nesa kaɗan, yana jiran su gama. Daga baya ya zauna ya nemi gafara.
+
+“Na yi kuskure da na ɓoye alaƙata da Kabiru,” ya ce. “Na san ba za a dawo da amincewa da kalma ɗaya ba.”
+
+Aminu ya kalle shi. “Ka taimaka wajen gano gaskiya, amma dole ne ka ɗauki alhakin abin da ka yi. Abota ba ta nufin mu rufe laifi.”
+
+Haruna ya gyada kai. “Na yarda.”
+
+### SHAFI NA BIYU
+
+A gaban Barista Musa da jami'an da ke binciken lamarin, Nura ya ba da cikakken bayani game da abin da ya gani a lokacin da aka kawo jaririn. Kabiru ma ya amsa tambayoyi, ya kuma bayyana cewa mahaifinsa ne ya raka jaririn zuwa gidan mahaifin Aminu.
+
+Jibril ya amince cewa ya tsare Zainab domin tilasta a samo kundin. Ya ce ya yi hakan ne saboda ya yi imanin an zalunce shi a baya, amma bai iya tabbatar da zarginsa ba. An fara bin matakan shari'a a kansa; ba a bar uzurinsa ta zama hujjar wanke laifinsa ba.
+
+Kafin su rabu, Aminu ya tsaya a gaban Jibril.
+
+“Ka ce kana neman gaskiya, amma ka yi amfani da tsoro da garkuwa. Ba za ka iya gyara zalunci da wani zaluncin ba.”
+
+Jibril ya sunkuyar da kai. “Na san na yi kuskure.”
+
+Aminu ya juya ya tafi.
+
+Daga baya, a gida, ya buɗe wasiƙar mahaifinsa ya karanta ta tare da Zainab. Sun yanke shawarar jira sakamakon binciken hukuma kafin su yanke hukunci game da asalinsa.
+
+“Me za ka yi idan sakamakon ya nuna ba kai ne ɗan jinin da ka zata ba?” Zainab ta tambaya.
+
+Aminu ya kalli hoton mahaifinsa. “Zan yi baƙin ciki, tabbas. Amma ba zan goge ƙaunar da ya nuna mini ba. Shi ne ya raina ni, ya koya mini, kuma ya tsaya a gefena.”
+
+Sai ya ɗaga hannunsa ya yi alƙawari: “Ba zan bari asiri ya sa na zama maƙiyin kaina ba. Kuma ba zan bari tsoro ya sake sa ni ɓoye gaskiya ba.”
+
+Zainab ta kama hannunsa. “Ni ma na yi wannan rantsuwar.”
+
+*Babi na gaba: RANAR DA SOYAYYA TA ZAMA ƘIYAYYA.*
+
+# BABI NA TALATIN DA BIYAR
+## RANAR DA SOYAYYA TA ZAMA ƘIYAYYA
+
+### SHAFI NA ƊAYA
+
+Watanni kaɗan suka wuce. An kammala wani ɓangare na binciken takardun, kuma an tabbatar da cewa an yi ƙoƙarin sauya bayanan rajista. Amma wasu bayanai na asali sun lalace, don haka ba a iya yanke hukunci kan cikakken asalin Aminu daga takarda kaɗai ba. An fara hanyar gwajin dangi bisa ƙa'ida, tare da amincewar waɗanda abin ya shafa.
+
+Aminu ya karɓi wannan sakamako cikin nutsuwa fiye da yadda ya zata. Har yanzu yana da tambayoyi, amma ya daina barin tambayoyin su mallaki rayuwarsa.
+
+Hajiya Safiya ta ba shi wani ƙaramin akwati da mahaifinsa ya bar mata. A ciki akwai hotunansa tun yana yaro, wasiƙu da kuma zoben da aka gani a tsohon hoton.
+
+“Ya ce in ba ka wannan idan ka girma,” ta faɗa. “Na kasa yin hakan saboda tsoro.”
+
+Aminu ya ɗauki zoben. A ciki akwai rubutun ƙananan haruffa: *“Ka zaɓi gaskiya, ko da ta yi zafi.”*
+
+Ya yi shiru na dogon lokaci.
+
+A gefe guda, Zainab ta gano cewa mahaifinta ya san wasu daga cikin mutanen da suka shiga cikin rikicin tun da farko. Ta ji kamar an sake buɗe tsohon rauni. Ta tambaye shi dalilin da ya sa bai faɗa mata ba.
+
+“Na yi tunanin ina kare ki,” mahaifinta ya ce.
+
+“Amma ka hana ni damar sanin gaskiya,” ta amsa. “Kare mutum ba yana nufin a hana shi sanin abin da ya shafe shi ba.”
+
+Maganar ta sa mahaifinta ya sunkuyar da kai. A wannan rana soyayya da amana sun yi karo da juna. Ba ta zama ƙiyayya ta har abada ba, amma ta zama rauni da ba za a warkar da shi da uzuri kaɗai ba.
+
+### SHAFI NA BIYU
+
+A daren, Aminu da Zainab suka haɗu a wurin da suka fara fahimtar cewa suna son juna. Ba su zo da alkawuran da ba za su iya cikawa ba. Sun zo ne da gaskiya da kuma niyyar sake gina amana.
+
+“Ba zan ce komai ya koma yadda yake ba,” Zainab ta ce. “Akwai abubuwan da suka faru da suka canza mu.”
+
+Aminu ya amsa, “Ni ma na canza. Amma ina son mu fara daga inda muke yanzu, ba daga ƙaryar da aka gaya mana ba.”
+
+“Idan wata sabuwar gaskiya ta fito fa?”
+
+“Za mu fuskance ta tare. Amma ba zan tilasta miki ki yarda da ni ba. Zan nuna miki ta hanyar abin da nake yi.”
+
+Zainab ta yi murmushi cikin hawaye. “Wannan ne alkawarin da nake so.”
+
+A can nesa, Haruna ya fara ba da cikakken haɗin kai ga bincike. Ya yanke hulɗa da mutanen da suka yi amfani da shi, kuma ya amince cewa dole ne ya gyara abin da ya ɓata. Nura kuwa ya zauna a shirye domin ya taimaka wajen kammala tantance tsoffin bayanai.
+
+Aminu ya koma gida ya ajiye zoben mahaifinsa kusa da wasiƙar. Ya fahimci cewa ba duk tambaya ce za ta samu amsa a rana ɗaya ba. Wasu gaskiya suna buƙatar lokaci, haƙuri da shaidar da ba za a ƙirƙira ba.
+
+Ya kalli hoton mahaifinsa ya ce a hankali, “Na fara fahimtar dalilin da ya sa ka yi shiru. Amma zan yi ƙoƙarin kada in maimaita kuskuranka.”
+
+Zainab ta tsaya a ƙofar. “Kana zuwa?”
+
+Ya juya ya kalle ta. “Ina zuwa.”
+
+Suka fita tare, ba tare da sanin duk abin da gobe za ta kawo ba. Amma sun yanke shawarar cewa ba za su sake barin wani ya yi amfani da sirri wajen raba su ba.
+
+A ƙarshen wannan tafiya, Aminu bai gano dukkan asalin rayuwarsa ba. Amma ya gano abin da ya fi muhimmanci: gaskiya ba ta da amfani idan aka yi amfani da ita wajen cutar da marasa laifi, kuma soyayya ba ta da ƙarfi idan ba ta da amana.
+
+Sai dai a cikin tsohon fayil ɗin da jami'an bincike suka karɓa, akwai wata takarda da ba a buɗe ba. A kanta an rubuta sunan wani mutum da ba a taɓa ambata ba. Wannan sunan zai iya sauya duk abin da Aminu ya fahimta.
+
+**ƘARshen LITTAFI NA ƊAYA — FARKON ƘADDARA.**
+
+*Littafi na biyu: JININ RAMUWA.*
+
