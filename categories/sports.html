@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ha"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Rahotannin wasanni 50 daga Najeriya da sauran kasashen Afirka: kwallon kafa, cricket, rugby, kwando, tennis, ninkaya da sauran wasanni.">
+<meta name="theme-color" content="#080d12"><meta property="og:type" content="website"><meta property="og:title" content="AAM Sports | AFRICA AWAKE MEDIA"><meta property="og:description" content="Rahotanni da bayanan wasanni daga Najeriya da faɗin Afirka."><meta property="og:url" content="https://africaawakemedia.github.io/categories/sports.html"><meta name="description" content="Rahotannin wasanni 50 daga Najeriya da sauran kasashen Afirka: kwallon kafa, cricket, rugby, kwando, tennis, ninkaya da sauran wasanni.">
 <meta name="robots" content="index,follow"><link rel="canonical" href="https://africaawakemedia.github.io/categories/sports.html">
 <title>Wasanni daga Afirka | AFRICA AWAKE MEDIA</title>
 <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../chatbot.css">
@@ -73,12 +73,72 @@ body{background:#080d12;color:#eef2f6}
 .footer-brand strong{color:#e8c77f}
 @media(max-width:600px){.sports-hero{min-height:340px;padding:54px 6%}.sports-hero:before{right:-38%;top:-12%}.sports-wrap{padding:28px 4% 54px}.sports-card{min-height:0;padding:19px}.sports-toolbar{align-items:stretch}.sports-toolbar input{max-width:none;width:100%}}
 @media(prefers-reduced-motion:reduce){.sports-card{transition:none}}
-</style></head><body>
+
+/* Executive editorial layer — AAM Sports */
+:root{color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.005em}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:#e7c477;color:#101820;padding:11px 16px;border-radius:8px;font-weight:800}
+.skip-link:focus{top:12px}
+.topline{min-height:30px;display:flex;align-items:center;justify-content:space-between;padding:7px 5%;gap:12px}
+.header{min-height:72px;padding:12px max(5%,calc((100% - 1240px)/2));display:flex;align-items:center;justify-content:space-between;gap:22px;position:sticky;top:0;z-index:50;backdrop-filter:blur(18px)}
+.header .brand:before{width:39px;height:39px;border-radius:50%;font-size:23px;box-shadow:0 0 0 4px rgba(214,173,98,.07),0 0 22px rgba(214,173,98,.12)}
+.header .nav{display:flex;align-items:center;gap:clamp(12px,2.5vw,30px)}
+.header .nav a{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#d3dbe2}
+.header .nav a:hover{color:#e7c477}
+.sports-hero{min-height:410px;display:flex;flex-direction:column;justify-content:center;padding-top:72px;padding-bottom:76px}
+.sports-hero .eyebrow{font-family:ui-sans-serif,system-ui,sans-serif}
+.sports-hero h1{max-width:760px;text-wrap:balance}
+.sports-hero p{max-width:760px}
+.sports-hero p:last-child{margin-top:10px;padding-top:17px;border-top:1px solid rgba(214,173,98,.2);font-size:13px;color:#aeb8c3}
+.sports-hero p:last-child strong{font-size:13px;letter-spacing:.025em}
+.sports-desk{max-width:1240px;margin:0 auto;padding:22px 5% 0}
+.sports-desk-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px 20px;border:1px solid rgba(214,173,98,.24);border-radius:12px;background:linear-gradient(100deg,rgba(24,35,46,.94),rgba(12,19,27,.94));box-shadow:0 12px 28px rgba(0,0,0,.14)}
+.sports-desk-label{display:block;color:#e5c174;font-size:10px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;margin-bottom:5px}
+.sports-desk-copy{color:#c0cbd4;font-size:13px;line-height:1.6}
+.sports-desk-mark{flex:none;color:#d6ad62;font:700 12px Georgia,serif;letter-spacing:.12em;text-align:right}
+.sports-wrap{padding-top:28px}
+.sports-intro-note{font-size:13px}
+.sports-toolbar{margin-top:30px}
+.sports-toolbar h2{letter-spacing:-.025em}
+.sports-toolbar input{min-height:49px}
+.sports-topics{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 22px}
+.sports-topics-label{color:#8f9ba7;font-size:10px;font-weight:900;letter-spacing:.13em;text-transform:uppercase;margin-right:5px}
+.sports-topic{appearance:none;border:1px solid rgba(214,173,98,.25);background:#111923;color:#c8d0d8;border-radius:999px;padding:8px 13px;font:700 11px/1.2 inherit;cursor:pointer;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.sports-topic:hover,.sports-topic:focus-visible{border-color:#d6ad62;color:#f2d28a;outline:none}
+.sports-topic[aria-pressed=true]{background:#d6ad62;color:#101820;border-color:#d6ad62}
+.sports-grid{align-items:stretch}
+.sports-card{overflow:hidden}
+.sports-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(180deg,#d6ad62,transparent 78%);opacity:.65}
+.sports-card-top{gap:10px}
+.sports-card h3{text-wrap:pretty}
+.sports-card a:focus-visible{outline:2px solid #e7c477;outline-offset:4px;border-radius:3px}
+.sports-count{color:#e2bd70}
+.sports-empty{margin-top:18px}
+.footer{padding-top:35px;padding-bottom:35px}
+@media(max-width:640px){
+ .topline{font-size:9px;letter-spacing:.06em}
+ .header{min-height:62px;padding:10px 4%;gap:10px}
+ .header .brand:before{width:32px;height:32px}
+ .header .brand strong{font-size:11px;letter-spacing:.04em}
+ .header .nav{gap:10px}
+ .header .nav a{font-size:9px;letter-spacing:.03em}
+ .sports-hero{min-height:360px;padding-top:54px;padding-bottom:56px}
+ .sports-desk{padding:15px 4% 0}
+ .sports-desk-inner{padding:14px;gap:12px}
+ .sports-desk-mark{font-size:9px}
+ .sports-wrap{padding-top:22px}
+ .sports-topics{gap:7px}
+ .sports-topic{padding:8px 10px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sports-topic{transition:none}}
+</style></head><body><a class="skip-link" href="#sports-news">Tsallaka zuwa rahotanni</a>
 <div class="topline"><span>AFRICA AWAKE MEDIA · HAUSA & ENGLISH</span><span class="top-right">READ · LEARN · DISCOVER</span></div>
 <header class="header"><a class="brand" href="../index.html"><strong>AFRICA AWAKE MEDIA</strong></a><nav class="nav"><a href="../index.html#categories">Babban Shafi</a><a href="#sports-news">Rahotannin Wasanni</a></nav></header>
 <main><section class="sports-hero"><div class="eyebrow">AAM SPORTS  ·  AFRICA & BEYOND</div><h1>Wasanni a Afirka</h1><p>Muhimman rahotannin wasanni daga Najeriya da kasashen Afirka, an tsara su cikin Hausa mai saukin karantawa. An nuna ranar kowane rahoto domin bambance labaran baya da na baya-bayan nan. Daga kwallon kafa zuwa cricket, rugby, kwando, tennis, ninkaya da wasannin nakasassu.</p><p><strong>Rahotannin wasanni da aka tsara cikin salo na musamman</strong> · Kowanne rahoto na da hanyar zuwa majiyar asali domin ƙarin bayani.</p></section>
 <section class="sports-wrap" id="sports-news"><div class="sports-intro-note"><strong>Yadda za ka yi amfani da shafin:</strong> Rubuta sunan kasa, kungiya ko kalma a akwatin bincike domin tace rahotanni. Kowanne rahoto yana da ranar da aka wallafa shi da hanyar zuwa majiyar asali.</div>
 <div class="sports-toolbar"><div><h2>Manyan Rahotannin Wasanni</h2><small id="sportsCount" aria-live="polite">Ana loda rahotanni</small></div><input id="sportsSearch" type="search" aria-label="Nemo rahoton wasanni" placeholder="Nemo kasa, kungiya ko labari..."></div>
+<div class="sports-topics" aria-label="Tace rahotanni bisa nau'in wasa"><span class="sports-topics-label">Nau'in wasa</span><button class="sports-topic" type="button" data-topic="" aria-pressed="true">Duka</button><button class="sports-topic" type="button" data-topic="football" aria-pressed="false">Kwallon kafa</button><button class="sports-topic" type="button" data-topic="basketball" aria-pressed="false">Kwando</button><button class="sports-topic" type="button" data-topic="tennis" aria-pressed="false">Tennis</button><button class="sports-topic" type="button" data-topic="rugby" aria-pressed="false">Rugby</button><button class="sports-topic" type="button" data-topic="cricket" aria-pressed="false">Cricket</button><button class="sports-topic" type="button" data-topic="boxing" aria-pressed="false">Dambe</button></div>
 <div class="sports-grid" id="sportsGrid"><article class="sports-card"><div class="sports-card-top"><span class="sports-country">Senegal</span><time>28 Disamba 2026</time></div><h3>01. Ƙungiyar Rugby ta Senegal ta sanya ranar zaɓen shugabanni</h3><p>Rahoton ya ce an tsara babban taron zaɓen shugabannin hukumar Rugby ta Senegal a Dakar ranar 16 ga Janairu 2027. Zaɓen zai ba mambobin hukumar damar tantance jagorancin da zai tafiyar da shirye-shiryen wasan rugby a ƙasar.</p><a href="https://africanstreetjournal.com/sn/senegal-rugby-federation-sets-election-assembly-for-16-46579d/" target="_blank" rel="noopener">Karanta rahoton asali ↗</a></article>
 <article class="sports-card"><div class="sports-card-top"><span class="sports-country">Afirka ta Kudu</span><time>28 Disamba 2026</time></div><h3>02. Bedingham ya ci 182, Afirka ta Kudu ta samu gagarumin jagoranci kan Ingila</h3><p>David Bedingham ya samu gudun 182 a wasan cricket da aka ruwaito, abin da ya taimaka wa Afirka ta Kudu ta gina babban jagoranci kan Ingila. Wannan irin gudun na iya sauya yanayin wasan gwaji, musamman idan sauran masu buga wasa suka ci gaba da tallafa wa tawagar.</p><a href="https://africanstreetjournal.com/za/bedingham-s-182-gives-south-africa-a-385-run-lead-over-b92d26/" target="_blank" rel="noopener">Karanta rahoton asali ↗</a></article>
 <article class="sports-card"><div class="sports-card-top"><span class="sports-country">Eswatini</span><time>28 Disamba 2026</time></div><h3>03. Dlamini na neman kyautata sakamako a gasannin yawon shakatawa takwas na 2027</h3><p>Dan wasan Dlamini ya bayyana burin inganta sakamakonsa a jerin gasa takwas da ake sa ran zai shiga a 2027. Shirin shiga gasa da dama na bukatar daidaiton atisaye, lafiyar jiki da kwarewar kula da gajiya a duk kakar wasa.</p><a href="https://africanstreetjournal.com/sz/dlamini-targets-improved-results-across-eight-2027-tour-c4db0f/" target="_blank" rel="noopener">Karanta rahoton asali ↗</a></article>
@@ -182,6 +242,6 @@ body{background:#080d12;color:#eef2f6}
 <p><strong>Ka'idar edita:</strong> AFRICA AWAKE MEDIA ta takaita labaran cikin Hausa; ba ta maye gurbin rahoton asali ba. Idan akwai sabani ko karin bayani, a fifita sanarwar hukuma da cikakken rahoton da aka danganta.</p><p><strong>Babbar majiyar jerin:</strong> The African Street Journal. Ana iya samun sauran bayanai ta hanyoyin da aka saka a kowane rahoto.</p></section></main>
 <footer class="footer"><a class="brand footer-brand" href="../index.html"><strong>AFRICA AWAKE MEDIA</strong></a><p>Ku san tarihi · Ku fahimci yau · Ku gina gobe</p><small>© 2026 AFRICA AWAKE MEDIA</small></footer>
 <script>
-(()=>{const q=document.getElementById('sportsSearch');const cards=[...document.querySelectorAll('.sports-card')];const count=document.getElementById('sportsCount');const empty=document.getElementById('sportsEmpty');const update=()=>{const v=q.value.trim().toLocaleLowerCase();let shown=0;cards.forEach(card=>{const match=card.innerText.toLocaleLowerCase().includes(v);card.hidden=!match;if(match)shown++;});count.textContent='Ana nuna '+shown+' daga cikin '+cards.length+' rahotanni';empty.style.display=shown?'none':'block';};q.addEventListener('input',update);update();})();
+(()=>{const q=document.getElementById('sportsSearch');const cards=[...document.querySelectorAll('.sports-card')];const count=document.getElementById('sportsCount');const empty=document.getElementById('sportsEmpty');const topics=[...document.querySelectorAll('.sports-topic')];let active='';const update=()=>{const v=q.value.trim().toLocaleLowerCase();let shown=0;cards.forEach(card=>{const text=card.innerText.toLocaleLowerCase();const matchText=!v||text.includes(v);const matchTopic=!active||text.includes(active);const match=matchText&&matchTopic;card.hidden=!match;if(match)shown++;});count.textContent='Ana nuna '+shown+' daga cikin '+cards.length+' rahotanni';empty.style.display=shown?'none':'block';};q.addEventListener('input',update);topics.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.topic||'';topics.forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));update();}));update();})();
 </script>
 <script src="../chatbot.js" defer></script><script src="../aam-language.js"></script></body></html>
