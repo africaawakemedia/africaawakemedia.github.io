@@ -132,6 +132,15 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-ser
  .sports-topic{padding:8px 10px;font-size:10px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sports-topic{transition:none}}
+/* Final usability and accessibility refinements */
+.sports-topic{font-family:inherit;min-height:36px}
+.sports-topic:focus-visible{outline:2px solid #f0cf86;outline-offset:3px}
+.sports-card[hidden]{display:none!important}
+.sports-grid{content-visibility:auto;contain-intrinsic-size:1px 900px}
+.sports-toolbar{scroll-margin-top:100px}
+.sports-intro-note strong{color:#f0cf86}
+@media(max-width:640px){.sports-topics{padding-bottom:5px}.sports-topics-label{width:100%;margin-bottom:2px}.sports-topic{min-height:38px}.sports-desk-inner{align-items:flex-start}.sports-desk-copy{font-size:12px}}
+
 </style></head><body><a class="skip-link" href="#sports-news">Tsallaka zuwa rahotanni</a>
 <div class="topline"><span>AFRICA AWAKE MEDIA · HAUSA & ENGLISH</span><span class="top-right">READ · LEARN · DISCOVER</span></div>
 <header class="header"><a class="brand" href="../index.html"><strong>AFRICA AWAKE MEDIA</strong></a><nav class="nav"><a href="../index.html#categories">Babban Shafi</a><a href="#sports-news">Rahotannin Wasanni</a></nav></header>
@@ -243,6 +252,6 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-ser
 <p><strong>Ka'idar edita:</strong> AFRICA AWAKE MEDIA ta takaita labaran cikin Hausa; ba ta maye gurbin rahoton asali ba. Idan akwai sabani ko karin bayani, a fifita sanarwar hukuma da cikakken rahoton da aka danganta.</p><p><strong>Babbar majiyar jerin:</strong> The African Street Journal. Ana iya samun sauran bayanai ta hanyoyin da aka saka a kowane rahoto.</p></section></main>
 <footer class="footer"><a class="brand footer-brand" href="../index.html"><strong>AFRICA AWAKE MEDIA</strong></a><p>Ku san tarihi · Ku fahimci yau · Ku gina gobe</p><small>© 2026 AFRICA AWAKE MEDIA</small></footer>
 <script>
-(()=>{const q=document.getElementById('sportsSearch');const cards=[...document.querySelectorAll('.sports-card')];const count=document.getElementById('sportsCount');const empty=document.getElementById('sportsEmpty');const topics=[...document.querySelectorAll('.sports-topic')];let active='';const update=()=>{const v=q.value.trim().toLocaleLowerCase();let shown=0;cards.forEach(card=>{const text=card.innerText.toLocaleLowerCase();const matchText=!v||text.includes(v);const matchTopic=!active||text.includes(active);const match=matchText&&matchTopic;card.hidden=!match;if(match)shown++;});count.textContent='Ana nuna '+shown+' daga cikin '+cards.length+' rahotanni';empty.style.display=shown?'none':'block';};q.addEventListener('input',update);topics.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.topic||'';topics.forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));update();}));update();})();
+(()=>{const q=document.getElementById('sportsSearch');const cards=[...document.querySelectorAll('.sports-card')];const count=document.getElementById('sportsCount');const empty=document.getElementById('sportsEmpty');const topics=[...document.querySelectorAll('.sports-topic')];let active='';const aliases={football:['football','kwallon kafa','super eagles','npfl','premier league','afcon','kwallon'],basketball:['basketball','kwando','nba'],tennis:['tennis','tenis'],rugby:['rugby'],cricket:['cricket'],boxing:['boxing','damben','dambe']};const normal=s=>s.toLocaleLowerCase('ha').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();const update=()=>{const v=normal(q.value);let shown=0;cards.forEach(card=>{const text=normal(card.innerText);const matchText=!v||text.includes(v);const terms=active?(aliases[active]||[active]):[];const matchTopic=!active||terms.some(term=>text.includes(normal(term)));const match=matchText&&matchTopic;card.hidden=!match;if(match)shown++;});count.textContent='Ana nuna '+shown+' daga cikin '+cards.length+' rahotanni';empty.style.display=shown?'none':'block';};q.addEventListener('input',update);topics.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.topic||'';topics.forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));update();}));update();})();
 </script>
 <script src="../chatbot.js" defer></script><script src="../aam-language.js"></script></body></html>
