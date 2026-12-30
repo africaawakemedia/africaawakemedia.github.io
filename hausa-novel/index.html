@@ -3,44 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Littattafan Hausa na AFRICA AWAKE MEDIA — karanta labarai da litattafan Hausa.">
-<title>Hausa Novel | AFRICA AWAKE MEDIA</title>
+<meta name="description" content="AFRICA AWAKE MEDIA Novels — discover African and world fiction, Hausa literature, romance, drama, mystery, history and inspiring stories.">
+<meta name="theme-color" content="#090909">
+<title>Novels & Literature | AFRICA AWAKE MEDIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
 <style>
-.novel-home{max-width:900px;margin:42px auto;padding:0 20px 64px}
-.eyebrow{color:#b88935;font-weight:800;letter-spacing:.12em}
-.book{padding:22px;margin:18px 0;border:1px solid rgba(184,137,53,.4);border-radius:16px;background:rgba(255,255,255,.025)}
-.book a{color:#d7b46a;font-weight:800}
-.book h2{margin:8px 0}
+.novel-page{max-width:1120px;margin:auto;padding:42px 22px 76px}
+.novel-hero{position:relative;overflow:hidden;padding:clamp(28px,6vw,64px);border:1px solid rgba(184,137,53,.35);border-radius:24px;background:radial-gradient(circle at 90% 10%,rgba(184,137,53,.2),transparent 35%),linear-gradient(135deg,#171717,#090909)}
+.novel-kicker,.genre-number{color:#d7b46a;font-size:.76rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.novel-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.3rem,6vw,4.7rem);line-height:1.06;margin:16px 0}
+.novel-hero h1 em{color:#d7b46a;font-style:normal}
+.novel-hero p{max-width:720px;line-height:1.8;color:#ddd}
+.novel-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.novel-actions a,.genre-card,.book-card a{transition:transform .2s ease,border-color .2s ease}
+.novel-actions a{display:inline-block;padding:12px 18px;border-radius:30px;text-decoration:none;font-weight:800}
+.action-gold{background:#c69a48;color:#111}.action-outline{border:1px solid rgba(215,180,106,.55);color:#f5e8ca}
+.novel-section{margin:48px 0}
+.novel-section h2{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:8px}
+.section-lead{color:#bbb;line-height:1.7;max-width:760px}
+.genre-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:22px}
+.genre-card{display:block;padding:20px;border:1px solid rgba(184,137,53,.3);border-radius:16px;background:rgba(255,255,255,.035);color:inherit;text-decoration:none}
+.genre-card:hover,.book-card:hover{transform:translateY(-3px);border-color:#c69a48}
+.genre-card strong{display:block;margin:10px 0 6px;font-size:1.05rem}
+.genre-card small{color:#bbb;line-height:1.6}
+.book-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.book-card{padding:24px;border:1px solid rgba(184,137,53,.35);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}
+.book-card h3{font-family:'Playfair Display',serif;font-size:1.45rem;margin:10px 0}
+.book-card p{color:#c8c8c8;line-height:1.7}
+.book-card a{display:inline-block;margin-top:10px;color:#e0bd73;font-weight:800;text-decoration:none}
+.book-card a:hover{text-decoration:underline}
+.editorial-note{padding:18px 20px;border-left:3px solid #c69a48;background:rgba(255,255,255,.035);color:#ccc;line-height:1.7}
+@media(max-width:600px){.novel-page{padding:24px 16px 56px}.novel-hero{border-radius:18px}}
 </style>
 </head>
 <body>
-<header class="header"><a class="brand" href="../index.html"><span class="brand-mark">✊🏿</span><span><strong>AFRICA AWAKE</strong><small>MEDIA</small></span></a><nav class="nav"><a href="../index.html">Home</a><a href="../categories/hausa-novel.html">Hausa Novel</a></nav></header>
-<main class="novel-home">
-<div class="eyebrow">AFRICA AWAKE MEDIA · LITERATURE</div>
-<h1>Littattafan Hausa</h1>
-<p>Maraba da zuwa sashen littattafan Hausa. Za ka iya zaɓar littafi ka karanta babuka daga nan.</p>
-<section class="book">
-<div class="eyebrow">JERIN INUWAR SOYAYYA · BOOK 1</div>
-<h2>FARKON ƘADDARA</h2>
-<p>Littafi na farko na INUWAR SOYAYYA — labarin soyayya, cin amana da wani tsohon sirri tsakanin iyalai biyu.</p>
-<a href="inuwar-soyayya/book-1/">Buɗe Book 1 →</a>
+<div class="topline"><span>AFRICA AWAKE MEDIA · LITERATURE</span><span class="top-right">READ · IMAGINE · DISCOVER</span></div>
+<header class="header">
+<a class="brand" href="../index.html"><span class="brand-mark">✊🏿</span><span><strong>AFRICA AWAKE</strong><small>MEDIA</small></span></a>
+<nav class="nav"><a href="../index.html">Babban Shafi / Home</a><a href="#genres">Genres</a><a href="#books">Littattafai / Books</a></nav>
+</header>
+<main class="novel-page">
+<section class="novel-hero">
+<div class="novel-kicker">THE AFRICA AWAKE MEDIA BOOKSHELF</div>
+<h1>Labarai masu rai.<br><em>Duniyoyi marasa iyaka.</em></h1>
+<p>Barka da zuwa sashen novels na AFRICA AWAKE MEDIA. A nan za ka gano labaran soyayya, rayuwa, tarihi, al'adu, sirri da kasada — da farko a Hausa, tare da damar fadada zuwa sauran harsuna da muryoyin Afirka.</p>
+<p>Welcome to our literature collection: stories that entertain, challenge ideas, preserve culture and bring readers closer to different lives and experiences.</p>
+<div class="novel-actions"><a class="action-gold" href="#books">Fara Karatu / Start Reading</a><a class="action-outline" href="#genres">Duba Nau'o'in Labarai</a></div>
 </section>
-<section class="book">
-<div class="eyebrow">JERIN INUWAR SOYAYYA · BOOK 2</div>
-<h2>JININ RAMUWA</h2>
-<p>Littafi na biyu na jerin INUWAR SOYAYYA.</p>
-<a href="inuwar-soyayya/book-2/">Buɗe Book 2 →</a>
+<section class="novel-section" id="genres">
+<div class="novel-kicker">EXPLORE BY GENRE</div>
+<h2>Zaɓi irin labarin da kake so</h2>
+<p class="section-lead">An tsara nau'o'in labarai domin kowane mai karatu ya samu abin da yake so. Za a rika ƙara littattafai da sabbin nau'o'i yayin da tarin ya bunƙasa.</p>
+<div class="genre-grid">
+<a class="genre-card" href="#books"><span class="genre-number">01 · ROMANCE</span><strong>Soyayya / Romance</strong><small>Ƙauna, aure, dangantaka, zaɓi da ƙalubalen zuciya.</small></a>
+<a class="genre-card" href="#books"><span class="genre-number">02 · DRAMA</span><strong>Rayuwa / Drama</strong><small>Iyali, zamantakewa, rikice-rikice da darussan rayuwa.</small></a>
+<a class="genre-card" href="#books"><span class="genre-number">03 · MYSTERY</span><strong>Sirri da Bincike</strong><small>Asirai, tambayoyi, abubuwan mamaki da juyin labari.</small></a>
+<a class="genre-card" href="#books"><span class="genre-number">04 · HISTORY</span><strong>Tarihi / Historical Fiction</strong><small>Labarai da suka ginu kan zamani, al'adu da abubuwan tarihi.</small></a>
+<a class="genre-card" href="#books"><span class="genre-number">05 · ADVENTURE</span><strong>Kasada / Adventure</strong><small>Tafiya, jarumta, gwagwarmaya da gano sabbin duniyoyi.</small></a>
+<a class="genre-card" href="#books"><span class="genre-number">06 · SHORT FICTION</span><strong>Gajerun Labarai</strong><small>Labarai masu ma'ana da za a iya karantawa cikin ɗan lokaci.</small></a>
+</div>
 </section>
-<section class="book">
-<div class="eyebrow">JERIN INUWAR SOYAYYA · BOOK 3</div>
-<h2>ƘARSHE KO FARKON SABUWA?</h2>
-<p>Littafi na uku na jerin INUWAR SOYAYYA.</p>
-<a href="inuwar-soyayya/book-3/">Buɗe Book 3 →</a>
+<section class="novel-section" id="books">
+<div class="novel-kicker">FEATURED SERIES</div>
+<h2>Littattafan da za ka iya farawa da su</h2>
+<p class="section-lead">Fara da jerin INUWAR SOYAYYA, wani labari mai ɗauke da soyayya, ƙiyayya, cin amana, sirrin iyali da ramuwar gayya.</p>
+<div class="book-list">
+<article class="book-card"><div class="genre-number">INUWAR SOYAYYA · BOOK 1</div><h3>FARKON ƘADDARA</h3><p>Littafi na farko: farkon alaƙa, zaɓuɓɓukan da suka sauya rayuwa da sirrin da ya fara bayyana.</p><a href="inuwar-soyayya/book-1/">Karanta Book 1 →</a></article>
+<article class="book-card"><div class="genre-number">INUWAR SOYAYYA · BOOK 2</div><h3>JININ RAMUWA</h3><p>Littafi na biyu na jerin, inda sakamakon abubuwan da suka gabata ke ƙara tsananta rikicin.</p><a href="inuwar-soyayya/book-2/">Karanta Book 2 →</a></article>
+<article class="book-card"><div class="genre-number">INUWAR SOYAYYA · BOOK 3</div><h3>ƘARSHE KO FARKON SABUWA?</h3><p>Littafi na uku na jerin, wanda zai kai labarin ga sabon mataki da ƙarshe mai ma'ana.</p><a href="inuwar-soyayya/book-3/">Karanta Book 3 →</a></article>
+</div>
 </section>
-
-<p><a href="../categories/hausa-novel.html">← Komawa shafin sassa</a></p>
+<p class="editorial-note">Manufarmu ita ce girmama marubuta da masu karatu: a bayyana marubuci, a kula da ingancin rubutu, a guji nuna labarin da bai kammala ba a matsayin cikakke, kuma a mutunta haƙƙin mallakar kowane aiki.</p>
+<p style="margin-top:28px"><a href="../index.html#categories" style="color:#d7b46a;font-weight:800;text-decoration:none">← Komawa babban shafin AFRICA AWAKE MEDIA</a></p>
 </main>
-<footer class="footer"><p>AFRICA AWAKE MEDIA</p><small>© 2026 · MR-ROCKY</small></footer>
+<footer class="footer"><a class="brand footer-brand" href="../index.html"><span class="brand-mark">✊🏿</span><span><strong>AFRICA AWAKE</strong><small>MEDIA</small></span></a><p>Read · Imagine · Discover</p><small>© 2026 AFRICA AWAKE MEDIA. All rights reserved.</small></footer>
 </body>
 </html>
