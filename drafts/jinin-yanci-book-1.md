@@ -850,3 +850,782 @@ Amma a cikin ƙananan ofishin MURYAR JAMA’A, an fara buɗe wata ƙofa da aka d
 - An nuna umarnin Marshal Komba na bin doka da bincike, ba tare da tabbatar da cewa shi ne mai laifi ba.
 - An ƙara hujjojin makarantar Madina ta Gabas ta hanyar wasiƙu da hotuna a cikin labarin.
 - An kiyaye cewa tuhuma ba hujjar laifi ba ce; dole ne a tabbatar da takardu da shaidu.
+
+## BABI NA BIYAR: SUNAN DA AKA GOGE
+
+Washegari da safe, Zayyan ya iso ofishin MURYAR JAMA’A kafin kowa. Ya ajiye jakarsa, ya kunna kwamfutar da ke kan teburinsa, sannan ya sake duba wasiƙar da aka bari a ƙarƙashin ƙofa. Kalaman da ke cikinta sun fi masa nauyi fiye da yadda ya zata. Idan Dokta Sefu N’Dala ya ɓace ne bayan ya ƙi amincewa da sauye-sauyen kuɗi, to akwai yiwuwar wani ɓangare na tarihin K-17 da aka share da gangan.
+
+Ya buɗe kundin bayanan jaridar da aka adana tun shekaru goma sha biyar da suka gabata. Ya rubuta sunan Sefu N’Dala a wurin bincike. Da farko babu komai. Sai ya canza rubutun zuwa “S. N’Dala”, sannan ya samu wata gajeriyar sanarwa a cikin tsohon rahoton kasuwanci.
+
+Sanarwar ta ce wani babban jami’in kwamitin raya karkara ya yi murabus saboda “dalilan iyali”. Ba a ambaci sunansa cikakke ba. Amma a ƙarƙashin sanarwar akwai hoton taron da aka yi a shekarar da aka fara K-17. A bayan hoton an rubuta sunan Sefu.
+
+Zayyan ya kira Idris.
+
+“Na samu wani tsohon rahoto.”
+
+Idris ya shigo da littafin bayanai a hannunsa. “Na yi ta duba ma’ajiyar gwamnati. Akwai gibi a bayanan kwamitin.”
+
+“Gibi?”
+
+“An cire wasu shafuka daga kundin rahoton shekara. Ba wai kawai sunan Sefu ya ɓace ba. An kuma cire bayanan taron da aka yi kafin a amince da kuɗin farko.”
+
+Zayyan ya nuna masa hoton.
+
+“Wannan shi ne mutumin.”
+
+Idris ya kalli hoton, sannan ya girgiza kai. “Dole ne mu nemo wanda ya san shi.”
+
+“Na fara tunanin Hajiya Lami za ta iya taimaka mana.”
+
+A wannan rana, Nayara ta sake komawa wajen Hajiya Lami. Tsohuwar ta saurari labarin da Nayara ta kawo, sannan ta buɗe wani littafi da ta ajiye a cikin akwatin takardunta.
+
+“Na yi aiki da Dokta Sefu,” ta ce. “Ba mutum ne mai son hayaniya ba. Yana da tsauri wajen duba lissafi. Idan adadi bai dace ba, ba ya sanya hannu.”
+
+“Shin ya taɓa gaya miki abin da ya gano?”
+
+“Ya ce akwai wani asusu da ba ya cikin kasafin shirin. An buɗe shi ne domin a biya wasu ‘kuɗaɗen gaggawa’. Amma babu cikakken bayani kan dalilin biyan kuɗin.”
+
+“Wa ya amince da shi?”
+
+Hajiya Lami ta nuna wata takarda. “Akwai sa hannun mutane uku. Na farko daga ma’aikatar kuɗi. Na biyu daga kwamitin shirin. Na uku kuma daga ofishin da ke kula da harkokin musamman na fadar shugaban ƙasa.”
+
+Nayara ta karanta sunayen. Sunan mahaifinta bai bayyana a matsayin mai amincewa da asusun ba, amma kamfaninsa ya bayyana a matsayin mai karɓar wani kaso na kuɗin.
+
+“Wannan yana nufin mahaifina yana da hannu?”
+
+“Yana nufin kamfaninsa ya shiga cikin tsarin biyan kuɗi. Ba mu san ko ya san inda kuɗin suka ƙare ba. Kada ki rikita alaƙar kasuwanci da tabbatar da laifi.”
+
+Nayara ta ɗaga kai. “Amma me ya sa ya ƙi amsa min?”
+
+“Tsoro yana sa mutane su yi shiru. Wani lokaci suna tsoron rasa dukiyarsu. Wani lokaci suna tsoron abin da zai faru da iyalinsu. Wani lokaci kuma suna tsoron a gano abin da suka yi.”
+
+A lokacin da Nayara ta koma gida, ta tarar da mahaifinta yana jiran ta a falo. Kamal bai yi ihu ba. Ya nuna mata kujera.
+
+“Na ji kina zuwa wajen tsoffin ma’aikatan kamfani,” ya ce.
+
+Nayara ta zauna. “Eh.”
+
+“Me kike nema?”
+
+“Gaskiya.”
+
+Kamal ya ɗan yi murmushi mai cike da gajiya. “Gaskiya ba ta da sauƙi kamar yadda kike tunani.”
+
+“Na san ba ta da sauƙi. Amma shiru ba zai sa matsalar ta ɓace ba.”
+
+Kamal ya kalli hannayensa. “A lokacin da aka fara shirin K-17, an gabatar da shi a matsayin hanyar kawo ruwa ga ƙauyuka da dama. Kamfaninmu ya shiga ne domin samar da kayan aiki da kula da wasu kwangiloli. A farkon lokaci, komai ya yi kama da sahihi.”
+
+“Daga baya fa?”
+
+“An fara sauya umarni. Wasu kuɗaɗe suka koma wani sashe. Na tambayi dalili, aka ce batun gudanarwa ne. Na nemi a rubuta min cikakken bayani, amma ba a kawo ba.”
+
+“Ka ci gaba da aiki?”
+
+Kamal ya yi shiru.
+
+Nayara ta ji kamar zuciyarta ta faɗi. “Baba, ka ci gaba da aiki alhali ba ka da tabbacin inda kuɗin suke zuwa?”
+
+“Na yi tunanin zan iya gyara lamarin daga ciki.”
+
+“Shin ka gyara?”
+
+“Ban samu damar yin hakan ba.”
+
+“Ko kuwa ka ji tsoron rasa kamfanin?”
+
+Kamal ya kalli 'yarsa. “Dukansu suna iya zama gaskiya.”
+
+Nayara ta kasa magana na ɗan lokaci. Ta yi tsammanin zai musanta komai. Amma wannan amsar ta nuna mata cewa labarin ya fi sauƙi a takarda fiye da yadda yake a cikin iyali.
+
+“Me ya sa ba ka gaya min ba?”
+
+“Saboda ina son ki zauna nesa da wannan rikici.”
+
+“Amma rikicin ya riga ya shigo gidanmu.”
+
+Kamal ya sunkuyar da kai. “Na san haka.”
+
+A ofishin jarida, Zayyan ya samu saƙo daga wata tsohuwar adireshin imel. Saƙon ya ƙunshi fayil ɗin murya. Ya saurara tare da Idris.
+
+Muryar namiji ce, mai rauni amma a bayyane.
+
+“Sun ce in sanya hannu. Na ƙi. Kuɗin ba su dace da ayyukan da aka amince da su ba. Idan na sanya hannu, zan zama ɓangare na abin da ba zan iya karewa ba. Na rubuta rahoto, na aika kwafi biyu. Idan wani ya karanta wannan, ku sani cewa ba dukkanmu muka amince da abin da aka yi ba.”
+
+Muryar ta tsaya. Daga baya aka ji wani motsi, sannan saƙon ya ƙare.
+
+Zayyan ya sake saurara.
+
+“Wannan na iya zama Sefu,” Idris ya ce.
+
+“Ba za mu iya tabbatarwa daga murya kaɗai ba.”
+
+“Amma yana ba mu hanyar bincike.”
+
+A ƙarshen fayil ɗin akwai sunan wani tsohon ma'aikaci da aka ambata a matsayin wanda ya karɓi kwafin rahoton: **Amina Dalo**.
+
+Zayyan ya fara bincika sunan. Ya gano cewa Amina ta yi ritaya daga ma'aikatar kuɗi, tana zaune a wani gari mai nisan tafiya daga Madina.
+
+“Za mu je mu gan ta,” ya ce.
+
+Idris ya girgiza kai. “Da farko mu tabbatar da cewa saƙon ba tarko ba ne.”
+
+Zayyan ya amince. Sun tura fayil ɗin ga wani ƙwararren mai binciken sauti da suka amince da shi, domin ya duba ko an yi masa gyara. Sun kuma nemi bayanan tsohon ma'aikacin ta hanyoyin da suka dace.
+
+Da yamma, Mubarak ya kira Zayyan.
+
+“Ka samu saƙon murya?” ya tambaya ba tare da gaisuwa ba.
+
+Zayyan ya yi shiru. “Ta yaya ka san saƙon?”
+
+Mubarak ya yi ajiyar zuciya. “Saboda na san Amina Dalo.”
+
+“Me ya sa ba ka gaya min ba?”
+
+“Ba duk abin da mutum ya sani yake iya faɗa nan take ba.”
+
+“Ka san ina neman gaskiya. Me ya sa kake ci gaba da ɓoye min bayanai?”
+
+“Saboda wasu bayanai za su iya jefa mutane cikin haɗari.”
+
+“Ka taimake ni in fahimci abin da ke faruwa, Mubarak.”
+
+Muryar Mubarak ta yi sanyi. “Idan kana son ganin Amina, kada ka je tare da mutane da yawa. Kuma kada ka ambaci sunana.”
+
+“Me ya sa?”
+
+“Saboda ba na son a gane cewa na taimaka maka.”
+
+Kiran ya katse.
+
+Zayyan ya zauna yana kallon wayarsa. Abokinsa yana taimaka masa, amma yana yin hakan ne a ɓoye. Wannan ya ƙara masa tambayoyi fiye da amsoshi.
+
+A daren, Nayara ta shiga ɗakinta ta buɗe littafin da Hajiya Lami ta ba ta. A cikin shafukan akwai kwafin wasiƙar da Dokta Sefu ya aika wa kwamitin shirin. Wasiƙar ta nuna cewa ya nemi a dakatar da biyan kuɗin har sai an tabbatar da ainihin wuraren ayyukan.
+
+A ƙasan wasiƙar akwai rubutun hannu:
+
+*Idan aka ci gaba da biyan kuɗi ba tare da bincike ba, za a rasa damar dawo da su.*
+
+Nayara ta ɗauki hoton wasiƙar. Ta san cewa yanzu tana da hujjar cewa an taɓa yin gargaɗi a hukumance. Amma ba ta san inda asalin wasiƙar yake ba.
+
+Ta ji ƙarar ƙofa. Mahaifinta ne.
+
+“Na san kina da takardu,” Kamal ya ce.
+
+Nayara ta rufe littafin. “Ina da kwafi.”
+
+“Ki ba ni su.”
+
+“Me za ka yi da su?”
+
+“Ina son in tabbatar ba a yi musu canji ba.”
+
+“Za mu iya duba su tare da ƙwararru.”
+
+Kamal ya yi shiru. “Nayara, akwai wani abu da ya kamata ki sani. A lokacin da na tambayi dalilin sauya kuɗin, wani mutum daga fadar ya zo ofishina. Ya ce idan na ci gaba da tambaya, kamfanin zai rasa dukkan kwangilolinsa.”
+
+“Wane mutum?”
+
+“Ban san sunansa na gaskiya ba. Kowa yana kiransa da suna **Malam K.A.**”
+
+Nayara ta ji sunan ya makale a kunnenta.
+
+“Ka taɓa ganin sa?”
+
+“Sau biyu kawai. Amma ya san abubuwa da yawa game da iyalina.”
+
+Kamal ya kalli 'yarsa.
+
+“Ki yi hankali. Wannan ba batun kuɗi kaɗai ba ne. Akwai mutanen da suka gina rayuwarsu a kan wannan tsari.”
+
+Nayara ta amsa a hankali, “To dole ne a gano yadda aka gina shi.”
+
+Kamal ya fita ba tare da ya ƙara magana ba.
+
+A waje, iska ta fara kadawa, gajimare suka mamaye sararin Madina. A cikin birnin, mutane suna shirin kallon jawabin shugaban ƙasa. Amma a cikin wasu fayiloli da aka ɓoye, tsohon rahoton Dokta Sefu yana jiran a sake karanta shi.
+
+Zayyan ya rufe kwamfutarsa, ya ajiye takardun a cikin jakarsa. Ya san cewa tafiya ta gaba za ta kai shi ga Amina Dalo. Amma kafin ya fita, wani sabon saƙo ya bayyana a wayarsa:
+
+*Ba kai kaɗai ne kake neman Amina ba.*
+
+A ƙarƙashin saƙon akwai hoton ƙofar gidan tsohuwar ma'aikaciyar.
+
+Zayyan ya miƙe tsaye. Ya kira Idris.
+
+“Ka dakatar da duk wani shiri na tafiya. Wani ya riga ya isa wurin Amina.”
+
+A ɗayan ƙarshen waya, Idris ya yi shiru na ɗan lokaci.
+
+“Zayyan, ka duba saƙon da na aiko maka. Na gano cewa Amina ta bar gidanta tun jiya.”
+
+“Ta tafi ina?”
+
+“Ba mu sani ba. Amma ta bar wasiƙa a hannun maƙwabcinta.”
+
+“Me wasiƙar ta ƙunsa?”
+
+Idris ya amsa da murya mai nauyi:
+
+“Ta ce idan wani ya tambayi K-17, a gaya masa cewa ainihin kwafin rahoton yana hannun mutumin da ya fi kowa tsoron gaskiya.”
+
+Zayyan ya kalli allon wayarsa. Ya san cewa wannan mutumin na iya zama ɗaya daga cikin manyan mutanen da suka bayyana a takardun.
+
+Amma bai san ko Kamal Veyra ne, Mubarak Tamba, ko wani da bai taɓa gani ba.
+
+Sirrin ya sake zurfafa.
+
+---
+
+### Binciken ci gaba
+- An bayyana cewa Kamal ya san an sauya wasu umarnin biyan kuɗi, amma ba a tabbatar da cikakken rawar da ya taka ba.
+- An gabatar da Amina Dalo a matsayin shaidar da za ta iya tabbatar da tarihin K-17.
+- An bayyana sunan Malam K.A. a matsayin wani mutum mai tasiri da ba a san cikakken matsayinsa ba.
+- An ƙara rikicin zuciyar Nayara tsakanin biyayya ga mahaifi da neman adalci.
+- An bar asalin kwafin rahoton Sefu a matsayin babban sirrin da zai jagoranci babi na gaba.
+
+## BABI NA SHIDA: ƘAUNAR DA KE CIKIN HADARI
+
+Zayyan bai yi barci sosai ba a daren. Ya kwana yana tunanin wasiƙar Amina Dalo da kuma saƙon da ya nuna cewa wani yana bin diddigin duk wanda ya kusanci K-17. A safiyar ranar, ya je ofishin jarida da wuri. Idris ya riga ya zo, yana duba bayanan tafiyar Amina.
+
+“Na samu adireshin wani dangi nata a garin Lengo,” Idris ya ce. “Amma ba mu san ko tana can ba.”
+
+“Ba za mu tura wani ya je ba sai mun tabbatar da lafiyarta.”
+
+“Na yarda. Amma muna bukatar mu nemo ta kafin waɗanda suke neman ta.”
+
+Zayyan ya zauna. “Ka taɓa tunanin cewa wani daga cikinmu yana ba su bayanai?”
+
+Idris ya ɗaga kai. “Kana zargin ni ne?”
+
+“Ba kai kaɗai ba. Ina nufin duk wanda ya san abin da muke yi.”
+
+Idris ya yi murmushi marar daɗi. “Idan ba mu amince da juna ba, wannan bincike zai rushe tun kafin mu kai ga gaskiya.”
+
+“Ba wai ban yarda da kai ba ne. Ina so mu yi taka-tsantsan.”
+
+A lokacin, ƙofar ofishin ta buɗe. Wata mata ce ta shigo, sanye da doguwar riga mai launin shuɗi, tana riƙe da jakar takardu.
+
+“Shin Zayyan Kora yana nan?” ta tambaya.
+
+Zayyan ya miƙe. “Ni ne.”
+
+“Sunana Farida. Ni ce ƙaramar 'yar'uwar Amina Dalo.”
+
+Idris ya nuna mata kujera.
+
+“Kin san inda take?”
+
+Farida ta girgiza kai. “Ta bar gidanta ba tare da ta gaya mana inda za ta ba. Amma ta bar min wannan.”
+
+Ta zaro ƙaramin ambulan daga jakarta, ta miƙa wa Zayyan.
+
+A ciki akwai wata takarda mai gajeren rubutu:
+
+*Idan na kasa dawowa, ku nemo littafin da ke ɗauke da sunayen masu amincewa da asusun K-17. Kada ku yarda da kwafin da aka riga aka buga. Akwai bambanci tsakanin kwafin farko da wanda aka aika wa gwamnati.*
+
+Zayyan ya karanta rubutun sau biyu.
+
+“Kin san inda littafin yake?”
+
+Farida ta girgiza kai. “Amina ba ta gaya min ba. Amma ta ce akwai mutum ɗaya da ta amince da shi.”
+
+“Wane ne?”
+
+“Wani tsohon ma'aikacin gidan adana takardu. Sunansa Haruna Sadiq.”
+
+Idris ya rubuta sunan.
+
+Farida ta ƙara da cewa, “Ta kuma ce idan kun haɗu da ita, kada ku tambaye ta komai a waya. Ta ce akwai abubuwan da ake iya saurara.”
+
+Zayyan ya gode mata, ya tabbatar mata cewa ba za su buga sunanta ko bayananta ba sai da izininta. Bayan ta tafi, Idris ya kalli takardar.
+
+“Yanzu muna da sabon mutum.”
+
+“Eh. Amma muna da ƙarin abin da za mu kiyaye.”
+
+A lokacin da Zayyan yake nazarin takardar, wayarsa ta yi ƙara. Saƙo ne daga Nayara.
+
+*Ina bukatar in gan ka. Akwai abin da na gano game da K-17. Kada ka zo da kowa.*
+
+Zayyan ya yi mamaki. Ya san Nayara tun daga taron jama'a da suka haɗu a watannin baya. A wancan lokacin sun yi ɗan gajeren tattaunawa kan matsalar makarantu da asibitoci. Amma tun bayan fara binciken, bai yi tsammanin za ta tuntube shi ba.
+
+Ya amsa:
+
+*Ina zan same ki?*
+
+Ta tura masa adireshin wani ƙaramin gidan shayi kusa da lambun birni.
+
+Idris ya lura da sauyin yanayinsa.
+
+“Me ya faru?”
+
+“Wata majiya ce ta kira ni.”
+
+“Wace majiya?”
+
+“Wadda za ta iya sanin wani ɓangare na K-17.”
+
+Idris ya yi masa kallon shakku, amma bai matsa ba.
+
+Da Zayyan ya isa gidan shayin, Nayara tana zaune a teburin da ke kusa da taga. Ta sa mayafi mai launin toka, ta ɗora tabarau a fuska, kamar tana son kada a gane ta.
+
+“Na gode da ka zo,” ta ce.
+
+“Me ya faru?”
+
+Nayara ta buɗe jakarta ta zaro kwafin wasiƙar Dokta Sefu.
+
+“Na samu wannan daga tsohuwar ma'aikaciyar kamfaninmu. Ta nuna cewa an yi gargaɗi kafin a ci gaba da biyan kuɗin.”
+
+Zayyan ya karɓi takardar. Ya karanta ta a hankali.
+
+“Wannan abu ne mai muhimmanci. Amma muna bukatar mu tabbatar da asalin takardar.”
+
+“Na sani. Shi ya sa na zo gare ka.”
+
+“Me ya sa ba ki je wajen hukuma ba?”
+
+Nayara ta kalli kofin shayinta.
+
+“Saboda ban san ko zan iya amincewa da duk wanda ke cikin tsarin ba. Kuma saboda sunan kamfanin mahaifina yana cikin takardun.”
+
+Zayyan ya ɗaga kai. “Kamal Veyra mahaifinki ne?”
+
+Ta gyada kai.
+
+Zayyan ya yi shiru. Ya fahimci dalilin da ya sa ta yi taka-tsantsan.
+
+“Ba na son ka ɗauka cewa mahaifina ba shi da laifi,” Nayara ta ce. “Amma ba na son in kare shi idan ya yi kuskure.”
+
+“Wannan shi ne abin da ya kamata. Mu bi hujjoji, ba dangantaka ba.”
+
+Nayara ta yi murmushi kaɗan. “Kana magana kamar mutum da bai taɓa jin tsoron rasa wanda yake so ba.”
+
+Zayyan ya kalli ta. “Na taɓa rasa abubuwa da yawa saboda neman gaskiya.”
+
+“Ka taɓa rasa mutum?”
+
+Ya yi shiru na ɗan lokaci.
+
+“Na rasa mahaifina tun ina ƙarami. Ba saboda siyasa ba. Amma rashin sa ya koya min cewa lokaci ba ya jiran mutum. Idan kana da abin da ya kamata ka faɗa, kada ka jinkirta har sai ya makara.”
+
+Nayara ta sunkuyar da kai. “Na yi nadamar wasu kalmomin da na faɗa wa mahaifina.”
+
+“Har yanzu kina iya gyara dangantakarku. Amma ba sai kin yi shiru game da abin da bai dace ba.”
+
+Ta ɗaga kai ta kalle shi. “Kana ganin mutum zai iya ƙaunar iyalinsa kuma ya ƙi abin da suka aikata?”
+
+“Zai iya. Wani lokaci ƙauna ta gaskiya ita ce ka hana wanda kake so ci gaba da kuskure.”
+
+A lokacin, aka kawo musu shayi. Sun yi shiru na ɗan lokaci. A wajen taga, yara suna gudu a cikin lambun, wasu ma'aurata suna tafiya a hankali. Rayuwa tana ci gaba da tafiya, ko da kuwa a wani ɓangare na birnin ana ƙoƙarin ɓoye manyan laifuffuka.
+
+Nayara ta ce, “Akwai wani abu kuma. Mahaifina ya ambaci wani mutum da ake kira Malam K.A. Ya ce ya zo ofishinsa a lokacin da ya tambayi dalilin sauya kuɗin.”
+
+Zayyan ya ajiye kofinsa.
+
+“Malam K.A.?”
+
+“Eh. Ban san cikakken sunansa ba.”
+
+Zayyan ya nuna mata saƙon da aka aiko masa kan mutumin.
+
+“Na taɓa ganin wannan suna a cikin bayanan da aka ɓoye.”
+
+Nayara ta kalli saƙon. “To muna da dalili na haɗa bayananmu.”
+
+“Amma dole ne mu yi hankali. Idan muka yi aiki tare, za a iya zargin cewa ina kare ki saboda dangantakarmu da mahaifinki.”
+
+“Ba na neman ka kare ni.”
+
+“Na sani.”
+
+Ta yi murmushi. “Ina neman ka taimaka min in gano gaskiya.”
+
+Zayyan ya kalli ta na ɗan lokaci. A cikin duk barazanar da ya samu, wannan ita ce tattaunawar farko da ta ba shi damar yin magana ba tare da ya ji cewa dole ne ya kare kansa ba.
+
+“Zan taimaka,” ya ce.
+
+Amma kafin su tashi, wata mota ta tsaya a gefen titi. Wani mutum ya fito, ya ɗauki hotonsu ta taga, sannan ya koma motar.
+
+Nayara ta lura da shi.
+
+“Ka gan shi?”
+
+“Eh.”
+
+Zayyan ya bi motar da ido har ta tafi.
+
+“Ba za mu zauna nan ba,” ya ce.
+
+Suka fita ta ƙofar baya, suka bi hanyoyi daban-daban domin kada su ja hankalin wanda ke bin su.
+
+Da dare, Zayyan ya karɓi saƙo daga lambar da ba a sani ba.
+
+*Ka daina haɗa kanka da Nayara Veyra. Ba dukkan soyayya ce take kawo ceto ba.*
+
+Ya karanta saƙon sau biyu. Bai gaya wa Nayara nan take ba, domin ba ya son ya tsorata ta. Amma ya aika wa Idris hoton saƙon domin a adana shi a matsayin shaida.
+
+A gidan Veyra, Nayara ta samu kira daga mahaifinta.
+
+“Ki dawo gida yanzu,” Kamal ya ce.
+
+“Me ya faru?”
+
+“Ba a waya zan yi magana ba.”
+
+Da ta isa gida, ta tarar da Kamal yana zaune a ɗakin karatu. A gabansa akwai tsohon hoton taron K-17.
+
+“Na san kin haɗu da Zayyan Kora,” ya ce.
+
+Nayara ta tsaya.
+
+“Ta yaya ka sani?”
+
+“Ba wannan ne muhimmin abu ba. Ina son ki fahimci cewa duk wanda ya shiga binciken nan zai iya zama abin amfani ga mutanen da ba su damu da rayuwar wasu ba.”
+
+“Baba, me ya sa kake tsoron Zayyan?”
+
+“Ba na tsoronsa. Ina tsoron abin da wasu za su yi idan suka ga kina taimaka masa.”
+
+“Wannan yana nufin kana da abin da kake ɓoyewa.”
+
+Kamal ya tashi. “Ina ɓoye wasu abubuwa ne domin in kare ki.”
+
+“Ba za ka iya kare ni da ɓoye gaskiya ba.”
+
+Kamal ya kalli 'yarsa, idanunsa suka yi ja.
+
+“Kin san me ya sa na shiga kasuwanci? Domin na taso a gidan da babu kuɗin magani idan wani ya kamu da rashin lafiya. Na yi alkawarin cewa iyalina ba za su sake rayuwa cikin irin wannan wahala ba. Amma a hanya, na yi wasu zaɓuɓɓuka da ban yi alfahari da su ba.”
+
+Nayara ta ji hawaye sun taru a idanunta.
+
+“Shin ka san cewa an karkatar da kuɗin K-17?”
+
+Kamal ya zauna a hankali.
+
+“Na san cewa an sauya tsarin biyan kuɗi. Na san cewa wasu daga cikin ayyukan ba su samu kuɗin da aka ware musu ba. Na tambaya, amma daga baya na yi shiru.”
+
+“Me ya sa?”
+
+“Domin an yi min barazana. Kuma saboda na ji tsoron rasa abin da na gina.”
+
+Nayara ta yi shiru. Wannan amsa ta fi duk wata ƙarya zafi.
+
+“Baba, idan kana son gyara, dole ne ka taimaka wajen gano gaskiya.”
+
+Kamal ya kalli hoton.
+
+“Ba zan iya yi miki alkawarin cewa zan samu ƙarfin yin hakan nan take ba.”
+
+“Ba na neman alkawari. Ina neman ka daina hana gaskiya fitowa.”
+
+Ta juya ta fita daga ɗakin.
+
+Kamal ya zauna shi kaɗai. Ya ɗauki hoton K-17, ya buɗe wani aljihun tebur, ya zaro tsohuwar wasiƙa da ya daɗe yana ɓoyewa. A saman wasiƙar akwai sunan **Dokta Sefu N’Dala**.
+
+Ya karanta ta, ya rufe idanunsa.
+
+A ƙasan wasiƙar, Sefu ya rubuta:
+
+*Idan wani abu ya same ni, kada ku yarda a ce na gudu. Na bar hujja a hannun wanda ya fi ku tunani.*
+
+Kamal ya ɗauki wayarsa ya fara rubuta saƙo, amma ya goge shi. Ya sake rubutawa, ya sake gogewa.
+
+A ƙarshe ya aika wa wani mutum:
+
+*Ina son mu haɗu. Lokaci ya yi da zan bayyana abin da na sani.*
+
+Ba a san wanda ya karɓi saƙon ba.
+
+Amma a wani ɓangare na Madina, Mubarak ya karanta saƙon a wayarsa. Ya rufe ido na ɗan lokaci, sannan ya ce a hankali:
+
+“Yanzu komai zai canza.”
+
+---
+
+### Binciken ci gaba
+- An ƙara alaƙar Zayyan da Nayara ta hanyar amincewa da tattaunawa, ba soyayya ta gaggawa ba.
+- An ƙarfafa rikicin Kamal: ya san an sauya tsarin kuɗi, amma har yanzu ba a bayyana duk abin da ya sani ba.
+- An gabatar da barazanar da ta shafi Nayara, tare da kiyaye cewa ba a yi mata wani rauni ba.
+- An ƙara wasiƙar Dokta Sefu a matsayin hujja mai muhimmanci.
+- An nuna Mubarak yana da wani sirri game da saƙon Kamal.
+
+## BABI NA BAKWAI: GASKIYAR DA TA RABA ABOKAI
+
+Da safe, Zayyan ya tarar da Idris yana jiran sa a ofis. A kan tebur akwai kwafin saƙonnin da aka aika wa jaridar a kwanakin baya, tare da jadawalin lokutan da suka shigo.
+
+“Na yi kwatanta lokutan saƙonnin da bayanan da muka tattauna a ofis,” Idris ya ce.
+
+“Me ka gano?”
+
+“Wasu saƙonnin sun zo ne mintuna kaɗan bayan mun yi magana kan wani sabon mutum ko wata sabuwar hanya. Wannan yana nuna cewa wani yana iya samun bayananmu da wuri.”
+
+Zayyan ya kalli jadawalin.
+
+“Wani daga cikin ma'aikatanmu?”
+
+“Ba zan yi zargin kowa ba. Amma na duba damar shiga akwatin imel ɗin jaridar. Akwai wata na'ura da aka yi amfani da ita wajen shiga ba tare da izininmu ba.”
+
+“Ka san inda na'urar take?”
+
+“Ba tukuna. Amma na rufe damar shiga da ba a amince da ita ba, na kuma adana bayanan shiga domin a bincika.”
+
+Zayyan ya yi ajiyar zuciya.
+
+“Wannan ya nuna cewa ba za mu iya ajiye duk hujjojinmu wuri guda ba.”
+
+“Na riga na yi kwafi a wurare daban-daban. Amma akwai wani abu da nake son ka sani.”
+
+Idris ya zaro takarda daga cikin fayil.
+
+“Na samu bayanin cewa Mubarak Tamba ya kasance mai ba da shawara ga kamfanoni biyu da suka karɓi kuɗin K-17. Haka kuma, ya sanya hannu a kan wata takarda da ta ba da damar canja wurin kuɗi daga asusun shirin zuwa wani asusun gudanarwa.”
+
+Zayyan ya ji nauyin takardar a hannunsa.
+
+“Shin ka tabbatar da sa hannun?”
+
+“Na samu kwafin takardar daga majiyar da ta amince a ɓoye sunanta. Amma har yanzu muna bukatar kwafin asali da tabbatarwar ƙwararre.”
+
+Zayyan ya zauna. “Mubarak ya gaya min cewa ya ba da shawarar kasuwanci ga kamfanin Veyra. Bai gaya min cewa ya shiga tsarin biyan kuɗi ba.”
+
+Idris ya ce, “Wataƙila yana da dalili.”
+
+“Ko kuma yana ɓoye wani abu.”
+
+A wannan rana, Zayyan ya kira Mubarak ya nemi su haɗu a wani wuri na jama'a. Mubarak ya amince, amma ya ce ba zai daɗe ba.
+
+Sun haɗu a wani lambu kusa da tsohon gidan tarihi. Mubarak ya zo cikin riga mai launin ruwan kasa, ya zauna ba tare da ya yi murmushi ba.
+
+“Na san dalilin da ya sa ka kira ni,” ya ce.
+
+“Ka san cewa sunanka yana cikin takardun K-17?”
+
+Mubarak ya kalli ƙasa.
+
+“Na sani.”
+
+“Me ya sa ba ka gaya min ba?”
+
+“Saboda ba komai ne kamar yadda kake gani ba.”
+
+“Ka sanya hannu a kan takardar biyan kuɗi?”
+
+Mubarak ya ɗaga kai. “Na sanya hannu a kan takardar da ta shafi tsarin gudanarwa. Amma ban amince da karkatar da kuɗi ba.”
+
+“Ka san cewa ayyukan ba su kammala ba?”
+
+“Na gano hakan daga baya.”
+
+“Me ka yi?”
+
+Mubarak ya yi shiru.
+
+Zayyan ya matso kaɗan. “Mubarak, ka san ni. Ka san cewa ba zan yi hukunci da jita-jita ba. Amma ina bukatar ka faɗa min gaskiya.”
+
+Mubarak ya yi dogon numfashi.
+
+“A lokacin da aka fara K-17, an nemi in taimaka wajen tsara tsarin biyan kuɗi. Na yi tunanin za a biya kamfanoni bisa aikin da suka yi. Daga baya aka fara neman a tura kuɗi zuwa wasu kamfanoni da ba su da kayan aikin da ake bukata.”
+
+“Me ya sa ka sanya hannu?”
+
+“An gaya min cewa kuɗaɗen gudanarwa ne, kuma za a daidaita su daga baya.”
+
+“Ka bincika?”
+
+“Na yi ƙoƙari.”
+
+“Ka samu amsa?”
+
+Mubarak ya girgiza kai.
+
+“Daga nan me ya faru?”
+
+Mubarak ya kalli Zayyan. “Sun yi min barazana. Sun nuna min takardun da suka shafi mahaifiyata da ƙaramin ɗan'uwana. Sun ce idan na yi magana, za su lalata rayuwarsu.”
+
+Zayyan ya yi shiru. Ya san cewa barazana na iya sa mutum ya yi zaɓin da ba zai yi a cikin yanayi na yau da kullum ba. Amma hakan bai kawar da alhakin da ke kansa ba.
+
+“Ka gaya wa hukuma?”
+
+“Wace hukuma? Wasu daga cikin mutanen da suke cikin tsarin suna da iko a kan waɗanda ya kamata su bincika.”
+
+“Ka nemi lauya?”
+
+“Na yi tunanin yin hakan. Amma ban san wanda zan iya amincewa da shi ba.”
+
+Zayyan ya kalli abokinsa. “Me ya sa ka tura ni wurin tsohon ginin?”
+
+Mubarak ya sunkuyar da kai.
+
+“Domin ina son ka ga wani ɓangare na gaskiya. Amma ban so ka samu asalin littafin ba.”
+
+“Me ya sa?”
+
+“Saboda a ciki akwai sunan mutumin da ya umarce ni da sanya hannu. Idan ka ga sunan, za ka iya shiga cikin haɗari fiye da yadda kake tsammani.”
+
+“Wane ne?”
+
+Mubarak bai amsa ba.
+
+Zayyan ya miƙe tsaye. “Idan ba za ka gaya min ba, ba zan iya taimaka maka ba.”
+
+Mubarak ya riƙe hannunsa.
+
+“Ka jira. Ba na neman ka kare ni. Ina son ka san cewa ba ni ne na fara wannan ba. Amma na yi kuskure da na yi shiru.”
+
+Zayyan ya zauna a hankali.
+
+“Shin za ka iya bayar da shaida?”
+
+Mubarak ya kalli gefen lambun.
+
+“Zan iya. Amma ina bukatar ka tabbatar cewa iyalina ba za su zama abin ramuwar gayya ba.”
+
+“Ba zan iya ba ka tabbacin abin da ba na da iko a kai. Amma zan iya taimaka maka ka nemi kariya ta hanyar doka, tare da lauya da ƙungiyoyin kare shaidu.”
+
+Mubarak ya gyada kai.
+
+“Ka ba ni lokaci kaɗan.”
+
+“Ba mu da lokaci mai yawa.”
+
+Mubarak ya zaro ƙaramin takarda daga aljihunsa. A ciki akwai lambar fayil da sunan wani tsohon ma'aikacin fadar shugaban ƙasa.
+
+“Wannan mutumin ya san inda asalin littafin yake. Sunansa **Bala Kessy**. Amma ka tuna, ba duk wanda yake nuna maka hanya ne yake son ka isa ƙarshe ba.”
+
+Zayyan ya karɓi takardar.
+
+“Me ya sa kake taimaka min yanzu?”
+
+Mubarak ya kalli abokinsa.
+
+“Saboda na gaji da zama mutum biyu. A gaban mutane ina nuna cewa komai lafiya, amma a cikin zuciyata ina jin nauyin abin da na yi shiru a kai.”
+
+Zayyan bai ce komai ba. Ya san cewa amana ba ta dawo da kalma ɗaya. Amma aƙalla abokinsa ya fara ɗaukar matakin da ya kamata.
+
+Da suka rabu, Zayyan ya aika wa Idris bayanin ganawarsu. Idris ya amsa cewa za su fara binciken Bala Kessy ta hanyar bayanan jama'a da tsoffin ma'aikatan gwamnati.
+
+A gefe guda, Kamal Veyra ya isa wani ƙaramin ofishi da ke bayan kasuwar kasuwanci. Mutumin da ya tarbe shi ya rufe ƙofar.
+
+“Ka ce kana son magana,” mutumin ya ce.
+
+Kamal ya ajiye wasiƙar Dokta Sefu a kan tebur.
+
+“Na gaji da ɓoye wannan.”
+
+Mutumin ya kalli wasiƙar. “Ka san abin da zai faru idan ka ba da wannan?”
+
+“Na sani.”
+
+“Kamfanin ka zai iya rasa kwangiloli. Sunanka zai shiga bincike. Iyalinka za su shiga cikin labarai.”
+
+“Sun riga sun shiga.”
+
+Mutumin ya yi shiru.
+
+Kamal ya ci gaba. “Ina son a ba ni damar bayar da bayanin da na sani, ba tare da an ɓoye wani ɓangare ba.”
+
+“Ba ni ne ke yanke hukuncin hakan ba.”
+
+“To ka gaya wa wanda yake da ikon.”
+
+Mutumin ya ɗauki wasiƙar, ya duba tambarin da ke kanta.
+
+“Wannan kwafin asali ne?”
+
+“Eh.”
+
+“Daga ina ka samo shi?”
+
+“Dokta Sefu ya aiko min da shi kafin ya ɓace. Na ajiye shi saboda ban san wanda zan amince da shi ba.”
+
+Mutumin ya mayar da wasiƙar.
+
+“Ka kula, Kamal. Idan ka fara wannan hanya, ba za ka iya komawa kamar ba ka taɓa shiga ba.”
+
+Kamal ya amsa, “Na daɗe ina rayuwa kamar ban shiga ba. Ya isa.”
+
+A daren, Nayara ta sami saƙo daga mahaifinta:
+
+*Ki dawo gida idan kin samu lokaci. Ina son mu yi magana ba tare da ɓoye komai ba.*
+
+Ta karanta saƙon sau biyu. Ta ji wani ɓangare na zuciyarta ya yi farin ciki, amma wani ɓangare ya ji tsoron abin da zai biyo baya.
+
+Ta kira Zayyan.
+
+“Na samu saƙo daga Baba,” ta ce.
+
+“Me ya ce?”
+
+“Yana son mu yi magana.”
+
+“Ki saurare shi. Amma kada ki sanya kanki cikin haɗari. Idan za ki haɗu da shi, ki yi hakan a wuri mai aminci.”
+
+Nayara ta yi murmushi. “Kana yawan tunatar da ni in yi hankali.”
+
+“Saboda akwai dalilin yin hakan.”
+
+Ta yi shiru na ɗan lokaci.
+
+“Zayyan, ina jin kamar na san ka tun da daɗewa, duk da cewa ba mu daɗe da haɗuwa ba.”
+
+Zayyan ya yi murmushi a hankali.
+
+“Wataƙila saboda mun fara tattauna abin da mutane da yawa suke tsoron faɗa.”
+
+“Ko kuma saboda kana sauraro.”
+
+Ya kasa amsawa nan take.
+
+“Ki kula da kanki, Nayara.”
+
+“Ka kula da naka ma.”
+
+Kiran ya ƙare. Zayyan ya zauna yana kallon wayarsa, yana jin cewa akwai wani abu mai taushi da ke fara girma a cikin wannan rikici. Amma ya san cewa ba zai bar wannan sabon jin daɗin ya sa ya manta da aikin da ke gabansa ba.
+
+A fadar shugaban ƙasa, wani jami'i ya gabatar wa Marshal Komba da rahoton da ke nuna cewa Zayyan da Nayara sun fara haɗa bayanai.
+
+“Wannan na iya zama matsala,” jami'in ya ce.
+
+Komba ya kalli rahoton.
+
+“Me ya sa?”
+
+“Saboda mahaifinta yana cikin kwangilolin K-17, kuma ita tana ba ɗan jaridar bayanai.”
+
+Shugaban ya rufe rahoton.
+
+“Idan bayanan gaskiya ne, ba matsala ba ce. Matsala ita ce idan wani ya yi ƙoƙarin hana bincike.”
+
+Jami'in ya yi shiru.
+
+Komba ya ci gaba, “Ku nemo duk takardun da suka shafi shirin. Ina son a duba su daga farko zuwa ƙarshe. Kuma kada a yi barazana ga wani.”
+
+Bayan jami'in ya fita, Komba ya kira wani mutum.
+
+“Ka kawo min cikakken tarihin K-17,” ya ce. “Ba rahoton da aka tace ba. Ina son duk abin da aka rubuta, har da abin da aka cire.”
+
+A ɗayan ƙarshen waya, mutumin ya amsa:
+
+“Mai girma, wasu takardun sun ɓace.”
+
+Komba ya ce, “To ku nemo su.”
+
+Ya kashe wayar, ya zauna shi kaɗai. A fuskarsa akwai damuwa da ba kasafai ake gani ba. Ko shi ma yana fara fahimtar cewa wasu daga cikin mutanen da ke kusa da shi sun yi amfani da sunansa wajen kare abin da bai amince da shi ba?
+
+A waje, an fara ruwan sama. A cikin birnin, mutane suna komawa gidajensu. Amma a cikin ofisoshi da gidaje da dama, an fara shirye-shiryen da za su sauya makomar Zamora.
+
+Zayyan ya duba takardar Bala Kessy sau ɗaya, ya saka ta cikin fayil. Ya san cewa mataki na gaba zai iya haɗa shi da ainihin littafin K-17.
+
+Amma bai san cewa wani ya riga ya shirya masa taro ba.
+
+A ƙarƙashin sunan Bala Kessy, akwai wani rubutu da aka yi da ƙaramin tawada:
+
+*Idan Zayyan ya zo, kada a bar shi ya ga shafi na ƙarshe.*
+
+---
+
+### Binciken ci gaba
+- An bayyana rawar Mubarak a matsayin mai ba da shawara kan biyan kuɗi, tare da barazanar da aka yi masa.
+- Ba a wanke Mubarak daga alhaki ba; ya amince cewa ya yi shiru duk da alamun kuskure.
+- Kamal ya fara ɗaukar matakin bayyana abin da ya sani.
+- Marshal Komba ya umarci a nemo cikakken tarihin K-17, yana buƙatar rahoton da ba a tace ba.
+- An gabatar da Bala Kessy a matsayin hanyar zuwa ga asalin littafin, tare da sabon sirrin shafi na ƙarshe.
