@@ -1629,3 +1629,288 @@ A ƙarƙashin sunan Bala Kessy, akwai wani rubutu da aka yi da ƙaramin tawada:
 - Kamal ya fara ɗaukar matakin bayyana abin da ya sani.
 - Marshal Komba ya umarci a nemo cikakken tarihin K-17, yana buƙatar rahoton da ba a tace ba.
 - An gabatar da Bala Kessy a matsayin hanyar zuwa ga asalin littafin, tare da sabon sirrin shafi na ƙarshe.
+
+# JININ ’YANCI — BOOK 1
+## Ci gaban rubutu: Babi na Takwas da na Tara
+
+### BABI NA TAKWAS: MUTUMIN DA YA SAN SHAFI NA ƘARSHE
+
+Washegari da safe, Zayyan ya isa ofishin MURYAR JAMA’A kafin sauran ma’aikata. Bai yi barci sosai ba. Takardar da Mubarak ya ba shi tana gabansa, kuma kalmar da aka rubuta a ƙarƙashinta ta ci gaba da yawo a zuciyarsa: *Kada a bar shi ya ga shafi na ƙarshe.*
+
+Ya karanta kalmar sau da dama. Me ya sa wani zai damu da shafi na ƙarshe fiye da sauran littafin? Shin a can ne aka rubuta sunan wanda ya ba da umarni? Ko kuwa akwai wata hujja da za ta iya sauya duk abin da suka yi imani da shi?
+
+Idris ya shigo da kofi biyu.
+
+“Ka yi barci kuwa?” ya tambaya.
+
+“Ka kalli wannan.”
+
+Zayyan ya miƙa masa takardar. Idris ya karanta, sannan ya ajiye kofin.
+
+“Wannan ba gargaɗi kawai ba ne. Wani yana sa ido kan matakin da kake ɗauka.”
+
+“Ko kuma yana son in ji tsoro har in daina.”
+
+“Dukansu na iya zama gaskiya. Amma ba za mu je wurin Bala ba ba tare da mun san ko shi ne ya kira mu ba.”
+
+Idris ya buɗe kwamfutarsa. Ya fara bincika tsoffin bayanan ma’aikatan fadar da takardun da aka wallafa a jaridun gwamnati. Sunan Bala Kessy ya bayyana a jerin ma’aikatan sashen adana takardu, amma babu cikakken bayani game da dalilin barinsa aiki.
+
+“Ga adireshin da aka taɓa danganta shi da shi,” Idris ya ce. “Wani tsohon ginin ajiya ne a unguwar Kudu.”
+
+“Za mu iya zuwa mu tambaya.”
+
+“Ba kai kaɗai ba. Kuma ba za mu shiga wani wuri a ɓoye ba. Za mu sanar da lauya inda za mu je.”
+
+Zayyan ya gyada kai. Ya fahimci cewa jarumta ba wai shiga haɗari ba ne; wani lokaci jarumta ita ce sanin yadda za a kare gaskiya ba tare da an jefa wasu cikin haɗari ba.
+
+Da rana, suka isa unguwar Kudu. Ginin ya tsufa, bangonsa ya dusashe, ƙofar ƙarfe kuma ta yi tsatsa. Wani dattijo ne ke zaune a ƙarƙashin rumfa kusa da ƙofar.
+
+“Bala Kessy?” Zayyan ya tambaya.
+
+Dattijon ya ɗaga kai a hankali.
+
+“Wa ke nema?”
+
+“Sunana Zayyan Kora. Ina aiki a MURYAR JAMA’A. Mubarak Tamba ya ce zan iya samun bayani daga gare ka.”
+
+Da jin sunan Mubarak, fuskar dattijon ta canza. Ya kalli titi kafin ya amsa.
+
+“Ku zo nan gefe.”
+
+Ya jagorance su zuwa wani ƙaramin ɗaki da ke bayan rumfar. A ciki akwai akwatunan tsofaffin takardu, kujeru biyu da teburin katako.
+
+“Ba zan iya zama da ku na dogon lokaci ba,” Bala ya ce. “Me kuke nema?”
+
+“Asalin littafin K-17.”
+
+Bala ya rufe idanunsa na ɗan lokaci.
+
+“Na yi tsammanin wannan rana za ta zo.”
+
+“Ka san inda yake?”
+
+“Na san inda aka ajiye shi. Amma ban san ko har yanzu yana nan ba.”
+
+“Me ya sa aka ɓoye shi?”
+
+Bala ya kalli Idris, sannan ya dawo kan Zayyan.
+
+“Saboda littafin farko ya bambanta da rahoton da aka kai wa majalisar bincike. Akwai shafukan da aka cire, akwai sa hannun da aka canza, akwai kuma bayanan da aka rubuta bayan an ce an rufe asusun.”
+
+Zayyan ya fitar da littafinsa.
+
+“Wane ne ya cire shafukan?”
+
+“Ba zan iya faɗin sunan mutum ba sai na nuna muku abin da na gani. Na yi aiki a sashen adana takardu. Aikinmu shi ne karɓa, rubutawa da adana bayanai. Amma a lokacin K-17, an ba ni umarnin cire wasu takardu daga kundin jama’a.”
+
+“Wane ne ya ba da umarnin?”
+
+Bala ya girgiza kai.
+
+“Umarnin ya zo ne ta hanyar takarda mai hatimin ofishi. Sa hannun da ke kanta ba na wanda ya karɓi laifin ba ne. Akwai wani tsari da aka yi amfani da shi wajen raba umarni tsakanin mutane, ta yadda kowa zai iya cewa bai san cikakken abin da ake yi ba.”
+
+Idris ya tambaya, “Kana da kwafin umarnin?”
+
+“Na ajiye kwafi. Amma ba a nan ba.”
+
+“Me ya sa ka ɓoye shi?”
+
+“Domin na ga abin da ya faru da Dokta Sefu. Bayan ya yi tambayoyi, an fara cewa ya bar aiki da kansa. Na san hakan ba cikakkiyar gaskiya ba ce.”
+
+Zayyan ya matsa gaba.
+
+“Ka san inda yake yanzu?”
+
+“Ban sani ba. Amma kafin ya ɓace, ya bar wata alama a cikin littafin asali. Ya ce idan aka taɓa samun wanda zai binciki shirin da gaske, a nuna masa shafin da ke ɗauke da jerin canje-canjen asusu.”
+
+“Shafin ƙarshe?”
+
+Bala ya yi shiru.
+
+A ƙarshe ya ce, “Ba zan iya tabbatar maka cewa shi ne shafi na ƙarshe ba. Amma shi ne shafin da ya fi haɗari.”
+
+A wannan lokacin aka ji karar mota ta tsaya a waje. Bala ya tashi da sauri ya leƙa ta ƙaramin taga.
+
+“Ku tafi.”
+
+“Me ya faru?” Idris ya tambaya.
+
+“Wani ya san kun zo. Ba na son a same ku a nan.”
+
+Zayyan ya tsaya cak.
+
+“Ka ce za ka taimaka mana.”
+
+“Zan taimaka. Amma ba yau ba. Ku tafi ta ƙofar baya, ku bi titi mai cunkoso. Kada ku koma ofishinku kai tsaye.”
+
+Bala ya buɗe wata ƙaramar ƙofa. Kafin su fita, ya riƙe hannun Zayyan.
+
+“Ka tuna da wannan: kada ka ɗauki duk wanda ke fadar shugaban ƙasa a matsayin maƙiyi, kuma kada ka ɗauki duk wanda ke adawa da ita a matsayin aboki. Takardun ne za su gaya maka gaskiya, ba taken da mutane ke yi ba.”
+
+Zayyan ya gyada kai.
+
+Suka fita ta bayan ginin. A ƙarshen titi, Idris ya kira lauyansu ya sanar da shi abin da ya faru. Ba su bi motar da suka gani ba, kuma ba su yi ƙoƙarin fuskantar mutanen da ke waje ba.
+
+A daren, Zayyan ya karɓi saƙo daga lambar da bai sani ba:
+
+*Bala bai gaya maka komai ba. Ka tambaye shi game da ranar da aka canja rajistar littafin.*
+
+Ya nuna wa Idris.
+
+“Wannan na iya zama tarko,” Idris ya ce.
+
+“Ko kuma wata hanya ce ta tabbatar da abin da Bala ya faɗa.”
+
+“Za mu bincika ta hanyar takardun jama’a. Ba za mu amsa saƙon ba tukuna.”
+
+Zayyan ya ajiye wayar. Ya fara fahimtar cewa K-17 ba sirrin kuɗi kawai ba ne. Wani ya tsara yadda za a ɓoye tarihin shirin, ya raba alhaki tsakanin ofisoshi, sannan ya bar kowa ya yi tunanin cewa babu wanda ya san komai.
+
+Amma a wani wuri a cikin Zamora, har yanzu akwai wanda ya san ranar da aka canja littafin.
+
+### BABI NA TARA: WASIƘAR DA TA ƘI ƁACEWA
+
+A gidan Kamal Veyra, shiru ya mamaye falo. Nayara ta zauna a gaban mahaifinta. A tsakaninsu akwai wasiƙar Dokta Sefu da Kamal ya ajiye a kan tebur.
+
+“Na san kina son in faɗi komai,” Kamal ya fara. “Amma akwai abubuwan da na yi shekaru ina tsoron ambata.”
+
+“Baba, ba na neman ka zama jarumi a cikin labarina. Ina neman ka faɗi gaskiya a rayuwarka.”
+
+Kamal ya ɗaga kai. Maganar ta same shi fiye da yadda ya zata.
+
+“Na shiga K-17 ne saboda kamfanina ya samu kwangilar samar da kayan gini. A farko, aikin ya kasance bisa tsari. Daga baya aka fara canja jadawalin biyan kuɗi. Wasu takardun sun nuna an kammala ayyukan da ban ga an kammala ba.”
+
+“Ka ga hakan?”
+
+“Na ga wasu daga cikinsu. Na yi tambaya. Aka ce akwai gyaran lissafi da za a yi. Daga baya aka kira ni zuwa wani taro, aka nuna min cewa idan na ci gaba da tambaya, kamfanina zai rasa kwangiloli, kuma wasu tsoffin takarduna za a iya amfani da su a kaina.”
+
+Nayara ta daure fuska.
+
+“Wannan ba hujjar yin shiru ba ce.”
+
+“Na sani.”
+
+“Ka san cewa yara sun ci gaba da karatu a ajujuwan da ba su da rufi? Ka san cewa asibitin da aka ce an gyara shi har yanzu ba shi da kayan aiki?”
+
+Kamal ya sunkuyar da kai.
+
+“Na ji rahotanni. Amma ban je na gani da idona ba.”
+
+“Shi ya sa nake son ka taimaka wajen gano gaskiya.”
+
+Kamal ya ɗauki wasiƙar.
+
+“Wannan wasiƙar ta nuna cewa Dokta Sefu ya yi ƙoƙarin hana canja wurin kuɗi. Ya rubuta cewa an ƙirƙiri wani asusu na wucin gadi, amma babu takardar da ta bayyana wanda ya amince da shi. Na ajiye wasiƙar saboda na ji tsoron abin da zai faru idan na bayar da ita.”
+
+“Yanzu me ya sa ka canja ra’ayi?”
+
+“Saboda na fara ganin cewa tsoron da nake yi wa iyalina ya sa na manta da iyalan da suka rasa abin da K-17 ya kamata ya kawo musu.”
+
+Nayara ta yi shiru. Ta ga nadama a idanun mahaifinta, amma ba ta san ko nadamar za ta isa ta gyara abin da ya faru ba.
+
+“Za ka bayar da shaida?”
+
+“Zan yi magana da lauya. Zan bayar da duk takardun da nake da su, amma ina so a tabbatar an adana su yadda ba za a iya sauya su ba.”
+
+“Ka yi hakan. Kada ka nemi a ɓoye sunanka idan abin da ka faɗa gaskiya ne.”
+
+Kamal ya yi murmushi mai rauni.
+
+“Kin fi ƙarfin da nake tsammani.”
+
+“Ba ƙarfin ba ne, Baba. Na gaji da ganin mutane suna amfani da tsoro wajen kare kuskure.”
+
+A wannan dare, Kamal ya aika wa lauyansa saƙo. Ya nemi a shirya takardun da za su tabbatar da abin da kamfaninsa ya karɓa, abin da ya biya, da umarnin da ya samu. Ya kuma nemi a yi kwafi mai hatimin lokaci domin a adana tarihin takardun.
+
+A gefe guda, Marshal Darius Komba ya karɓi rahoton farko daga tawagar bincike. Rahoton ya nuna cewa akwai bambance-bambance tsakanin rajistar asusun K-17 da takardun da aka gabatar a baya.
+
+“Shin an tabbatar da wanda ya ba da umarnin canjin?” ya tambaya.
+
+“Ba tukuna, Mai girma. Ana bukatar a kwatanta takardun asali da rajistar banki.”
+
+“Ku yi hakan. Kada ku gaggauta zargin wani. Kuma kada ku ɓoye duk wata hujja saboda tana iya taɓa wani mai iko.”
+
+Babban jami’in ya ce, “Akwai wasu ma’aikata da ke tsoron bayar da takardu.”
+
+“Ku ba su damar yin hakan ta hanyar doka. Idan wani ya yi musu barazana, a rubuta sunan wanda ya yi barazanar.”
+
+Komba ya dakata, sannan ya ƙara da cewa, “Ina son a binciki ko an yi amfani da sunana wajen ba da umarnin da ban bayar ba.”
+
+Jami'in ya yi mamaki.
+
+“Mai girma, kuna zargin wani a cikin fadar?”
+
+“Ina zargin yiwuwar amfani da ikon ofishi ba tare da izini ba. Wannan ba zargi ne na mutum ba. Aiki ne na bincike.”
+
+Bayan jami'in ya fita, Komba ya buɗe tsohon kundin tarurrukan K-17. A gefe guda na takarda ya ga rubutun da ya taɓa sanya wa hannu: *A dakatar da duk wani canjin asusu har sai an kammala tantancewa.*
+
+Ya tuna cewa an gaya masa an aiwatar da umarnin. Idan hakan gaskiya ne, wa ya ci gaba da biyan kuɗi?
+
+A MURYAR JAMA’A, Idris ya sami wani tsohon sanarwar gwamnati da ke nuna cewa an canja rajistar kundin K-17 a wata rana da ba ta dace da ranar da aka rufe shirin ba.
+
+“Ka duba wannan,” ya ce wa Zayyan. “An yi rajistar sabon kundin bayan an ce an kammala shirin.”
+
+Zayyan ya karanta bayanin sau biyu.
+
+“Wannan yana nufin akwai wani aiki da aka yi bayan rufe shirin.”
+
+“Ko kuma an sake tsara takardu domin a ɓoye abin da ya faru.”
+
+“Dole ne mu sami shaidar asali.”
+
+Idris ya buɗe wata takarda.
+
+“Na kuma sami sunan Haruna Sadiq a cikin jerin ma’aikatan da suka halarci canjin rajistar. Shi ne mutumin da Amina ta ambata.”
+
+Zayyan ya tuna da bayanin Farida: Amina ta ce Haruna na iya sanin inda aka ajiye littafin farko.
+
+“Za mu nemi ganawa da shi ta hanyar lauya,” Zayyan ya ce. “Ba za mu je mu matsa masa ba. Idan yana da bayanai, ya kamata ya samu damar bayar da su cikin aminci.”
+
+Wayarsa ta yi ƙara. Saƙo ne daga Nayara.
+
+*Baba ya amince zai bayar da takardunsa. Ina fatan wannan matakin ba zai jefa shi cikin haɗari ba.*
+
+Zayyan ya rubuta mata:
+
+*Gaskiya tana bukatar kulawa, ba gaggawa ba. Ki tabbatar duk abin da zai bayar ya bi ta hannun lauya, kuma a adana kwafi.*
+
+Ta amsa:
+
+*Ina son ka kasance kusa da ni a wannan lokaci.*
+
+Zayyan ya tsaya yana kallon saƙon. Ya ji yadda zuciyarsa ta ja shi zuwa gare ta, amma ya san cewa dangantakarsu na bukatar gaskiya da haƙuri kamar yadda binciken yake bukata.
+
+Ya rubuta:
+
+*Ina tare da ke. Amma ba zan so tsoronmu ya sa mu yi abin da zai cutar da wani.*
+
+A daren, wani mutum ya buɗe tsohon akwati a wani ɗaki da ba a amfani da shi. A ciki akwai takardun da aka nade cikin leda mai kauri. Ya cire ɗaya daga cikinsu, ya duba tambarin K-17, sannan ya juya zuwa shafin da aka rubuta ranar canjin rajista.
+
+A ƙarƙashin sa hannun jami'in akwai ƙarin rubutu da ba a taɓa saka shi cikin rahoton jama'a ba:
+
+*An karɓi umarnin daga ofishin da ba ya cikin jerin masu sa hannu.*
+
+Mutumin ya mayar da takardar cikin akwati. Ya san cewa idan wannan rubutun ya bayyana, ba wai kawai zai tona asirin K-17 ba ne; zai nuna cewa wani ya gina wata hanya ta umarni a wajen tsarin hukuma.
+
+Ya ɗauki waya ya kira lamba.
+
+“Littafin bai ɓace ba,” ya ce a hankali. “Amma akwai wanda ya fara neman sa.”
+
+A ɗayan ƙarshen wayar, murya ta amsa:
+
+“To, ku tabbatar bai isa hannun Zayyan ba.”
+
+Kiran ya katse.
+
+A Madina, fitilun tituna suna haskakawa, jama'a na ci gaba da rayuwarsu, ba tare da sanin cewa wani tsohon littafi ne ke riƙe da tambayar da za ta iya sauya tarihin ƙasarsu ba.
+
+Kuma a cikin wannan tambaya, akwai wani suna da har yanzu ba a bayyana ba.
+
+---
+
+### Binciken ci gaba
+- Zayyan da Idris sun fara bin diddigin Bala Kessy cikin taka-tsantsan, tare da shigar da lauya domin kare shaidu.
+- Bala ya tabbatar da yiwuwar bambanci tsakanin asalin kundin K-17 da rahoton jama'a, amma ba a tabbatar da duk bayanansa ba.
+- Kamal ya amince ya miƙa takardunsa ta hanyar lauya; wannan ba ya kawar da alhakinsa.
+- Marshal Komba ya nemi a binciki yiwuwar amfani da sunansa ba tare da izininsa ba.
+- An gano wata alamar cewa an sake rajistar kundin K-17 bayan an ce an rufe shirin.
+- Har yanzu ba a bayyana wanda ya ba da umarnin daga wajen jerin masu sa hannu ba.
