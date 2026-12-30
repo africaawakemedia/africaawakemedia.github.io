@@ -6098,3 +6098,300 @@ Muryar ta amsa a hankali:
 Kiran ya katse.
 
 *Babi na gaba: SAƘON FARKO.*
+
+---
+
+# BABI NA ASHIRIN DA TARA
+## ZAINAB TA ƁACE
+
+*Wani lokaci ɓacewar mutum ba ta fara ne da tafiyarsa ba. Tana farawa ne tun lokacin da aka fara rufe masa ƙofofin gaskiya.*
+
+### SHAFI NA ƊAYA
+
+Da safe, Zainab ta tashi da zuciya mai nauyi. Tun bayan kiran Nura na daren jiya, ba ta samu nutsuwa ba. Ta kira shi sau da dama, amma wayarsa ba ta shiga. Ta kuma aika masa saƙonni, ba tare da samun amsa ba. Abin da ya fi damunta shi ne kalamansa na ƙarshe: ya ce akwai sa hannun da ya yi kama da nasa, alhali bai taɓa sa hannu a takardar ba.
+
+Ta zauna a gefen gado tana kallon wayarta. A ƙarshe ta kira Nura ta hannun wata lambar da suka saba amfani da ita wajen harkokin gida. Wannan karon an ɗaga.
+
+“Assalamu alaikum,” wata murya ta amsa.
+
+“Wa alaikumus salam. Nura yana nan?”
+
+“Wane ne ke magana?”
+
+“Zainab ce. Ina neman Nura.”
+
+Sai aka yi shiru. “Nura bai nan yanzu.”
+
+“Yaushe zai dawo?”
+
+“Ban sani ba.”
+
+Zainab ta gane muryar mutumin. Wani ma'aikacin gidan mahaifinta ne, amma bai saba yi mata magana da irin wannan taka-tsantsan ba.
+
+“Don Allah, ka gaya masa ya kira ni. Abu ne mai muhimmanci.”
+
+“Zan gaya masa.”
+
+Kiran ya katse. Zainab ta kalli wayar, ta ji wani irin sanyi ya ratsa ta. Ta san ba za ta iya zama tana jira ba.
+
+Ta shirya ta fita. A falo ta tarar da Hajiya Mariya tana shan shayi. Mahaifiyarta ta ɗaga kai.
+
+“Ina za ki da sassafe haka?”
+
+“Ina son zuwa wurin Nura. Tun jiya ban ji daga gare shi ba.”
+
+Hajiya Mariya ta ajiye kofinta. “Kin kira shi?”
+
+“Na kira. Wani ya ce ba ya nan, amma bai gaya min inda ya tafi ba.”
+
+“Ki jira har sai kin yi magana da mahaifinki.”
+
+Zainab ta daure fuska. “Mama, me ya sa duk lokacin da na nemi in binciki wani abu sai a ce in jira Baba? Nura abokina ne. Ina da damar sanin ko yana lafiya.”
+
+Hajiya Mariya ta yi shiru. Ta san damuwar 'yarta ba ƙaramar magana ba ce, amma ta kuma san cewa duk wani motsi da ya shafi tsohuwar takarda yana iya jawo hankali ga mutanen da suka daɗe suna ɓoye gaskiya.
+
+“Ba na hana ki taimaka masa,” ta ce a hankali. “Ina so kawai ki yi hankali.”
+
+Zainab ta gyada kai, ta ɗauki jakarta. Kafin ta fita, ta sake kallon mahaifiyarta.
+
+“Kin san wani abu game da Nura da ba ki gaya min ba?”
+
+Hajiya Mariya ta yi saurin girgiza kai. “A'a. Amma ki tuna, idan wani ya ce miki ki zo ke kaɗai, kada ki bi wannan umarni ba tare da kin sanar da wanda kika amince da shi ba.”
+
+Zainab ta tsaya. “Me ya sa kika ce haka?”
+
+“Shawara ce kawai.”
+
+Ta fita da tambayoyi fiye da amsoshin da ta zo nema.
+
+A ofishin Aminu, shi ma yana cikin damuwa. Tun bayan kiran mutumin da ya ce shi ne ya sa hannu a rajistar farko, bai samu nutsuwa ba. Ya so ya je ya nemi Haruna, amma ya tuna umarnin muryar: kada ya zo da Haruna, kada ya gaya wa Zainab. Ya san cewa bin wannan umarni kaɗai zai iya jefa shi cikin tarko.
+
+Ya kira Zainab. Wayarta ta yi ƙara, amma ba ta ɗaga ba. Ya aika mata saƙo: *“Kin samu labarin Nura? Kada ki je ko'ina ke kaɗai. Ki sanar da ni idan kin samu wani bayani.”*
+
+Bayan mintuna kaɗan, Zainab ta amsa: *“Zan je gidansa. Ban ji daga gare shi ba tun daren jiya.”*
+
+Aminu ya kira ta nan take. “Zainab, ki saurare ni. Kada ki je ke kaɗai.”
+
+“Ba zan iya zama ina jira ba, Aminu. Nura ya gaya min wani abu mai muhimmanci, sannan ya ɓace.”
+
+“Ki jira ni ko Haruna.”
+
+“Ba zan jima ba. Zan je in duba ko yana gida.”
+
+Aminu ya ji tsoron da bai iya bayyana wa kanta ba. “Ki yi mini alƙawari cewa idan wani abu ya ba ki mamaki, za ki juya ki dawo.”
+
+“Na yi alƙawari.”
+
+Ta katse kiran.
+
+A gidan Nura, Zainab ta tarar da ƙofar waje a buɗe, amma babu hayaniya a ciki. Ta kira sunansa daga bakin ƙofa. Ba wanda ya amsa. Ta shiga harabar, ta ga takalmin Nura kusa da kujera, amma wayarsa ba ta nan. Wani ƙaramin tebur ya juye, wasu takardu kuma sun watse a ƙasa.
+
+“Nura?” ta sake kira.
+
+Sai ta ji motsi daga bayan ɗakin karatu. Ta juya da sauri. Wani saurayi ya fito, yana riƙe da fayil.
+
+“Ke ce Zainab?”
+
+“Eh. Ina Nura?”
+
+“Ya fita.”
+
+“Yaushe?”
+
+“Ban sani ba.”
+
+Zainab ta kalli fayil ɗin da ke hannunsa. “Me ya sa takardu suka watse haka?”
+
+Saurayin ya yi ƙoƙarin ɓoye fayil ɗin a bayansa. “An yi gyara ne.”
+
+“Wane gyara?”
+
+“Ba zan iya gaya miki ba.”
+
+Zainab ta matsa kusa. “Nura ya kira ni jiya da dare. Ya ce ya gano takarda mai ɗauke da sunansa da sa hannun da bai yi ba. Ina son sanin abin da ya faru da shi.”
+
+Saurayin ya kalli ƙofar, kamar yana jiran wani ya shigo. “Ki koma gida. Ba ki da abin yi a nan.”
+
+“Ba zan tafi ba sai na san ko yana lafiya.”
+
+A wannan lokacin wayarta ta yi ƙara. Saƙo ne daga lambar da ba ta sani ba:
+
+*“Idan kina son Nura ya dawo lafiya, kada ki tambayi kowa inda yake. Ki zo tashar tsohon layin dogo da ƙarfe biyar. Ki zo ke kaɗai.”*
+
+Zainab ta karanta saƙon sau biyu. Ta ɗaga kai, amma saurayin ya riga ya fita ta ƙofar baya.
+
+### SHAFI NA BIYU
+
+Zainab ta fita daga gidan Nura da sauri. Ta tsaya a bakin titi tana kallon saƙon. Abu na farko da ta yi shi ne ta kira Aminu.
+
+“Na samu saƙo,” ta ce da zarar ya ɗaga. “Wani ya ce in je tsohon layin dogo da ƙarfe biyar idan ina son Nura ya dawo lafiya.”
+
+Aminu ya yi shiru na ɗan lokaci. “Kada ki je. Ki tura min saƙon, sannan ki sanar da mahaifiyarki.”
+
+“Idan suna riƙe da Nura fa?”
+
+“Wannan ne ya sa ba za ki je ke kaɗai ba. Za mu nemi taimakon da ya dace.”
+
+“Ba na son a jefa shi cikin haɗari saboda ni.”
+
+“Zainab, ba ki san ko saƙon gaskiya ne ba. Wataƙila ana son a yaudare ki.”
+
+Ta numfasa. “Zan tura maka saƙon.”
+
+Bayan ta katse, ta tura hoton saƙon ga Aminu. Ta kuma kira Hajiya Mariya, ta gaya mata abin da ya faru. Mahaifiyarta ta ce ta koma gida nan take.
+
+Amma kafin Zainab ta isa motarta, wani farin mota ya tsaya a gefenta. Gilashin baya ya sauka kaɗan, wata mata ta kira sunanta.
+
+“Zainab, ki zo. Akwai wanda yake son ya yi magana da ke.”
+
+“Waye?”
+
+“Mutumin da ya san abin da ya faru da Nura.”
+
+Zainab ta ja da baya. “Idan yana son magana, ya kira ni.”
+
+Matar ta yi saurin cewa, “Ba zai iya kira ba. Ana sa ido a kansa. Ki shiga, zan kai ki wurinsa.”
+
+Zainab ta girgiza kai. “A'a.”
+
+Matar ta kalli gefen titi, sannan ta sake matsa mata. “Kada ki ɓata lokaci. Ba Nura kaɗai ke cikin haɗari ba.”
+
+Wannan magana ta sa Zainab ta tsaya. “Me kike nufi?”
+
+Matar ta buɗe ƙofa. “Shiga, zan yi bayani a hanya.”
+
+Zainab ta tuna da gargaɗin mahaifiyarta da na Aminu. Ta ɗauki mataki baya, ta fara neman lambar motar da idanunta. Amma an rufe wani ɓangare da wata alama ta kasuwanci. A lokacin ne wayarta ta yi ƙara. Aminu ne ke kira.
+
+Ta ɗaga, tana kallon matar.
+
+“Ki bar wurin,” Aminu ya ce da sauri. “Na aika wa Haruna hoton saƙon. Muna neman hanyar tabbatar da inda Nura yake. Kada ki shiga motar wani.”
+
+Zainab ta yi shiru.
+
+Matar ta lura da kiran. Ta rufe gilashin, motar ta fara tafiya. Kafin ta ɓace, Zainab ta ga wani mutum a kujerar gaba ya juya ya kalle ta. Fuskar mutumin ta saba mata, amma ba ta iya tuna inda ta taɓa ganinsa ba.
+
+Ta koma motarta, ta tura wa Aminu bayanin abin da ya faru. Ya ce ya zo da Haruna su haɗu da ita a wani wuri mai jama'a. Zainab ta amince.
+
+Amma a kan hanyarta zuwa wurin ganawar, wayarta ta sake yin ƙara. Saƙo ne daga lambar Nura:
+
+*“Kada ki amince da Aminu. Kada ki amince da Haruna. Dukansu suna ɓoye miki wani abu. Idan kina son sanin gaskiya, ki zo da kanki.”*
+
+Zainab ta tsaya a gefen titi. Ta karanta saƙon, zuciyarta ta buga da ƙarfi. Ta san cewa akwai yiwuwar wani yana kwaikwayon lambar Nura, amma kalaman sun yi kama da irin yadda yake rubutu.
+
+Ta kira lambar. Ba a ɗaga ba.
+
+Aminu ya kira ta a lokaci guda. Ta bar wayar tana ƙara. A cikin zuciyarta, ta fara tambayar ko Aminu ya san fiye da abin da yake faɗa. Tun farko, mahaifinta ya firgita da sunansa. Hajiya Safiya ma ta yi gargadi. Haruna yana cikin tsohuwar takarda. Yanzu kuma saƙon da ya fito daga lambar Nura yana zargin Aminu da ɓoye mata wani abu.
+
+Ta yanke shawarar cewa ba za ta je wurin ganawar da Aminu ya tsara ba. Ta juya motarta zuwa wani babban shago mai cunkoson mutane. A can ta shiga, ta zauna a wani wuri da za ta iya ganin ƙofar shiga.
+
+Ta kira mahaifiyarta. “Mama, ina wani wuri mai jama'a. Kada ki damu. Amma ina jin akwai wanda yake son ya sa ni in zargi Aminu.”
+
+Hajiya Mariya ta yi magana cikin damuwa. “Ki zauna a wurin. Zan aiko direba ya same ki.”
+
+“Kar ki gaya wa Baba tukuna.”
+
+“Zainab, wannan ba lokacin ɓoye wa juna magana ba ne.”
+
+“Na sani. Amma ina son in fahimci abin da ke faruwa kafin in ƙara jefa kowa cikin rikici.”
+
+Ta katse kiran, ta ajiye wayarta a kan tebur. Bayan mintuna goma, ta ga wani mutum sanye da baƙar riga ya shiga shagon. Ya kalli wurin zama, ya tsaya na ɗan lokaci, sannan ya fitar da waya. Zainab ta gane shi ne mutumin da ta gani a cikin motar farin nan.
+
+Ta ɗauki jakarta ta tashi, ta nufi ƙofar baya. Amma kafin ta isa, wani ma'aikaci ya tsaya a gabanta.
+
+“Madam, an ce in ba ki wannan.”
+
+Ya miƙa mata ƙaramin ambulaf. Zainab ta karɓa, ta buɗe shi. A ciki akwai hoton Nura zaune a wani ɗaki, hannayensa a kan tebur. A bayan hoton an rubuta:
+
+**“Idan kina son ya fita, ki kawo kwafin takardar rajista ta farko.”**
+
+Zainab ta ji numfashinta ya tsaya. Ba ta da wannan takarda. Ba ta ma san inda take ba. Amma ta fahimci cewa mutanen nan suna tsammanin tana da ita.
+
+Ta juya domin ta tambayi ma'aikacin wanda ya ba shi ambulaf ɗin, sai ta ga ya riga ya shiga cikin jama'a. Mutumin baƙar riga kuwa yana gab da isa wurinta.
+
+Ta fita ta ƙofar baya, ta shiga ƙaramin layin da ke bayan shagon. Ta yi ƙoƙarin kiran Aminu, amma wayarta ta nuna babu network. Ta yi tafiya da sauri, tana neman hanyar komawa babban titi.
+
+A lokacin da ta isa ƙarshen layin, wata mota ta tsaya a gabanta. Ƙofar baya ta buɗe. Wani mutum ya fito, ya kira sunanta.
+
+“Zainab Abdullahi.”
+
+Ta tsaya, ta ja da baya. “Kada ka matso.”
+
+Mutumin ya ɗaga hannuwansa. “Ba na son cutar da ke. Ina son kawai ki zo mu yi magana.”
+
+“Game da Nura?”
+
+“Game da Nura. Da kuma takardar da mahaifinki ya ɓoye.”
+
+Zainab ta yi ƙoƙarin juya, amma a bayanta wani mutum ya bayyana. Ba ta yi ihu ba; ta yi ƙoƙarin komawa kan titi, amma an riga an toshe mata hanya.
+
+Wayarta ta faɗi daga hannunta. Kafin ta iya ɗauka, an rufe mata ido da wani mayafi mai laushi. Ta ji an riƙe hannunta, aka buɗe ƙofar motar.
+
+“Ku sake ni!” ta yi ihu.
+
+Amma ƙarar motar da hayaniyar titi sun haɗiye muryarta.
+
+A gefe guda, Aminu ya isa wurin da suka shirya haɗuwa. Bai ga Zainab ba. Ya kira ta sau da dama, amma wayarta ba ta shiga. Ya kira Hajiya Mariya, ta ce ba ta san inda take ba. Daga nan ya kira Haruna.
+
+“Zainab ba ta nan,” ya ce. “Kuma wayarta ba ta shiga.”
+
+Haruna ya yi shiru na ɗan lokaci. “Ka je wurin da ta ce tana zaune?”
+
+“Na je. Ma'aikatan shagon sun ce ta fita ta ƙofar baya.”
+
+“Ka kira mahaifinta. Ka kuma sanar da Barista Musa. Kada mu yi abin da zai sa a zarge mu da ɓoye bayanai.”
+
+Aminu ya kira Alhaji Abdullahi. Da ya ji labarin, muryarsa ta sauya.
+
+“Me kake nufi Zainab ta ɓace?”
+
+“Ba mu san inda take ba. Ta samu saƙon da ya shafi Nura, sannan ta fita daga shagon.”
+
+Alhaji Abdullahi ya yi shiru na ɗan lokaci. “Ina zuwa.”
+
+Aminu ya ajiye wayar, ya kalli Haruna. “Wannan ba haɗari ba ne. Ana amfani da Zainab domin a samu takardar.”
+
+Haruna ya gyada kai. “Kuma wanda ya san inda takardar take, yana iya sanin dalilin da ya sa aka sauya rajistar.”
+
+A cikin motar da aka kai Zainab, ta fara dawowa hayyacinta. Hannayenta ba a ɗaure su ba, amma an gaya mata kada ta motsa. Ta cire mayafin daga idonta. Ta ga tana cikin wani ɗaki mai ƙaramin taga, akwai kujera da tebur a tsakiya.
+
+A kan teburin akwai takarda guda.
+
+Ta matso kusa, ta karanta rubutun da ke kanta:
+
+**“SUNAN DA AKA GOGE: BA NA AMINU BA NE KAWAI.”**
+
+Ta ji ƙofar ɗakin ta buɗe a hankali.
+
+Wani mutum ya shigo, ya ajiye wayarta a kan tebur. Ya ce:
+
+“Yanzu za mu iya magana. Amma kafin ki tambayi inda Nura yake, ki fara gaya mana abin da mahaifinki ya ɓoye.”
+
+Zainab ta kalli mutumin. A wannan karon ta gane shi.
+
+Shi ne mutumin da ta taɓa gani a tsohon hoton da mahaifiyarta ta nuna mata shekaru da suka wuce.
+
+### ƘARSHEN BABI NA ASHIRIN DA TARA
+
+Aminu ya samu saƙo daga lambar Zainab. Saƙon ya ƙunshi kalmomi uku kacal:
+
+*“Kada ka nemi ni.”*
+
+Ya sake karanta saƙon, sannan ya kira lambar. Ba a shiga ba.
+
+A ƙarƙashin saƙon, akwai hoton wani tsohon zobe. Zoben mahaifin Aminu ne.
+
+Aminu ya ɗaga kai ya kalli Haruna.
+
+“Sun san inda zoben yake,” ya ce.
+
+Haruna ya girgiza kai. “A'a. Sun san wanda ya taɓa riƙe shi.”
+
+Aminu ya ji zuciyarsa ta buga da ƙarfi. A wannan lokacin wayarsa ta sake yin ƙara. Wani sabon saƙo ne daga lambar da ba a sani ba:
+
+*“Idan kana son Zainab ta dawo, ka kawo mana asalin rajistar. Kada ka zo da kowa.”*
+
+Aminu ya kalli saƙon, sannan ya ɗaga ido.
+
+Wannan karon, ba shi kaɗai aka saka cikin tarko ba.
+
+*Babi na gaba: GASKIYAR DA TA FARA FITOWA.*
