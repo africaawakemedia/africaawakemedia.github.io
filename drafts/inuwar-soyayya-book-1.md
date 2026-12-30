@@ -6,7 +6,7 @@ series: "Inuwar Soyayya"
 book: 1
 total_books: 3
 planned_chapters: 35
-status: "DRAFT — ba a wallafa a shafin jama'a ba tukuna"
+status: "FINAL EDITION — an wallafa a AFRICA AWAKE MEDIA"
 category: "Hausa Novel"
 ---
 
