@@ -165,17 +165,55 @@ body{background:#0b0b0d;color:#f4f0e8}
 @media(max-width:760px){.film-hero{min-height:390px;background-position:58% center;padding-top:55px}.film-hero:before{width:170px;height:170px;right:-12px}.film-hero:after{right:18px}.lead-art{background-position:center 42%}.film-cover{height:142px}.film-card h3,.film-card p{min-height:0}}
 @media(max-width:420px){.film-hero{background-position:61% center}.film-hero h1{font-size:37px}.film-hero-actions a{font-size:8px}}
 
+
+/* BOARDROOM EDITION — institutional editorial polish */
+.cinema-skip{position:absolute;z-index:99;top:-60px;left:12px;padding:12px 16px;background:#e4c477;color:#17120a;font-weight:900;border-radius:4px}.cinema-skip:focus{top:10px}
+.cinema-deskline{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 5%;background:#080809;border-bottom:1px solid #34291b;color:#a99a7e;font-size:8px;font-weight:900;letter-spacing:.19em}.cinema-deskline span:first-child{color:#e2c47c}
+.film-hero{min-height:500px;display:flex;flex-direction:column;justify-content:center}
+.film-hero:before{right:10%;width:310px;height:310px}
+.film-hero:after{right:17%;width:165px;height:240px}
+.film-hero .eyebrow{font-size:10px;letter-spacing:.24em}
+.film-hero h1{font-size:clamp(43px,6.6vw,78px);max-width:790px}
+.film-hero p{font-size:15px;max-width:680px}
+.cinema-standards{max-width:1260px;margin:0 auto;padding:54px 5% 42px;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,6vw,80px);border-bottom:1px solid #34291b}
+.standards-kicker{font-size:9px;font-weight:900;letter-spacing:.2em;color:#d9b45f}
+.standards-intro h2{max-width:570px;margin:14px 0;font:700 clamp(27px,4vw,43px)/1.13 'Playfair Display',Georgia,serif;color:#f5eee1;letter-spacing:-.025em}
+.standards-intro p{max-width:570px;margin:0;color:#bcb09c;font-size:12px;line-height:1.95}
+.standards-points{display:grid;align-content:center;gap:0}
+.standards-points>div{display:flex;gap:18px;align-items:flex-start;padding:17px 0;border-bottom:1px solid #382e21}
+.standards-points>div:first-child{border-top:1px solid #382e21}
+.standards-points>div>b{font:700 15px Georgia,serif;color:#d9b45f}
+.standards-points strong,.standards-points small{display:block}
+.standards-points strong{font:700 15px Georgia,serif;color:#eee4d2}
+.standards-points small{margin-top:6px;color:#a99d8a;font-size:10px;line-height:1.7}
+.film-wrap{padding-top:48px}
+.film-note{font-size:12px;line-height:1.85}
+.cinema-editorial-promise{margin-bottom:38px}
+.cinema-editorial-promise>div{padding:17px}
+.promise-mark{font-size:10px}
+.film-archive-heading p{max-width:600px}
+.film-card h3{font-size:19px;line-height:1.4}
+.film-card p{font-size:12px;line-height:1.8}
+.film-meta{font-size:9px;letter-spacing:.12em}
+.film-card-actions .read-link{font-size:9px}
+.footer{padding-top:40px;padding-bottom:40px}
+@media(max-width:760px){.cinema-deskline{padding:9px 15px;font-size:7px;letter-spacing:.1em;flex-wrap:wrap}.cinema-deskline span:nth-child(2){display:none}.film-hero{min-height:420px}.film-hero h1{font-size:clamp(39px,10vw,56px)}.cinema-standards{grid-template-columns:1fr;padding:38px 18px 30px;gap:22px}.standards-intro h2{font-size:31px}.film-wrap{padding-top:32px}}
+@media(prefers-reduced-motion:reduce){.cinema-skip{transition:none}}
+
 </style></head><body id="top">
 <div class="topline"><span>AFRICA AWAKE MEDIA · HAUSA & ENGLISH</span><span class="top-right">READ · LEARN · DISCOVER</span></div>
 <header class="header"><a class="cinema-brand" href="../index.html" aria-label="Africa Awake Media - Babban shafi"><img src="../assets/africa-awake-cinema-logo.svg" alt="Africa Awake Cinema" width="210" height="60"></a><nav class="nav"><a href="../index.html#categories">Babban Shafi</a><a href="#articles">Labarai</a><a href="#filmGrid">Bincika Fina-finai</a></nav></header>
 
 <div class="cinema-breaking" role="region" aria-label="Sabbin labarai"><span class="breaking-label">CINEMA DESK</span><span class="breaking-copy">Duniyar Kannywood · Nollywood · African Cinema</span><a href="#articles">Binciki taskar labarai <b>↗</b></a></div>
 <nav class="cinema-sections" aria-label="Sassan nishaɗi"><a href="#articles">ALL STORIES</a><a href="#filmGrid">KANNYWOOD</a><a href="#filmGrid">NOLLYWOOD</a><a href="#filmGrid">AFRICAN CINEMA</a><a href="#filmGrid">FILM BUSINESS</a><a href="#filmGrid">CULTURE & PEOPLE</a></nav>
-<main><section class="film-hero"><div class="eyebrow">AFRICAN CINEMA · KANNYWOOD · NOLLYWOOD</div><h1>Duniyar Fina-finai da Sinimar Afirka</h1><p>Shiga duniyar labaran Kannywood, Nollywood da sinimar Afirka. Gano tarihin fina-finai, jarumai, fasahar shirya fim, kasuwanci da sabbin dabarun da ke sauya masana’antar nishaɗi.</p><p>Wallafe-wallafe cikin Hausa domin masu son fahimtar fina-finai da al’adun da suke wakilta.</p><div class="film-hero-actions"><a class="film-primary" href="#articles">FARA BINCIKE ↓</a><a class="film-secondary" href="../index.html#categories">KOMA BABBAR SHAFI</a></div></section>
+<main><a class="cinema-skip" href="#articles">Tsallake zuwa labarai</a>
+<div class="cinema-deskline"><span>THE AFRICAN SCREEN JOURNAL</span><span>INDEPENDENT CULTURE · CINEMA · INDUSTRY</span><span>HAUSA EDITION</span></div>
+<section class="film-hero"><div class="eyebrow">AFRICAN CINEMA · KANNYWOOD · NOLLYWOOD</div><h1>Duniyar Fina-finai da Sinimar Afirka</h1><p>Shiga duniyar labaran Kannywood, Nollywood da sinimar Afirka. Gano tarihin fina-finai, jarumai, fasahar shirya fim, kasuwanci da sabbin dabarun da ke sauya masana’antar nishaɗi.</p><p>Wallafe-wallafe cikin Hausa domin masu son fahimtar fina-finai da al’adun da suke wakilta.</p><div class="film-hero-actions"><a class="film-primary" href="#articles">FARA BINCIKE ↓</a><a class="film-secondary" href="../index.html#categories">KOMA BABBAR SHAFI</a></div></section>
 
 <section class="cinema-lead" aria-label="Babban labari"><div class="lead-kicker"><span>EDITOR'S SPOTLIGHT</span><span>AFRICAN CINEMA · FEATURE</span></div>
 <div class="lead-layout"><a class="lead-main" href="../posts/film-tarihin-nollywood.html"><span class="lead-art" aria-hidden="true"><i>AFRICA</i><b>ON</b><strong>SCREEN</strong><small>STORIES THAT MOVE A CONTINENT</small></span><span class="lead-main-copy"><span class="lead-tag">FEATURED STORY · NOLLYWOOD</span><strong>Tarihin Nollywood: Daga Kaset zuwa Babban Allon Duniya</strong><span>Yadda masana'antar fina-finan Najeriya ta bunkasa, ta sauya fasali, kuma ta kai labaran Afirka ga masu kallo a duniya.</span><em>Karanta labarin ↗</em></span></a>
 <div class="lead-side"><a href="../posts/film-rayuwar-kannywood.html"><small>01 / KANNYWOOD</small><strong>Kannywood: Yadda Fina-finan Hausa Suka Zama Babbar Makarantar Al'adu</strong><span>Al'adu · Harshe · Masana'anta ↗</span></a><a href="../posts/film-living-in-bondage.html"><small>02 / NOLLYWOOD CLASSICS</small><strong>Living in Bondage: Fim din da Ya Taimaka Sauya Hanyar Nollywood</strong><span>Tarihi · Tasiri · Fina-finai ↗</span></a></div></div></section>
+<section class="cinema-standards" aria-label="Game da sashen"><div class="standards-intro"><span class="standards-kicker">OUR EDITORIAL MISSION</span><h2>Ba labarin fim kaɗai ba. Fahimtar masana’anta ce.</h2><p>Muna duba fina-finai a matsayin madubin al’umma, sana’a da tattalin arziki. Wannan sashe ya haɗa tarihin sinima, rawar jarumai, kirkire-kirkire da tasirin fina-finai ga al’adun Afirka.</p></div><div class="standards-points"><div><b>01</b><span><strong>Tarihi da mahalli</strong><small>Bayani kan yadda fina-finai da masana’antu suka samo asali.</small></span></div><div><b>02</b><span><strong>Mutane da sana’o’i</strong><small>Jarumai, marubuta, daraktoci da ma’aikatan bayan fage.</small></span></div><div><b>03</b><span><strong>Fasaha da kasuwanci</strong><small>Sabbin hanyoyin samarwa, rarrabawa da ci gaban kasuwa.</small></span></div></div></section>
 <section class="film-wrap" id="articles"><div class="film-note"><strong>Yadda za ka yi amfani da shafin:</strong> Danna taken labari domin bude cikakken rubutunsa. Za ka iya amfani da akwatin bincike wajen nemo batun da kake so.</div>
 <div class="cinema-editorial-promise" aria-label="Ka'idojin wallafa"><div><span class="promise-mark">AAM</span><span><b>Zaɓaɓɓun labarai</b><small>Batutuwa masu amfani da zurfi</small></span></div><div><span class="promise-mark">01</span><span><b>Hausa mai sauƙin fahimta</b><small>Bayani cikin tsari da mutunci</small></span></div><div><span class="promise-mark">✦</span><span><b>Fahimtar masana'anta</b><small>Tarihi, fasaha da kasuwanci</small></span></div></div>
 <div class="film-tools"><div><h2>Taskar Film & Entertainment</h2><p class="film-count" id="filmCount" aria-live="polite">Ana nuna wallafe-wallafe 100</p></div><div class="film-search-wrap"><input id="filmSearch" type="search" placeholder="Nemo Kannywood, Nollywood, jarumai..." aria-label="Nemo wallafe-wallafen fina-finai"><span class="film-search-hint" aria-hidden="true">/ Bincike</span></div></div><div class="film-filters" id="filmFilters" aria-label="Tace wallafe-wallafe"></div>
