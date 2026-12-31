@@ -6,7 +6,7 @@ series: "Inuwar Soyayya"
 book: 1
 total_books: 3
 planned_chapters: 35
-status: "FINAL EDITION — an wallafa a AFRICA AWAKE MEDIA"
+status: "DRAFT — ana ci gaba da rubutu; ba a wallafa a shafin jama’a ba"
 category: "Hausa Novel"
 ---
 
@@ -7086,3 +7086,162 @@ A ɗayan ɓangaren wayar, wata murya ta amsa:
 **ƘARSHEN LITTAFI NA ƊAYA — FARKON ƘADDARA.**
 
 *Littafi na biyu: JININ RAMUWA.*
+
+
+---
+
+# BABI NA TALATIN DA BIYAR
+## RANAR DA SOYAYYA TA ZAMA ƘIYAYYA — CI GABAN LABARI
+
+*Wani lokaci, mutum ba ya rasa ƙauna a rana ɗaya. Abin da ke faruwa shi ne, tsoro da shakku suna taruwa har su sa zuciya ta kasa gane muryar wanda take so.*
+
+### SHAFI NA ƊAYA
+
+Aminu bai yi barci sosai ba a daren. Saƙon da Faisal ya aika masa ya maimaita a ransa kamar kararrawa: mutumin da ya biya Faisal ba baƙo ba ne. Yana cikin waɗanda suka tsaya kusa da mahaifinsa a ranar da aka ɗauki hoton. Wannan bayani ya buɗe wata ƙofa, amma bai nuna masa abin da ke bayanta ba.
+
+Da asuba, ya tashi ya buɗe tsohon akwatin mahaifinsa. Ya shimfiɗa hotunan a kan tabarma, yana duba fuskokin da ke ciki ɗaya bayan ɗaya. Akwai Sani, Haruna, Kabiru, da wani mutum mai hula wanda gefen hoton ya yage. A bayan hoton an rubuta shekarar da aka ɗauka, amma babu sunaye.
+
+Hajiya Safiya ta shigo ɗakin. Ta tsaya a ƙofa tana kallon ɗanta.
+
+“Har yanzu kana binciken hoton?” ta tambaya.
+
+Aminu ya ɗaga kai. “Mama, kin taɓa ganin wannan mutumin?”
+
+Ta karɓi hoton. Da farko ta kalli shi ba tare da ta ce komai ba. Sai yatsunta suka tsaya a kan fuskar mutumin mai hula.
+
+“Na taɓa ganin sa,” ta amsa a hankali. “Amma ba zan iya cewa na san shi sosai ba.”
+
+“Wane ne?”
+
+“Wani mutum ne da ya zo gidanmu sau biyu, lokacin mahaifinka yana raye. Sani bai so ya zauna da shi a gabana. Duk lokacin da ya zo, sai mahaifinka ya fita da shi zuwa waje.”
+
+“Kin tuna sunansa?”
+
+Hajiya Safiya ta girgiza kai. “A lokacin ana kiransa da wani suna daban. Ban tabbatar ko sunan gaskiya ba ne.”
+
+Aminu ya ji zuciyarsa ta buga da sauri. “Me ya sa ba ki taɓa gaya min ba?”
+
+“Saboda ban san abin da yake nufi ba. Na kuma yi alkawarin ba zan yi zargin mutum ba tare da hujja ba. Amma yanzu zan gaya maka abin da na tuna: yana da zobe a hannunsa na dama. A jikin zoben akwai alamar layuka uku.”
+
+Aminu ya sake kallon hoton. Hannun mutumin ya ɓuya a bayan wani, don haka ba a iya ganin zoben. Sai dai alamar da mahaifiyarsa ta ambata ta yi kama da tambarin da aka samu a takardun rajista.
+
+“Kin taɓa gaya wa Baba Abdullahi wannan?”
+
+“Ban taɓa haɗa shi da wannan mutumin ba. Amma idan kana son ka san gaskiya, ka tambaye shi da kanka. Kada ka ɗauki abin da na tuna a matsayin tabbaci.”
+
+Aminu ya gyada kai. Ya kira Barista Musa ya ba shi labarin. Barista Musa ya ce kada ya je gidan Alhaji Abdullahi shi kaɗai, kuma kada ya yi wa kowa barazanar da za ta iya lalata binciken.
+
+“Ka kawo hoton ofis,” ya ce. “Za mu duba ko akwai kwafin da ya fi wannan inganci. Idan muka gano alamar zoben, za mu iya neman ƙarin bayani ta hanyar da ta dace.”
+
+Aminu ya saka hoton cikin fayil. A zuciyarsa, yana son ya kira Zainab ya gaya mata abin da mahaifiyarsa ta tuna. Amma ya tuna buƙatarta ta ba ta lokaci. Ya rubuta saƙo, ya karanta, sannan ya goge shi.
+
+A gidan Alhaji Abdullahi, Zainab ma ta shafe dare tana tunani. Ta tuna kalaman Aminu, da yadda ya ƙi ɗora wa mahaifinsa laifin da ba a tabbatar ba. Ta san yana ƙoƙarin yin adalci, amma ta kasa kawar da zafin ganin sa hannun mahaifinta a takardar da ta ɓoye gaskiya.
+
+Hajiya Mariya ta same ta a ɗakin cin abinci.
+
+“Ba ki taɓa cin abinci da wuri ba yau,” ta ce.
+
+Zainab ta ajiye cokali. “Mama, ina jin kamar duk wanda nake so yana da wani ɓangare da yake ɓoye mini.”
+
+Hajiya Mariya ta zauna kusa da ita. “Ba zan ce ki manta da abin da kika gani ba. Amma ki yi ƙoƙarin bambanta abin da aka tabbatar da abin da kike tsoro.”
+
+“Ta yaya zan yi hakan alhali har yanzu Baba bai gaya min komai ba?”
+
+“Ki tambaye shi. Ki nemi amsa. Amma kada ki hukunta shi kafin ki ji cikakken bayani.”
+
+Zainab ta kalli mahaifiyarta. “Ke ma kin san wani abu?”
+
+Hajiya Mariya ta yi shiru na ɗan lokaci. “Na san cewa akwai ranar da mahaifinki ya dawo gida cikin damuwa sosai. Ya ce wani tsohon aboki ya nemi ya taimaka masa wajen warware matsalar takardu. Ban san cikakken abin da suka tattauna ba. Na yi kuskure da ban matsa masa ya bayyana min ba.”
+
+Zainab ta ji haushi, amma ta lura da nadamar da ke cikin muryar mahaifiyarta. Ta miƙe ta nufi ɗakin mahaifinta.
+
+### SHAFI NA BIYU
+
+Alhaji Abdullahi yana ofishinsa yana duba takardu lokacin da Zainab ta shigo. Ya ɗaga kai, ya ga yanayin fuskarta, sannan ya ajiye alƙalami.
+
+“Baba, ina so ka gaya min gaskiya,” ta ce. “Ba wai abin da kake ganin ya dace in sani ba. Ina son duk abin da ka sani game da takardar rajistar da aka nuna mana.”
+
+Alhaji ya ja numfashi. “Na san kin ji zafi.”
+
+“Ba zafi kaɗai ba ne. Ina jin kamar ana raina hankalina. Na girma a wannan gida, amma idan na tambayi abin da ya shafi rayuwata, sai a ce in bar shi.”
+
+Ya sunkuyar da kai. “Na yi tunanin kare ki nake yi.”
+
+“Ta hanyar ɓoye min gaskiya?”
+
+“Na yi kuskure,” ya amsa. “Amma akwai abubuwan da ban san su ba a lokacin. An kawo min takarda aka ce yarjejeniya ce ta wucin gadi. An gaya min cewa za a gyara bayanai daga baya. Ban san cewa za a cire shafi daga kundin ba sai bayan an riga an yi hakan.”
+
+“Wane ne ya kawo takardar?”
+
+Alhaji ya ɗan yi shiru. “Mutumin da na sani da suna Malam K. A. Ban da tabbacin wannan sunansa na gaskiya ne. Shi ne ya gabatar da kansa a matsayin wakilin wasu masu zuba jari.”
+
+“Shin shi ne mutumin da ke da alamar layuka uku?”
+
+Alhaji ya ɗaga kai da sauri. “Wa ya gaya miki wannan?”
+
+“Ba ka amsa tambayata ba, Baba.”
+
+Ya miƙe ya je wajen taga. “Na ga zoben da kike nufi. Amma ban san ko alamar da ke jiki ita ce tambarin ƙungiyar da ake bincika ba. Na ga zoben a hannun mutumin ne a taro ɗaya kawai.”
+
+Zainab ta ji jikinta ya yi sanyi. “Me ya sa ba ka faɗa wa masu bincike ba?”
+
+“Saboda ban tuna cikakken bayani ba. Kuma na ji tsoron a ɗauki abin da na faɗa a matsayin zargi. Amma zan je in bayar da bayanin yanzu.”
+
+Zainab ta kalli mahaifinta. “Ina son ka yi hakan ba domin Aminu ba, ba domin ni ba. Ka yi saboda gaskiya.”
+
+Alhaji ya gyada kai. “Zan yi.”
+
+A ofishin Barista Musa, Aminu ya miƙa hoton. An duba shi tare da kwafin da Nura ya ajiye. Nura ya nuna wani ƙaramin rubutu a gefen bayan hoton da Aminu bai taɓa lura da shi ba. Rubutun ya nuna cewa an ɗauki hoton ne bayan taron wani kamfani, amma ba a rubuta sunan taron ba.
+
+Barista Musa ya ce, “Wannan zai taimaka mana mu gano wurin da aka ɗauki hoton. Amma ba zai tabbatar da cewa mutumin da ke cikin hoton shi ne ya bayar da umarni ba.”
+
+Aminu ya tambaya, “Me za mu yi yanzu?”
+
+“Za mu nemi bayanan taron da rajistar mahalarta idan har sun tsira. Za mu kuma kwatanta bayanin zoben da abin da Alhaji Abdullahi zai bayar. Kada mu yi gaggawar haɗa dukkan alamu zuwa mutum ɗaya.”
+
+A lokacin ne Haruna ya shigo da wata takarda. Ya ce ya samu tsohon jadawalin taron daga wani ma'aikaci da ya adana kwafin. A jerin sunayen akwai sunaye da dama, amma ɗaya an rubuta shi da gajerun haruffa: **K. A.**
+
+Aminu ya kalli Barista Musa. “Wannan shi ne sunan da muke nema?”
+
+Barista Musa ya amsa, “Alama ce kawai. Za mu bincika wanda aka yi nufi da ita.”
+
+Wayar Aminu ta yi ƙara. Saƙo ne daga Zainab. Ta rubuta cewa ta yi magana da mahaifinta, kuma yana shirye ya bayar da bayaninsa. Ta kuma ce tana buƙatar ƙarin lokaci kafin su sake tattauna soyayyarsu.
+
+Aminu ya karanta saƙon sau biyu. Ya amsa da kalmomi kaɗan: *“Na fahimta. Ba zan matsa miki ba. Ina fatan za mu iya neman gaskiya ba tare da mun zama abokan gaba ba.”*
+
+Bayan ya aika, ya ajiye wayar. Ya san wannan ba sulhu ba ne, amma aƙalla ba ƙarin rikici ba ne.
+
+Da yamma, Barista Musa ya kira shi ya sanar da shi cewa an gano adireshin tsohon kamfanin da ya shirya taron. An rufe kamfanin shekaru da suka wuce, amma akwai yiwuwar takardun rajistarsa suna hannun wani tsohon sakatare.
+
+“Za mu bi wannan hanya,” Barista Musa ya ce. “Kada ka je wurin da kanka. Idan akwai wanda ya ɓoye takardu, dole ne mu nemi su ta hanyar hukuma.”
+
+Aminu ya yarda. Amma kafin kiran ya ƙare, Barista Musa ya ƙara da cewa akwai wani sabon saƙo daga Faisal. Faisal ya ce mutumin da ya biya shi ya san cewa an gano sunan K. A. kuma ya fara matsa masa ya janye bayaninsa.
+
+Aminu ya tambaya, “Faisal yana lafiya?”
+
+“Yana ƙarƙashin kulawar jami'ai. Amma ya ce akwai yiwuwar mutumin ya yi ƙoƙarin kai wa wani daga cikin shaidun hari ta hanyar tsoratarwa.”
+
+Aminu ya kalli tagar ofishin. Ya fahimci cewa har yanzu akwai wanda yake son a rufe wannan labari. Ba a san ko wanene ba, kuma ba a san ainihin abin da yake karewa ba.
+
+A daren, Zainab ta tsaya a barandar gidansu tana kallon hasken fitilun titi. Ta buɗe saƙon Aminu, ta karanta shi, amma ba ta amsa ba. Ta san har yanzu tana son sa. Amma tana tsoron cewa idan ta sake buɗe zuciyarta kafin a bayyana gaskiya, za ta sake samun rauni.
+
+A ɗayan ɓangaren birnin, wani mutum ya karɓi rahoton cewa sunan K. A. ya sake bayyana. Ya cire zoben da ke hannunsa na dama, ya ajiye shi a cikin ƙaramin akwati, sannan ya kira wani.
+
+“Sun fara kusantar tsohon taron,” ya ce. “Ku tabbatar ba a samu littafin mahalarta ba.”
+
+Muryar da ke ɗayan ɓangaren ta tambaya, “Idan sun same shi fa?”
+
+Mutumin ya yi shiru na ɗan lokaci.
+
+“Idan sun same shi, to za su gano cewa mutumin da suke nema bai taɓa zuwa taron da sunansa na gaskiya ba.”
+
+Ya katse wayar. A cikin akwatin zoben, ƙarƙashin ƙarfen da ke ɗauke da alamar layuka uku, akwai wani ƙaramin rubutu da ba a taɓa nuna wa kowa ba.
+
+**“Mai riƙe da sunan ba shi ne mai riƙe da asirin ba.”**
+
+Aminu bai san wannan ba. Zainab ma ba ta sani ba. Amma binciken da ya fara da hoton da aka ɓoye ya kai su ga wata gaskiya mafi rikitarwa: ko da sun gano sunan mutumin, ba lallai su gano wanda yake jagorantar komai ba.
+
+**ƘARSHEN BABI NA TALATIN DA BIYAR.**
+
+*An kammala rubutun babi na 35. Za a ci gaba da aikin bita da duba daidaiton jerin babuka kafin a ɗauki littafin a matsayin cikakke.*
+
